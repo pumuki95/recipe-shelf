@@ -1,0 +1,170 @@
+{
+ "src": {
+  "key": "banksalisa-strawberries-cream-banana-bread",
+  "platform": "Substack",
+  "creator": "Alisa · That Tastes Delish",
+  "title": "Healthy Strawberries and Cream Banana Bread",
+  "url": "https://banksalisa.substack.com/p/healthy-strawberries-and-cream-banana",
+  "recipes": 1,
+  "linkLabel": "Read the recipe on Substack",
+  "added": "2026-11-29T16:18:46+00:00"
+ },
+ "recipes": [
+  {
+   "id": "strawberries-cream-banana-bread-alisa",
+   "title": "Strawberries & Cream Banana Bread",
+   "t": 0,
+   "servings": 10,
+   "unit": "slice",
+   "time": "50 min",
+   "macros": {
+    "cal": 212,
+    "protein": 8,
+    "carbs": 25,
+    "fat": 9,
+    "fiber": 3
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat",
+    "fiber"
+   ],
+   "tags": [
+    "Dessert",
+    "Breakfast",
+    "Snack",
+    "Baked",
+    "Banana",
+    "Strawberry",
+    "Blender",
+    "Gluten-free",
+    "No refined sugar",
+    "Vegetarian"
+   ],
+   "groups": [
+    {
+     "name": "Bread",
+     "items": [
+      {
+       "i": "old-fashioned oats (1½ cups)",
+       "a": "Baking",
+       "q": 190,
+       "u": "g"
+      },
+      {
+       "i": "protein powder (2 scoops; plant-based to keep it dairy-free)",
+       "a": "Pantry",
+       "q": 60,
+       "u": "g"
+      },
+      {
+       "i": "very ripe bananas (200 g)",
+       "a": "Produce",
+       "q": 2
+      },
+      {
+       "i": "fresh or frozen strawberries (1 cup)",
+       "a": "Produce",
+       "q": 100,
+       "u": "g"
+      },
+      {
+       "i": "eggs",
+       "a": "Dairy",
+       "q": 3
+      },
+      {
+       "i": "maple syrup (⅓ cup)",
+       "a": "Pantry",
+       "q": 90,
+       "u": "g"
+      },
+      {
+       "i": "vanilla extract",
+       "a": "Baking",
+       "q": 1.5,
+       "u": "tsp"
+      },
+      {
+       "i": "kosher salt",
+       "a": "Pantry",
+       "q": 0.75,
+       "u": "tsp"
+      },
+      {
+       "i": "baking soda",
+       "a": "Baking",
+       "q": 0.75,
+       "u": "tsp"
+      }
+     ]
+    },
+    {
+     "name": "Strawberry frosting",
+     "items": [
+      {
+       "i": "butter, softened",
+       "a": "Dairy",
+       "q": 2,
+       "u": "oz"
+      },
+      {
+       "i": "cream cheese, softened",
+       "a": "Dairy",
+       "q": 3,
+       "u": "oz"
+      },
+      {
+       "i": "powdered sweetener such as Swerve (1 cup)",
+       "a": "Baking",
+       "q": 120,
+       "u": "g"
+      },
+      {
+       "i": "freeze-dried strawberries (½ cup)",
+       "a": "Produce",
+       "q": 10,
+       "u": "g"
+      },
+      {
+       "i": "vanilla extract",
+       "a": "Baking",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Blend",
+     "Blend all the bread ingredients about 1 minute until the oats are fully broken down."
+    ],
+    [
+     "Bake",
+     "Pour into a loaf pan lined with parchment that comes up the sides. Bake at 350°F (175°C) for 35–40 minutes until just set and lightly golden at the edges."
+    ],
+    [
+     "Frosting",
+     "Meanwhile blitz the frosting ingredients until smooth."
+    ],
+    [
+     "Finish",
+     "Lift the loaf out on its parchment onto a plate, spread the frosting over, slice and serve."
+    ]
+   ],
+   "notes": "Recipe and macros (per slice) are the creator's. Gluten-free if you use certified gluten-free oats.",
+   "gallery": [
+    "img/p/strawberries-cream-banana-bread-alisa-1.jpg"
+   ],
+   "galleryRatio": "975/1300",
+   "img": "img/strawberries-cream-banana-bread-alisa.jpg"
+  }
+ ]
+}

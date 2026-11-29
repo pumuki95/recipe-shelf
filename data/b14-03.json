@@ -1,0 +1,174 @@
+{
+ "src": {
+  "key": "9lmnM98uqbo",
+  "platform": "YouTube",
+  "creator": "Chef Jack Ovens",
+  "title": "Double Smash Burgers Under 500 Calories | 54g Protein EACH",
+  "url": "https://www.youtube.com/watch?v=9lmnM98uqbo",
+  "recipes": 1,
+  "added": "2026-11-29T16:18:46+00:00"
+ },
+ "recipes": [
+  {
+   "id": "double-smash-burgers-meal-prep-jack-ovens",
+   "title": "Double Smash Burgers with Outback-Style Sauce",
+   "img": "img/double-smash-burgers-meal-prep-jack-ovens.jpg",
+   "t": 1,
+   "servings": 4,
+   "unit": "burger",
+   "time": 30,
+   "macros": {
+    "cal": 492,
+    "protein": 54,
+    "carbs": 30,
+    "fat": 18
+   },
+   "stated": [
+    "cal",
+    "protein"
+   ],
+   "tags": [
+    "Meal prep",
+    "High protein",
+    "Beef",
+    "Ground beef",
+    "Burgers",
+    "Main meal",
+    "Freezer friendly"
+   ],
+   "groups": [
+    {
+     "name": "Burger patties",
+     "items": [
+      {
+       "i": "lean beef mince (10% fat)",
+       "a": "Meat",
+       "q": 600,
+       "u": "g"
+      },
+      {
+       "i": "light cheese slices",
+       "a": "Dairy",
+       "q": 8
+      },
+      {
+       "i": "burger buns",
+       "a": "Bakery",
+       "q": 4
+      },
+      {
+       "i": "smoked paprika",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "onion powder",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "fine salt",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "black pepper",
+       "a": "Pantry",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "spray oil",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "pickles (optional)",
+       "a": "Pantry"
+      }
+     ]
+    },
+    {
+     "name": "Outback-style sauce",
+     "items": [
+      {
+       "i": "0% Greek yogurt",
+       "a": "Dairy",
+       "q": 115,
+       "u": "g"
+      },
+      {
+       "i": "smoked paprika",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "garlic powder",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "tomato ketchup",
+       "a": "Pantry",
+       "q": 2,
+       "u": "tsp"
+      },
+      {
+       "i": "creamed horseradish",
+       "a": "Pantry",
+       "q": 2,
+       "u": "tsp"
+      },
+      {
+       "i": "Worcestershire sauce",
+       "a": "Pantry",
+       "q": 2,
+       "u": "tsp"
+      },
+      {
+       "i": "salt and ground white pepper",
+       "a": "Pantry"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Sauce",
+     "Mix the yogurt, ketchup, horseradish, Worcestershire, paprika and garlic powder; season with salt and pepper (a squeeze of lemon if you like) and chill."
+    ],
+    [
+     "Portion",
+     "Weigh the beef into 8 balls of about 75 g and roll them. They can be made up to 3 days ahead."
+    ],
+    [
+     "Smash",
+     "Heat a pan until lightly smoking, spray with oil, add 2 balls and smash flat under a piece of baking paper. Sprinkle with the paprika and onion powder mix, salt and pepper."
+    ],
+    [
+     "Cheese",
+     "After 1–1½ minutes flip, top each with a cheese slice and cook 30–45 seconds until melted. Stack one patty on the other and rest on a tray; repeat with the rest."
+    ],
+    [
+     "Toast",
+     "Wipe out the cooled pan and toast the buns over medium-high, 30–40 seconds on the cut side and about 20 on the other."
+    ],
+    [
+     "Build",
+     "Spread sauce on both halves, add the double patty and pickles if using, and close."
+    ],
+    [
+     "Store",
+     "Wrap or box them: 4 days in the fridge, up to 3 months frozen. Thaw overnight and reheat the patties separately (microwave, oven or air fryer) so the bun stays dry; add any fresh salad after reheating."
+    ]
+   ],
+   "notes": "Ingredients and macros (per burger) are from the video description; the method is from the video. Full recipe: chefjackovens.com/low-calorie-double-smash-burgers/ Carbs and fat are estimates (the creator gives calories and protein only)."
+  }
+ ]
+}

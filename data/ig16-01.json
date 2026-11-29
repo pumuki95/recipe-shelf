@@ -1,0 +1,190 @@
+{
+ "src": {
+  "key": "DgKhLX1htZo",
+  "platform": "Instagram",
+  "creator": "Joy to the Food (Mika Kinney)",
+  "title": "High Protein Cottage Cheese Cinnamon Rolls",
+  "url": "https://www.instagram.com/p/DgKhLX1htZo/",
+  "recipes": 1,
+  "added": "2026-11-29T16:19:46+00:00"
+ },
+ "recipes": [
+  {
+   "id": "cottage-cheese-cinnamon-rolls-joy",
+   "title": "High Protein Cottage Cheese Cinnamon Rolls",
+   "img": "img/cottage-cheese-cinnamon-rolls-joy.jpg",
+   "gallery": [
+    "img/p/cottage-cheese-cinnamon-rolls-joy-1.jpg"
+   ],
+   "galleryRatio": "1/1",
+   "t": 0,
+   "servings": 8,
+   "unit": "roll",
+   "time": "3 h",
+   "macros": {
+    "cal": 405,
+    "protein": 14,
+    "carbs": 70,
+    "fat": 8,
+    "fiber": 1.6,
+    "sugar": 25
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat",
+    "fiber",
+    "sugar"
+   ],
+   "tags": [
+    "Dessert",
+    "Breakfast",
+    "Baked",
+    "High protein",
+    "Cottage cheese",
+    "Vegetarian"
+   ],
+   "groups": [
+    {
+     "name": "Dough",
+     "items": [
+      {
+       "i": "active dry or instant yeast",
+       "a": "Baking",
+       "q": 2.25,
+       "u": "tsp"
+      },
+      {
+       "i": "hot water (about 110°F)",
+       "a": "Pantry",
+       "q": 0.33,
+       "u": "cup"
+      },
+      {
+       "i": "white sugar",
+       "a": "Baking",
+       "q": 3,
+       "u": "tbsp"
+      },
+      {
+       "i": "egg whites (7–8 eggs)",
+       "a": "Dairy",
+       "q": 1,
+       "u": "cup"
+      },
+      {
+       "i": "cottage cheese, blended",
+       "a": "Dairy",
+       "q": 1,
+       "u": "cup"
+      },
+      {
+       "i": "bread flour",
+       "a": "Baking",
+       "q": 4.33,
+       "u": "cup"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry",
+       "q": 2,
+       "u": "tsp"
+      }
+     ]
+    },
+    {
+     "name": "Filling",
+     "items": [
+      {
+       "i": "salted butter, softened",
+       "a": "Dairy",
+       "q": 2,
+       "u": "tbsp"
+      },
+      {
+       "i": "brown sugar (or white)",
+       "a": "Baking",
+       "q": 0.5,
+       "u": "cup"
+      },
+      {
+       "i": "ground cinnamon",
+       "a": "Spices",
+       "q": 1.5,
+       "u": "tbsp"
+      }
+     ]
+    },
+    {
+     "name": "Cream cheese frosting",
+     "items": [
+      {
+       "i": "light whipped cream cheese",
+       "a": "Dairy",
+       "q": 4,
+       "u": "oz"
+      },
+      {
+       "i": "powdered sugar",
+       "a": "Baking",
+       "q": 0.75,
+       "u": "cup"
+      },
+      {
+       "i": "cottage cheese, blended",
+       "a": "Dairy",
+       "q": 0.5,
+       "u": "cup"
+      },
+      {
+       "i": "vanilla extract",
+       "a": "Baking",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Bloom",
+     "Stir the hot water and sugar together, sprinkle in the yeast and leave about 5 minutes until bubbly."
+    ],
+    [
+     "Wet mix",
+     "Blend the egg whites, salt and cottage cheese until completely smooth, then stir into the yeast."
+    ],
+    [
+     "Dough",
+     "Mix in the flour to a shaggy dough, then knead 3–4 minutes with a dough hook (8–10 by hand) until elastic. It's a wet dough; add a little flour if needed."
+    ],
+    [
+     "Rise",
+     "Put in an oiled bowl, cover and leave somewhere warm about 2 hours until doubled (or up to 12 hours in the fridge; bring back to room temperature before rolling)."
+    ],
+    [
+     "Fill",
+     "Punch down and roll to about 18×14 in, ½ in thick. Spread with the butter leaving a ½ in border, then sprinkle with the mixed cinnamon and brown sugar."
+    ],
+    [
+     "Roll & cut",
+     "Roll up tightly from the short end, trim the ends and cut into even rolls. Set in a greased 9×13 pan, cover and rise 30–40 minutes until puffy and touching."
+    ],
+    [
+     "Bake",
+     "Bake at 350°F (175°C) for 20–25 minutes until just barely tan; slightly under-baked keeps the centres gooey."
+    ],
+    [
+     "Frost",
+     "Blend the ½ cup cottage cheese smooth, then beat with the powdered sugar, cream cheese, vanilla and salt until fluffy. Cool the rolls 5–10 minutes and frost."
+    ]
+   ],
+   "notes": "Recipe and nutrition (per roll) are from Joy to the Food (joytothefood.com), linked from the post. The card says 8 servings, but the method cuts the log into 10 rolls; at 10, each roll is about 324 cal and 11 g protein. Keeps 4 days in the fridge; freeze baked, unfrosted rolls up to 2 months. Reheat 15–30 s in the microwave, then frost."
+  }
+ ]
+}

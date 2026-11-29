@@ -1,0 +1,131 @@
+{
+ "src": {
+  "key": "banksalisa-chocolate-lava-cake",
+  "platform": "Substack",
+  "creator": "Alisa · That Tastes Delish",
+  "title": "Healthy Chocolate Lava Cake",
+  "url": "https://banksalisa.substack.com/p/healthy-chocolate-lava-cake-314",
+  "recipes": 1,
+  "linkLabel": "Read the recipe on Substack",
+  "added": "2026-11-29T16:18:46+00:00"
+ },
+ "recipes": [
+  {
+   "id": "banana-chocolate-lava-cakes-alisa",
+   "title": "Banana Chocolate Lava Cakes",
+   "t": 0,
+   "servings": 4,
+   "unit": "cake",
+   "time": "20 min",
+   "macros": {
+    "cal": 417,
+    "protein": 13,
+    "carbs": 33,
+    "fat": 22,
+    "fiber": 3
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat",
+    "fiber"
+   ],
+   "tags": [
+    "Dessert",
+    "Breakfast",
+    "Baked",
+    "Chocolate",
+    "Banana",
+    "Gluten-free",
+    "No refined sugar",
+    "Vegetarian"
+   ],
+   "groups": [
+    {
+     "name": "Lava cakes",
+     "items": [
+      {
+       "i": "medium bananas, mashed (~200 g)",
+       "a": "Produce",
+       "q": 2
+      },
+      {
+       "i": "eggs",
+       "a": "Dairy",
+       "q": 2
+      },
+      {
+       "i": "maple syrup or honey (¼ cup)",
+       "a": "Pantry",
+       "q": 60,
+       "u": "g"
+      },
+      {
+       "i": "runny nut butter (½ cup)",
+       "a": "Pantry",
+       "q": 128,
+       "u": "g"
+      },
+      {
+       "i": "chocolate protein powder (2 scoops, optional; plant-based to keep it dairy-free)",
+       "a": "Pantry",
+       "q": 70,
+       "u": "g"
+      },
+      {
+       "i": "unsweetened cocoa powder (2 tbsp)",
+       "a": "Baking",
+       "q": 10,
+       "u": "g"
+      },
+      {
+       "i": "vanilla extract",
+       "a": "Baking",
+       "q": 1.5,
+       "u": "tsp"
+      },
+      {
+       "i": "kosher salt",
+       "a": "Pantry",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "baking soda",
+       "a": "Baking",
+       "q": 0.75,
+       "u": "tsp"
+      },
+      {
+       "i": "chocolate chips (3 tbsp; Lily's to keep it refined-sugar-free), divided",
+       "a": "Baking",
+       "q": 45,
+       "u": "g"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Batter",
+     "Blend or whisk everything except the chocolate chips until smooth."
+    ],
+    [
+     "Fill",
+     "Divide between 4 oven-safe ramekins (about 135 g each), press the chocolate chips into the centre and cover them with batter."
+    ],
+    [
+     "Bake",
+     "Bake at 350°F (175°C) for 10–12 minutes until set on the outside but still molten in the middle. Serve warm."
+    ]
+   ],
+   "notes": "Recipe and macros (per cake) are the creator's. The protein powder is optional; the macros likely include it.",
+   "gallery": [
+    "img/p/banana-chocolate-lava-cakes-alisa-1.jpg"
+   ],
+   "galleryRatio": "1003/1400",
+   "img": "img/banana-chocolate-lava-cakes-alisa.jpg"
+  }
+ ]
+}

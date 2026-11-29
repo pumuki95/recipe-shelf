@@ -1,0 +1,215 @@
+{
+ "src": {
+  "key": "banksalisa-banana-bread-cinnamon-rolls",
+  "platform": "Substack",
+  "creator": "Alisa · That Tastes Delish",
+  "title": "High Protein Banana Bread Cinnamon Rolls",
+  "url": "https://banksalisa.substack.com/p/high-protein-banana-bread-cinnamon",
+  "recipes": 1,
+  "linkLabel": "Read the recipe on Substack",
+  "added": "2026-11-29T16:18:46+00:00"
+ },
+ "recipes": [
+  {
+   "id": "banana-bread-protein-cinnamon-rolls-alisa",
+   "title": "Banana Bread Protein Cinnamon Rolls",
+   "t": 0,
+   "servings": 12,
+   "unit": "roll",
+   "time": "2 h 45 min",
+   "macros": {
+    "cal": 297,
+    "protein": 12,
+    "carbs": 52,
+    "fat": 3,
+    "sugar": 8
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat",
+    "sugar"
+   ],
+   "tags": [
+    "Dessert",
+    "Breakfast",
+    "Baked",
+    "High protein",
+    "Vegetarian",
+    "Cottage cheese",
+    "Banana"
+   ],
+   "groups": [
+    {
+     "name": "Dough",
+     "items": [
+      {
+       "i": "instant dry yeast (½ tbsp)",
+       "a": "Baking",
+       "q": 5,
+       "u": "g"
+      },
+      {
+       "i": "warm water (¼ cup)",
+       "a": "Pantry",
+       "q": 52,
+       "u": "g"
+      },
+      {
+       "i": "honey, to activate the yeast",
+       "a": "Pantry",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "egg whites (1 cup)",
+       "a": "Dairy",
+       "q": 240,
+       "u": "g"
+      },
+      {
+       "i": "low-fat cottage cheese (1 cup)",
+       "a": "Dairy",
+       "q": 230,
+       "u": "g"
+      },
+      {
+       "i": "banana (~90 g)",
+       "a": "Produce",
+       "q": 1
+      },
+      {
+       "i": "all-purpose flour (about 5 cups), plus more for dusting",
+       "a": "Baking",
+       "q": 600,
+       "u": "g"
+      },
+      {
+       "i": "kosher salt (½ tbsp)",
+       "a": "Pantry",
+       "q": 5,
+       "u": "g"
+      }
+     ]
+    },
+    {
+     "name": "Filling",
+     "items": [
+      {
+       "i": "butter, softened",
+       "a": "Dairy",
+       "q": 2,
+       "u": "tbsp"
+      },
+      {
+       "i": "small banana (~90 g), mashed",
+       "a": "Produce",
+       "q": 1
+      },
+      {
+       "i": "brown sugar (or ¼ cup brown sugar + 2 tbsp monkfruit)",
+       "a": "Baking",
+       "q": 0.33,
+       "u": "cup"
+      },
+      {
+       "i": "ground cinnamon",
+       "a": "Spices",
+       "q": 1,
+       "u": "tbsp"
+      }
+     ]
+    },
+    {
+     "name": "Cream cheese frosting",
+     "items": [
+      {
+       "i": "cream cheese",
+       "a": "Dairy",
+       "q": 2,
+       "u": "oz"
+      },
+      {
+       "i": "low-fat cottage cheese, blended (½ cup)",
+       "a": "Dairy",
+       "q": 110,
+       "u": "g"
+      },
+      {
+       "i": "vanilla extract",
+       "a": "Baking",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "cinnamon",
+       "a": "Spices",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "powdered sugar (⅓ cup)",
+       "a": "Baking",
+       "q": 45,
+       "u": "g"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry"
+      },
+      {
+       "i": "small banana (~90 g)",
+       "a": "Produce",
+       "q": 1
+      },
+      {
+       "i": "seared banana slices, to top (optional)",
+       "a": "Produce"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Activate",
+     "Mix the warm water, yeast and honey in a large bowl and leave about 5 minutes until bubbly."
+    ],
+    [
+     "Wet mix",
+     "Blend the egg whites, cottage cheese and banana in a food processor (keep it for the frosting) and pour into the yeast."
+    ],
+    [
+     "Flour",
+     "Stir in half the flour, then up to 480 g in total; add the rest a little at a time until the dough is only lightly sticky (it varies with climate)."
+    ],
+    [
+     "Knead & rise",
+     "Knead about 3 minutes with a stand or hand mixer, cover and leave somewhere warm 1–2 hours until doubled."
+    ],
+    [
+     "Fill",
+     "Roll out on a floured surface to about 1 cm thick. Mash the softened butter with the banana, sugar and cinnamon and spread it to the edges."
+    ],
+    [
+     "Roll",
+     "Cut 12 strips with a pizza cutter, roll each up and set them in 2 parchment-lined 9×13 pans. Proof 30 minutes more."
+    ],
+    [
+     "Bake",
+     "Bake at 350°F (175°C) for 15–20 minutes until just lightly golden; don't over-bake."
+    ],
+    [
+     "Frost",
+     "Blend the cream cheese, cottage cheese, powdered sugar, vanilla, cinnamon, salt and banana, spread over the warm rolls and top with seared banana if you like."
+    ]
+   ],
+   "notes": "Recipe and macros (per roll) are the creator's; no protein powder. Time includes the 1–2 hour rise.",
+   "gallery": [
+    "img/p/banana-bread-protein-cinnamon-rolls-alisa-1.jpg"
+   ],
+   "galleryRatio": "850/1500",
+   "img": "img/banana-bread-protein-cinnamon-rolls-alisa.jpg"
+  }
+ ]
+}

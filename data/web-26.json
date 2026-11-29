@@ -1,0 +1,105 @@
+{
+ "src": {
+  "key": "eatswithjamie-lentil-quinoa-wraps",
+  "platform": "Website",
+  "creator": "Eats With Jamie",
+  "title": "3-Ingredient Lentil & Quinoa Wraps",
+  "url": "https://eatswithjamie.com/recipe/3-ingredient-lentil-quinoa-wraps/",
+  "recipes": 1,
+  "linkLabel": "Open the recipe on Eats With Jamie",
+  "added": "2026-11-29T16:18:46+00:00"
+ },
+ "recipes": [
+  {
+   "id": "lentil-quinoa-wraps-jamie",
+   "title": "3-Ingredient Lentil & Quinoa Wraps",
+   "img": "img/lentil-quinoa-wraps-jamie.jpg",
+   "gallery": [
+    "img/p/lentil-quinoa-wraps-jamie-1.jpg"
+   ],
+   "galleryRatio": "825/1400",
+   "t": 0,
+   "servings": 10,
+   "unit": "wrap",
+   "time": "55 min + 8 h soak",
+   "macros": {
+    "cal": 66,
+    "protein": 3.5,
+    "carbs": 12,
+    "fat": 0.5,
+    "fiber": 1.5,
+    "sugar": 0.5
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat",
+    "fiber",
+    "sugar"
+   ],
+   "tags": [
+    "Wraps",
+    "Vegan",
+    "Vegetarian",
+    "Gluten-free",
+    "Dairy-free",
+    "Blender",
+    "Meal prep",
+    "Freezer friendly"
+   ],
+   "groups": [
+    {
+     "name": "Wraps",
+     "items": [
+      {
+       "i": "red lentils",
+       "a": "Pantry",
+       "q": 0.5,
+       "u": "cup"
+      },
+      {
+       "i": "quinoa",
+       "a": "Pantry",
+       "q": 0.5,
+       "u": "cup"
+      },
+      {
+       "i": "water, plus filtered water for soaking",
+       "a": "Pantry",
+       "q": 1.5,
+       "u": "cup"
+      },
+      {
+       "i": "salt (optional)",
+       "a": "Pantry"
+      },
+      {
+       "i": "oil spray, if your pan isn't non-stick",
+       "a": "Pantry"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Soak",
+     "Rinse and drain the lentils and quinoa, cover with filtered water and refrigerate overnight or at least 8 hours."
+    ],
+    [
+     "Blend",
+     "Drain, then blend with 1½ cups water on high until completely smooth."
+    ],
+    [
+     "Cook",
+     "Heat a medium pan over low-medium heat (lightly sprayed if not non-stick). Ladle in batter and spread into a circle; cook about 3 minutes, flip and cook 1–2 minutes more."
+    ],
+    [
+     "Serve",
+     "Repeat with the rest of the batter. Best eaten fresh while soft and pliable; leftover batter keeps in the fridge, and cooked wraps freeze well."
+    ]
+   ],
+   "notes": "Recipe and nutrition (per wrap, without fillings) are the creator's. A longer soak gives a stronger, slightly fermented bean flavour. Fill like a sandwich wrap, quesadilla, burrito, or sweet or savoury crêpe."
+  }
+ ]
+}

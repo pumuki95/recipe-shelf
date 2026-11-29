@@ -1,0 +1,140 @@
+{
+ "src": {
+  "key": "banksalisa-banana-bread-pancakes",
+  "platform": "Substack",
+  "creator": "Alisa · That Tastes Delish",
+  "title": "High Protein Banana Bread Pancakes",
+  "url": "https://banksalisa.substack.com/p/high-protein-banana-bread-pancakes",
+  "recipes": 1,
+  "linkLabel": "Read the recipe on Substack",
+  "added": "2026-11-29T16:18:46+00:00"
+ },
+ "recipes": [
+  {
+   "id": "banana-bread-protein-pancakes-alisa",
+   "title": "Banana Bread Protein Pancakes",
+   "t": 0,
+   "servings": 6,
+   "unit": "serving (3 pancakes)",
+   "time": "20 min",
+   "macros": {
+    "cal": 248,
+    "protein": 18,
+    "carbs": 34,
+    "fat": 4,
+    "fiber": 4
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat",
+    "fiber"
+   ],
+   "tags": [
+    "Breakfast",
+    "High protein",
+    "Banana",
+    "Blender",
+    "Cottage cheese",
+    "Vegetarian"
+   ],
+   "groups": [
+    {
+     "name": "Pancakes",
+     "items": [
+      {
+       "i": "old-fashioned oats (2 cups)",
+       "a": "Baking",
+       "q": 250,
+       "u": "g"
+      },
+      {
+       "i": "very ripe bananas (~200–225 g), 1 kept for topping",
+       "a": "Produce",
+       "q": 2
+      },
+      {
+       "i": "cottage cheese, blended (1 cup; or dairy-free yogurt)",
+       "a": "Dairy",
+       "q": 226,
+       "u": "g"
+      },
+      {
+       "i": "eggs",
+       "a": "Dairy",
+       "q": 2
+      },
+      {
+       "i": "monkfruit or regular maple syrup (¼ cup, optional)",
+       "a": "Pantry",
+       "q": 60,
+       "u": "g"
+      },
+      {
+       "i": "protein powder (2 scoops)",
+       "a": "Pantry",
+       "q": 64,
+       "u": "g"
+      },
+      {
+       "i": "vanilla extract",
+       "a": "Baking",
+       "q": 2,
+       "u": "tsp"
+      },
+      {
+       "i": "kosher salt",
+       "a": "Pantry",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "baking soda",
+       "a": "Baking",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "butter or cooking spray, for the pan",
+       "a": "Dairy"
+      }
+     ]
+    },
+    {
+     "name": "To serve",
+     "items": [
+      {
+       "i": "maple or caramel syrup",
+       "a": "Pantry"
+      },
+      {
+       "i": "banana slices",
+       "a": "Produce"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Batter",
+     "Blend everything except one banana for about 1 minute, until the oats are finely ground."
+    ],
+    [
+     "Cook",
+     "Heat a griddle over medium heat with butter or spray and cook the pancakes until golden on both sides (makes about 18)."
+    ],
+    [
+     "Serve",
+     "Top with sliced banana and syrup."
+    ]
+   ],
+   "notes": "Recipe and macros (per 3 pancakes) are the creator's; the title gives 18.4 g protein. The post doesn't say how much batter per pancake.",
+   "gallery": [
+    "img/p/banana-bread-protein-pancakes-alisa-1.jpg"
+   ],
+   "galleryRatio": "796/1400",
+   "img": "img/banana-bread-protein-pancakes-alisa.jpg"
+  }
+ ]
+}
