@@ -1,0 +1,679 @@
+{
+ "src": {
+  "key": "pdf-lazy-dinners-vol6",
+  "platform": "Recipe PDF",
+  "creator": "5 Lazy Dinners Under 450 Calories",
+  "title": "5 Lazy Dinners Under 450 Calories, Vol. 6",
+  "recipes": 5,
+  "added": "2026-11-29T16:26:56+00:00"
+ },
+ "recipes": [
+  {
+   "id": "loaded-mash-bbq-chicken-bowl",
+   "title": "Loaded Mash BBQ Chicken Bowl",
+   "img": "img/loaded-mash-bbq-chicken-bowl.jpg",
+   "gallery": [
+    "img/p/loaded-mash-bbq-chicken-bowl-1.jpg"
+   ],
+   "galleryRatio": "1086/1448",
+   "t": 0,
+   "servings": 1,
+   "unit": "serving",
+   "time": 35,
+   "macros": {
+    "cal": 432,
+    "protein": 48,
+    "carbs": 42,
+    "fat": 10
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Main meal",
+    "High protein",
+    "Chicken",
+    "Air fryer",
+    "Potatoes",
+    "Low calorie"
+   ],
+   "groups": [
+    {
+     "name": "Bowl",
+     "items": [
+      {
+       "i": "chicken breast, raw",
+       "a": "Meat",
+       "q": 125,
+       "u": "g"
+      },
+      {
+       "i": "potatoes",
+       "a": "Produce",
+       "q": 250,
+       "u": "g"
+      },
+      {
+       "i": "light butter",
+       "a": "Dairy",
+       "q": 7.5,
+       "u": "g"
+      },
+      {
+       "i": "semi-skimmed milk",
+       "a": "Dairy",
+       "q": 40,
+       "u": "ml"
+      },
+      {
+       "i": "red onion, diced",
+       "a": "Produce",
+       "q": 0.5
+      },
+      {
+       "i": "garlic clove, crushed",
+       "a": "Produce",
+       "q": 0.5
+      },
+      {
+       "i": "chicken stock",
+       "a": "Pantry",
+       "q": 100,
+       "u": "ml"
+      },
+      {
+       "i": "BBQ sauce",
+       "a": "Pantry",
+       "q": 30,
+       "u": "g"
+      },
+      {
+       "i": "Worcestershire sauce",
+       "a": "Pantry",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "bacon rasher, diced",
+       "a": "Meat",
+       "q": 1
+      },
+      {
+       "i": "reduced-fat cheddar, grated",
+       "a": "Dairy",
+       "q": 17.5,
+       "u": "g"
+      },
+      {
+       "i": "mozzarella, grated",
+       "a": "Dairy",
+       "q": 7.5,
+       "u": "g"
+      },
+      {
+       "i": "salt and pepper",
+       "a": "Pantry"
+      },
+      {
+       "i": "fresh parsley, chopped",
+       "a": "Produce"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Chicken",
+     "Season the chicken with salt and pepper and air fry at 200°C (400°F) for 12–15 minutes until cooked through, then shred with two forks."
+    ],
+    [
+     "Mash",
+     "Meanwhile boil the potatoes until tender, drain and mash with the butter, milk, salt and pepper."
+    ],
+    [
+     "Bacon",
+     "Fry the bacon until crisp and scoop it out; soften the onion and garlic in the same pan."
+    ],
+    [
+     "BBQ sauce",
+     "Add the stock, BBQ sauce and Worcestershire and simmer 5 minutes. Stir in the chicken and cook until the sauce coats it."
+    ],
+    [
+     "Load",
+     "Spoon the mash into an ovenproof bowl and top with the BBQ chicken, both cheeses and the bacon."
+    ],
+    [
+     "Grill",
+     "Grill 1–2 minutes until the cheese melts, then finish with parsley."
+    ]
+   ],
+   "notes": "From your PDF (5 Lazy Dinners Under 450 Calories, Vol. 6). Recipe and macros are for one serving."
+  },
+  {
+   "id": "creamy-korean-beef-bulgogi-rice-bowl",
+   "title": "Creamy Korean Beef Bulgogi Rice Bowl",
+   "img": "img/creamy-korean-beef-bulgogi-rice-bowl.jpg",
+   "gallery": [
+    "img/p/creamy-korean-beef-bulgogi-rice-bowl-1.jpg"
+   ],
+   "galleryRatio": "1199/1312",
+   "t": 0,
+   "servings": 1,
+   "unit": "serving",
+   "time": 15,
+   "macros": {
+    "cal": 422,
+    "protein": 35,
+    "carbs": 40,
+    "fat": 14
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Main meal",
+    "High protein",
+    "Beef",
+    "Ground beef",
+    "Rice bowl",
+    "Korean-inspired",
+    "Low calorie",
+    "Meal prep"
+   ],
+   "groups": [
+    {
+     "name": "Beef",
+     "items": [
+      {
+       "i": "lean beef mince",
+       "a": "Meat",
+       "q": 125,
+       "u": "g"
+      },
+      {
+       "i": "onion, diced",
+       "a": "Produce",
+       "q": 0.25
+      },
+      {
+       "i": "garlic clove, crushed",
+       "a": "Produce",
+       "q": 0.5
+      },
+      {
+       "i": "grated ginger",
+       "a": "Produce",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "reduced-salt soy sauce",
+       "a": "International",
+       "q": 2,
+       "u": "tsp"
+      },
+      {
+       "i": "brown sugar",
+       "a": "Baking",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "sesame oil",
+       "a": "International",
+       "q": 0.25,
+       "u": "tsp"
+      },
+      {
+       "i": "cooked white rice",
+       "a": "Pantry",
+       "q": 100,
+       "u": "g"
+      }
+     ]
+    },
+    {
+     "name": "Creamy sauce & topping",
+     "items": [
+      {
+       "i": "gochujang sauce (Mr Chen's)",
+       "a": "International",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "light mayo",
+       "a": "Pantry",
+       "q": 10,
+       "u": "g"
+      },
+      {
+       "i": "rice vinegar",
+       "a": "International",
+       "q": 0.25,
+       "u": "tsp"
+      },
+      {
+       "i": "honey",
+       "a": "Pantry",
+       "q": 0.25,
+       "u": "tsp"
+      },
+      {
+       "i": "spring onion",
+       "a": "Produce",
+       "q": 0.5
+      },
+      {
+       "i": "sesame seeds",
+       "a": "International"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Brown",
+     "Brown the mince in a large pan, breaking it up."
+    ],
+    [
+     "Aromatics",
+     "Add the onion, garlic and ginger and stir 1–2 minutes until fragrant."
+    ],
+    [
+     "Glaze",
+     "Stir in the soy sauce, brown sugar and sesame oil and cook another minute or two until glossy."
+    ],
+    [
+     "Sauce",
+     "Mix the gochujang, mayo, rice vinegar and honey until smooth."
+    ],
+    [
+     "Serve",
+     "Spoon the beef over the rice, drizzle with the creamy sauce and finish with spring onion and sesame seeds."
+    ]
+   ],
+   "notes": "From your PDF (5 Lazy Dinners Under 450 Calories, Vol. 6). Ingredients and macros are for one bowl (the method mentions splitting between four bowls, so scale up for meal prep)."
+  },
+  {
+   "id": "honey-sesame-chicken-bowl",
+   "title": "Honey Sesame Chicken Bowl",
+   "img": "img/honey-sesame-chicken-bowl.jpg",
+   "gallery": [
+    "img/p/honey-sesame-chicken-bowl-1.jpg"
+   ],
+   "galleryRatio": "1198/1313",
+   "t": 0,
+   "servings": 1,
+   "unit": "serving",
+   "time": 25,
+   "macros": {
+    "cal": 398,
+    "protein": 41,
+    "carbs": 42,
+    "fat": 7
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Main meal",
+    "High protein",
+    "Chicken",
+    "Air fryer",
+    "Rice bowl",
+    "Low calorie"
+   ],
+   "groups": [
+    {
+     "name": "Chicken",
+     "items": [
+      {
+       "i": "chicken breast, raw, cubed",
+       "a": "Meat",
+       "q": 150,
+       "u": "g"
+      },
+      {
+       "i": "cornflour",
+       "a": "Baking",
+       "q": 1.5,
+       "u": "tsp"
+      },
+      {
+       "i": "garlic powder",
+       "a": "Spices",
+       "q": 0.25,
+       "u": "tsp"
+      },
+      {
+       "i": "onion powder",
+       "a": "Spices",
+       "q": 0.25,
+       "u": "tsp"
+      },
+      {
+       "i": "salt and pepper",
+       "a": "Pantry"
+      },
+      {
+       "i": "olive oil",
+       "a": "Pantry",
+       "q": 0.25,
+       "u": "tsp"
+      },
+      {
+       "i": "broccoli florets",
+       "a": "Produce",
+       "q": 50,
+       "u": "g"
+      },
+      {
+       "i": "spring onion, thinly sliced",
+       "a": "Produce",
+       "q": 0.5
+      },
+      {
+       "i": "sesame seeds",
+       "a": "International",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "cooked rice (amount not given)",
+       "a": "Pantry"
+      }
+     ]
+    },
+    {
+     "name": "Sauce",
+     "items": [
+      {
+       "i": "honey",
+       "a": "Pantry",
+       "q": 10,
+       "u": "g"
+      },
+      {
+       "i": "reduced-salt soy sauce",
+       "a": "International",
+       "q": 8,
+       "u": "ml"
+      },
+      {
+       "i": "garlic clove, crushed",
+       "a": "Produce",
+       "q": 0.25
+      },
+      {
+       "i": "sesame oil",
+       "a": "International",
+       "q": 0.25,
+       "u": "tsp"
+      },
+      {
+       "i": "white vinegar",
+       "a": "Pantry",
+       "q": 0.25,
+       "u": "tsp"
+      },
+      {
+       "i": "chicken stock",
+       "a": "Pantry",
+       "q": 40,
+       "u": "ml"
+      },
+      {
+       "i": "cornflour mixed with 1 tsp water",
+       "a": "Baking",
+       "q": 1,
+       "u": "tsp"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Coat",
+     "Toss the chicken with the olive oil, cornflour, garlic and onion powder, salt and pepper."
+    ],
+    [
+     "Air fry",
+     "Air fry at 200°C (400°F) for 12–14 minutes until golden, shaking halfway."
+    ],
+    [
+     "Broccoli",
+     "Meanwhile steam or microwave the broccoli until just tender."
+    ],
+    [
+     "Sauce",
+     "Simmer the honey, soy, garlic, sesame oil, vinegar and stock, then stir in the cornflour slurry and bubble 1–2 minutes until thick."
+    ],
+    [
+     "Serve",
+     "Toss the chicken and sesame seeds through the sauce and spoon over rice with the broccoli; top with spring onion."
+    ]
+   ],
+   "notes": "From your PDF (5 Lazy Dinners Under 450 Calories, Vol. 6). Recipe and macros are for one serving; the rice amount isn't listed, so it may not be in the macros."
+  },
+  {
+   "id": "peri-peri-chicken-wraps",
+   "title": "Peri Peri Chicken Wraps",
+   "img": "img/peri-peri-chicken-wraps.jpg",
+   "gallery": [
+    "img/p/peri-peri-chicken-wraps-1.jpg"
+   ],
+   "galleryRatio": "1448/1086",
+   "t": 0,
+   "servings": 1,
+   "unit": "serving",
+   "time": 15,
+   "macros": {
+    "cal": 398,
+    "protein": 44,
+    "carbs": 18,
+    "fat": 18
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Main meal",
+    "High protein",
+    "Chicken",
+    "Air fryer",
+    "Wraps",
+    "Cottage cheese",
+    "Low carb",
+    "Low calorie"
+   ],
+   "groups": [
+    {
+     "name": "Wraps",
+     "items": [
+      {
+       "i": "chicken breast, raw",
+       "a": "Meat",
+       "q": 120,
+       "u": "g"
+      },
+      {
+       "i": "peri peri seasoning",
+       "a": "Spices",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "high-protein low-carb mini wraps (about 50 g)",
+       "a": "Bakery",
+       "q": 2
+      },
+      {
+       "i": "avocado",
+       "a": "Produce",
+       "q": 30,
+       "u": "g"
+      },
+      {
+       "i": "cottage cheese",
+       "a": "Dairy",
+       "q": 40,
+       "u": "g"
+      },
+      {
+       "i": "red onion, finely diced",
+       "a": "Produce",
+       "q": 0.25
+      },
+      {
+       "i": "light shredded tasty cheese",
+       "a": "Dairy",
+       "q": 15,
+       "u": "g"
+      },
+      {
+       "i": "peri peri mayonnaise",
+       "a": "Pantry",
+       "q": 10,
+       "u": "g"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Chicken",
+     "Coat the chicken in peri peri seasoning and air fry at 200°C (400°F) for 10–12 minutes until cooked through."
+    ],
+    [
+     "Spread",
+     "Mash the avocado onto the wraps and spread the cottage cheese over."
+    ],
+    [
+     "Fill",
+     "Slice the chicken onto the wraps and add the red onion and cheese."
+    ],
+    [
+     "Finish",
+     "Drizzle with peri peri mayo, fold and eat."
+    ]
+   ],
+   "notes": "From your PDF (5 Lazy Dinners Under 450 Calories, Vol. 6). Recipe and macros are for one serving."
+  },
+  {
+   "id": "chicken-caesar-smashed-tacos",
+   "title": "Chicken Caesar Smashed Tacos",
+   "img": "img/chicken-caesar-smashed-tacos.jpg",
+   "gallery": [
+    "img/p/chicken-caesar-smashed-tacos-1.jpg"
+   ],
+   "galleryRatio": "1102/1428",
+   "t": 0,
+   "servings": 1,
+   "unit": "serving",
+   "time": 15,
+   "macros": {
+    "cal": 428,
+    "protein": 42,
+    "carbs": 28,
+    "fat": 16
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Main meal",
+    "High protein",
+    "Chicken",
+    "Ground chicken",
+    "Tacos",
+    "Low calorie"
+   ],
+   "groups": [
+    {
+     "name": "Tacos",
+     "items": [
+      {
+       "i": "chicken mince, raw",
+       "a": "Meat",
+       "q": 150,
+       "u": "g"
+      },
+      {
+       "i": "mini soft taco wraps",
+       "a": "Bakery",
+       "q": 2
+      },
+      {
+       "i": "small cos lettuce, shredded",
+       "a": "Produce",
+       "q": 0.5
+      },
+      {
+       "i": "light tasty cheese, grated",
+       "a": "Dairy",
+       "q": 30,
+       "u": "g"
+      },
+      {
+       "i": "light Caesar dressing",
+       "a": "Pantry",
+       "q": 10,
+       "u": "g"
+      },
+      {
+       "i": "grated parmesan",
+       "a": "Dairy",
+       "q": 5,
+       "u": "g"
+      },
+      {
+       "i": "olive oil",
+       "a": "Pantry",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "salt and pepper",
+       "a": "Pantry"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Chicken",
+     "Heat the oil in a pan over medium heat, add the chicken mince, season and break it up; cook until lightly browned and cooked through."
+    ],
+    [
+     "Crisp",
+     "Meanwhile crisp the taco wraps in the oven or air fryer."
+    ],
+    [
+     "Build",
+     "Split the chicken between the wraps and pile on the lettuce and cheese."
+    ],
+    [
+     "Finish",
+     "Drizzle with Caesar dressing and sprinkle with parmesan."
+    ]
+   ],
+   "notes": "From your PDF (5 Lazy Dinners Under 450 Calories, Vol. 6). Recipe and macros are for one serving."
+  }
+ ]
+}

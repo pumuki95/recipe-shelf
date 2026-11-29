@@ -265,7 +265,8 @@
   "protein-doner-kebab",
   "honey-bbq-chicken-quesadillas",
   "beef-burger-sauce-protein-quesadillas",
-  "lentil-quinoa-wraps-jamie"
+  "lentil-quinoa-wraps-jamie",
+  "peri-peri-chicken-wraps"
  ],
  "Burgers": [
   "smash-double-cheeseburger",
@@ -291,7 +292,8 @@
   "pressure-cooker-pork-carnitas",
   "crispy-chipotle-beef-tacos-pineapple-pico",
   "chicken-chalupa-supremes-pita",
-  "mini-cheeseburger-tacos"
+  "mini-cheeseburger-tacos",
+  "chicken-caesar-smashed-tacos"
  ],
  "Pizza & pockets": [
   "chicken-pizza-pocket",
@@ -507,7 +509,10 @@
   "fdl-bang-bang-chicken-bowl",
   "lemongrass-chicken-freezer-meal-prep",
   "one-pan-butter-chicken-protein-pasta",
-  "caramelized-onion-creamy-chicken-rice"
+  "caramelized-onion-creamy-chicken-rice",
+  "loaded-mash-bbq-chicken-bowl",
+  "creamy-korean-beef-bulgogi-rice-bowl",
+  "honey-sesame-chicken-bowl"
  ],
  "Chicken tenders & bites": [
   "garlic-parmesan-chicken-bites",
