@@ -1,0 +1,171 @@
+{
+ "src": {
+  "key": "DgQXP9UtgPi",
+  "platform": "Instagram",
+  "creator": "Panacea Palm | Dij",
+  "title": "Viral Loaded Caramelised Sweet Potato",
+  "url": "https://www.instagram.com/p/DgQXP9UtgPi/",
+  "recipes": 1,
+  "added": "2026-11-29T16:36:33+00:00"
+ },
+ "recipes": [
+  {
+   "id": "loaded-caramelised-sweet-potato-beef",
+   "title": "Loaded Caramelised Sweet Potato with Beef",
+   "img": "img/loaded-caramelised-sweet-potato-beef.jpg",
+   "t": 28,
+   "servings": 1,
+   "unit": "plate",
+   "time": 75,
+   "macros": {
+    "cal": 629,
+    "protein": 45,
+    "carbs": 62,
+    "fat": 18
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Main meal",
+    "High protein",
+    "Beef",
+    "Ground beef",
+    "Sweet potato",
+    "Cottage cheese",
+    "Mexican-inspired"
+   ],
+   "groups": [
+    {
+     "name": "Caramelised sweet potato",
+     "items": [
+      {
+       "i": "sweet potato (200 g)",
+       "a": "Produce",
+       "q": 1
+      },
+      {
+       "i": "olive or avocado oil",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "paprika",
+       "a": "Spices",
+       "q": 0.25,
+       "u": "tsp"
+      },
+      {
+       "i": "garlic powder",
+       "a": "Spices",
+       "q": 0.25,
+       "u": "tsp"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry"
+      }
+     ]
+    },
+    {
+     "name": "Seasoned beef",
+     "items": [
+      {
+       "i": "5% lean beef mince",
+       "a": "Meat",
+       "q": 125,
+       "u": "g"
+      },
+      {
+       "i": "paprika, cumin, onion powder and garlic powder (¼ tsp each)",
+       "a": "Spices",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "chilli powder, a pinch",
+       "a": "Spices"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry"
+      }
+     ]
+    },
+    {
+     "name": "Toppings",
+     "items": [
+      {
+       "i": "tomato, diced",
+       "a": "Produce",
+       "q": 1
+      },
+      {
+       "i": "red onion, diced",
+       "a": "Produce",
+       "q": 0.25
+      },
+      {
+       "i": "fresh coriander",
+       "a": "Produce"
+      },
+      {
+       "i": "lime",
+       "a": "Produce",
+       "q": 0.5
+      },
+      {
+       "i": "mashed avocado (a little, with lime and salt)",
+       "a": "Produce"
+      },
+      {
+       "i": "parmesan, grated",
+       "a": "Dairy",
+       "q": 15,
+       "u": "g"
+      },
+      {
+       "i": "low-fat cottage cheese",
+       "a": "Dairy",
+       "q": 100,
+       "u": "g"
+      },
+      {
+       "i": "hot honey",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tbsp"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Prep",
+     "Heat the oven to 190°C (170°C fan). Halve the sweet potato lengthways and coat well in oil, the spices and salt."
+    ],
+    [
+     "Roast",
+     "Place cut side down on a parchment-lined tray and bake for 1 hour without moving it."
+    ],
+    [
+     "Rest",
+     "Leave 10 minutes untouched, then lift with a spatula to keep the caramelised edges."
+    ],
+    [
+     "Beef & pico",
+     "Meanwhile brown the beef with the seasonings until crispy, and mix the tomato, onion, coriander, lime and salt into a quick pico de gallo."
+    ],
+    [
+     "Load",
+     "Mash the sweet potato on your plate, then top with parmesan, beef, pico, avocado, cottage cheese and a drizzle of hot honey."
+    ]
+   ],
+   "notes": "Recipe and macros (one plate) are from the caption."
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "src": {
+  "key": "DgPN9e_xR2H",
+  "platform": "Instagram",
+  "creator": "PROTEIN PREPPER",
+  "title": "High Protein Cheesy Garlic Chicken Rolls",
+  "url": "https://www.instagram.com/p/DgPN9e_xR2H/",
+  "recipes": 1,
+  "added": "2026-11-29T16:36:33+00:00"
+ },
+ "recipes": [
+  {
+   "id": "cheesy-garlic-chicken-rolls-protein-prepper",
+   "title": "Cheesy Garlic Chicken Rolls",
+   "img": "img/cheesy-garlic-chicken-rolls-protein-prepper.jpg",
+   "t": 9,
+   "servings": 8,
+   "unit": "roll",
+   "time": 40,
+   "macros": {
+    "cal": 335,
+    "protein": 37,
+    "carbs": 28,
+    "fat": 7
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Meal prep",
+    "High protein",
+    "Chicken",
+    "Tortillas",
+    "Cottage cheese",
+    "Freezer friendly",
+    "Main meal",
+    "Air fryer"
+   ],
+   "groups": [
+    {
+     "name": "Chicken",
+     "items": [
+      {
+       "i": "chicken breast, diced",
+       "a": "Meat",
+       "q": 650,
+       "u": "g"
+      },
+      {
+       "i": "garlic powder",
+       "a": "Spices",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "onion powder",
+       "a": "Spices",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "smoked paprika",
+       "a": "Spices",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "cayenne",
+       "a": "Spices",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "pepper",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tsp"
+      }
+     ]
+    },
+    {
+     "name": "Garlic sauce",
+     "items": [
+      {
+       "i": "0% fat cottage cheese",
+       "a": "Dairy",
+       "q": 200,
+       "u": "g"
+      },
+      {
+       "i": "0% fat Greek yogurt",
+       "a": "Dairy",
+       "q": 60,
+       "u": "g"
+      },
+      {
+       "i": "light mayo",
+       "a": "Pantry",
+       "q": 50,
+       "u": "g"
+      },
+      {
+       "i": "garlic paste",
+       "a": "Produce",
+       "q": 20,
+       "u": "g"
+      },
+      {
+       "i": "lemon, juiced",
+       "a": "Produce",
+       "q": 0.5
+      },
+      {
+       "i": "honey",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "black pepper",
+       "a": "Pantry",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "onion powder",
+       "a": "Spices",
+       "q": 0.5,
+       "u": "tsp"
+      }
+     ]
+    },
+    {
+     "name": "Rolls",
+     "items": [
+      {
+       "i": "grated mozzarella",
+       "a": "Dairy",
+       "q": 80,
+       "u": "g"
+      },
+      {
+       "i": "grated cheddar",
+       "a": "Dairy",
+       "q": 80,
+       "u": "g"
+      },
+      {
+       "i": "chopped parsley",
+       "a": "Produce"
+      },
+      {
+       "i": "protein tortillas (Mission)",
+       "a": "Bakery",
+       "q": 8
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Chicken",
+     "Toss the diced chicken with the spices and pan-fry until golden and cooked through."
+    ],
+    [
+     "Sauce",
+     "Blend the cottage cheese, yogurt, mayo, garlic, lemon juice, honey and seasonings until smooth."
+    ],
+    [
+     "Mix",
+     "Combine the chicken with most of the garlic sauce, the mozzarella, cheddar and parsley (keep a little sauce for dipping)."
+    ],
+    [
+     "Roll",
+     "Spoon the filling onto the tortillas and roll them up tightly."
+    ],
+    [
+     "Bake",
+     "Bake or air fry at 200°C (400°F) for 8–10 minutes until golden."
+    ],
+    [
+     "Store",
+     "Wrap in foil and freeze. To reheat, wrap in a damp paper towel and microwave 5–6 minutes, then crisp in the air fryer or a pan."
+    ]
+   ],
+   "notes": "Ingredients, macros (per roll) and storage are from the caption; the method is from the video."
+  }
+ ]
+}

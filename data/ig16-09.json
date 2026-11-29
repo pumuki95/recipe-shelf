@@ -1,0 +1,162 @@
+{
+ "src": {
+  "key": "DedDiv0T9QG",
+  "platform": "Instagram",
+  "creator": "Tasty Shreds",
+  "title": "Chicken Bacon Alfredo Pizza Sticks",
+  "url": "https://www.instagram.com/p/DedDiv0T9QG/",
+  "recipes": 1,
+  "added": "2026-11-29T16:36:33+00:00"
+ },
+ "recipes": [
+  {
+   "id": "chicken-bacon-alfredo-pizza-sticks",
+   "title": "Chicken Bacon Alfredo Pizza Sticks",
+   "img": "img/chicken-bacon-alfredo-pizza-sticks.jpg",
+   "t": 9,
+   "servings": 8,
+   "unit": "stick",
+   "time": 50,
+   "macros": {
+    "cal": 374,
+    "protein": 36,
+    "carbs": 24,
+    "fat": 16
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Meal prep",
+    "High protein",
+    "Chicken",
+    "Bacon",
+    "Greek yogurt",
+    "Cottage cheese",
+    "Baked",
+    "Main meal",
+    "Snack"
+   ],
+   "groups": [
+    {
+     "name": "Dough",
+     "items": [
+      {
+       "i": "self-rising flour",
+       "a": "Baking",
+       "q": 200,
+       "u": "g"
+      },
+      {
+       "i": "nonfat Greek yogurt",
+       "a": "Dairy",
+       "q": 200,
+       "u": "g"
+      }
+     ]
+    },
+    {
+     "name": "Filling",
+     "items": [
+      {
+       "i": "chicken breast",
+       "a": "Meat",
+       "q": 16,
+       "u": "oz"
+      },
+      {
+       "i": "center-cut bacon",
+       "a": "Meat",
+       "q": 10,
+       "u": "slice"
+      },
+      {
+       "i": "mozzarella sticks",
+       "a": "Dairy",
+       "q": 8
+      },
+      {
+       "i": "mozzarella",
+       "a": "Dairy",
+       "q": 80,
+       "u": "g"
+      },
+      {
+       "i": "Parmesan",
+       "a": "Dairy",
+       "q": 30,
+       "u": "g"
+      },
+      {
+       "i": "salt, pepper, paprika and garlic",
+       "a": "Spices"
+      }
+     ]
+    },
+    {
+     "name": "Alfredo sauce",
+     "items": [
+      {
+       "i": "fat-free cottage cheese",
+       "a": "Dairy",
+       "q": 300,
+       "u": "g"
+      },
+      {
+       "i": "Alfredo sauce",
+       "a": "Pantry",
+       "q": 40,
+       "u": "ml"
+      },
+      {
+       "i": "reduced-fat cream cheese",
+       "a": "Dairy",
+       "q": 50,
+       "u": "g"
+      },
+      {
+       "i": "garlic paste",
+       "a": "Produce",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "light milk, a splash",
+       "a": "Dairy"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Chicken",
+     "Season the chicken with garlic, salt, pepper and paprika, cook to 165°F (74°C) and chop."
+    ],
+    [
+     "Bacon",
+     "Cook the bacon until crispy."
+    ],
+    [
+     "Sauce",
+     "Blend all the Alfredo ingredients until smooth."
+    ],
+    [
+     "Dough",
+     "Mix the flour and yogurt, divide into 8 and roll each flat."
+    ],
+    [
+     "Fill",
+     "Fill with sauce, chicken, bacon and the cheeses, then seal tightly."
+    ],
+    [
+     "Bake",
+     "Top with Parmesan and bake at 400°F (200°C) for 18–25 minutes until golden."
+    ]
+   ],
+   "notes": "Recipe and macros (per stick) as you sent them from the creator."
+  }
+ ]
+}

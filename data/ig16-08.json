@@ -1,0 +1,296 @@
+{
+ "src": {
+  "key": "DfSeQP6vsMT",
+  "platform": "Instagram",
+  "creator": "Ben Chelin (recipeincaption)",
+  "title": "One-Pan Chicken Shawarma Rice Bowls",
+  "url": "https://www.instagram.com/p/DfSeQP6vsMT/",
+  "recipes": 1,
+  "added": "2026-11-29T16:36:33+00:00"
+ },
+ "recipes": [
+  {
+   "id": "one-pan-chicken-shawarma-rice-bowls",
+   "title": "One-Pan Chicken Shawarma Rice Bowls",
+   "img": "img/one-pan-chicken-shawarma-rice-bowls.jpg",
+   "t": 6,
+   "servings": 4,
+   "unit": "bowl",
+   "time": 50,
+   "macros": {
+    "cal": 820,
+    "protein": 40,
+    "carbs": 63,
+    "fat": 45
+   },
+   "stated": [],
+   "tags": [
+    "Main meal",
+    "Chicken",
+    "Chicken thighs",
+    "Rice bowl",
+    "One pan",
+    "Middle Eastern-inspired"
+   ],
+   "groups": [
+    {
+     "name": "Chicken",
+     "items": [
+      {
+       "i": "boneless, skinless chicken thighs",
+       "a": "Meat",
+       "q": 680,
+       "u": "g"
+      },
+      {
+       "i": "paprika",
+       "a": "Spices",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "cumin",
+       "a": "Spices",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "onion powder",
+       "a": "Spices",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "coriander",
+       "a": "Spices",
+       "q": 2,
+       "u": "tsp"
+      },
+      {
+       "i": "allspice",
+       "a": "Spices",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "turmeric",
+       "a": "Spices",
+       "q": 2,
+       "u": "tsp"
+      },
+      {
+       "i": "pepper",
+       "a": "Pantry",
+       "q": 2,
+       "u": "tsp"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "olive oil",
+       "a": "Pantry",
+       "q": 3,
+       "u": "tbsp"
+      },
+      {
+       "i": "garlic cloves",
+       "a": "Produce",
+       "q": 8
+      },
+      {
+       "i": "lemon, juiced",
+       "a": "Produce",
+       "q": 0.5
+      },
+      {
+       "i": "chicken bouillon powder or paste",
+       "a": "Pantry",
+       "q": 2,
+       "u": "tsp"
+      }
+     ]
+    },
+    {
+     "name": "Rice",
+     "items": [
+      {
+       "i": "butter",
+       "a": "Dairy",
+       "q": 3,
+       "u": "tbsp"
+      },
+      {
+       "i": "yellow onion, diced",
+       "a": "Produce",
+       "q": 1.5,
+       "u": "cup"
+      },
+      {
+       "i": "turmeric",
+       "a": "Spices",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "paprika",
+       "a": "Spices",
+       "q": 2,
+       "u": "tsp"
+      },
+      {
+       "i": "garlic powder",
+       "a": "Spices",
+       "q": 2,
+       "u": "tsp"
+      },
+      {
+       "i": "pepper",
+       "a": "Pantry",
+       "q": 2,
+       "u": "tsp"
+      },
+      {
+       "i": "basmati rice",
+       "a": "Pantry",
+       "q": 1.5,
+       "u": "cup"
+      },
+      {
+       "i": "chicken stock",
+       "a": "Pantry",
+       "q": 750,
+       "u": "ml"
+      }
+     ]
+    },
+    {
+     "name": "Sumac salad",
+     "items": [
+      {
+       "i": "large red onion, thinly sliced",
+       "a": "Produce",
+       "q": 0.5
+      },
+      {
+       "i": "cherry tomatoes, quartered",
+       "a": "Produce",
+       "q": 1,
+       "u": "cup"
+      },
+      {
+       "i": "cucumber, sliced and halved",
+       "a": "Produce",
+       "q": 1,
+       "u": "cup"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "black pepper",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "sumac",
+       "a": "Spices",
+       "q": 2,
+       "u": "tsp"
+      },
+      {
+       "i": "lemon, juiced",
+       "a": "Produce",
+       "q": 0.5
+      }
+     ]
+    },
+    {
+     "name": "Garlic sauce",
+     "items": [
+      {
+       "i": "mayonnaise",
+       "a": "Pantry",
+       "q": 0.25,
+       "u": "cup"
+      },
+      {
+       "i": "plain Greek yogurt",
+       "a": "Dairy",
+       "q": 0.25,
+       "u": "cup"
+      },
+      {
+       "i": "garlic cloves",
+       "a": "Produce",
+       "q": 3
+      },
+      {
+       "i": "fresh parsley",
+       "a": "Produce",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "black pepper",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "lemon, juiced",
+       "a": "Produce",
+       "q": 0.5
+      },
+      {
+       "i": "olive oil",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tbsp"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Marinate",
+     "Mix the chicken with the spices, olive oil, garlic, lemon juice and bouillon; marinate as long as you can."
+    ],
+    [
+     "Chicken",
+     "Heat a large pan over medium-high with a drizzle of oil and cook the chicken in batches, 6–8 minutes per side, until golden and cooked through. Set aside."
+    ],
+    [
+     "Rice",
+     "Lower the heat, melt the butter in the same pan and cook the onion until translucent. Add the spices for 1–2 minutes, then toast the rice 2 minutes."
+    ],
+    [
+     "Simmer",
+     "Pour in the hot stock, bring to a boil, cover and simmer on low for 20 minutes."
+    ],
+    [
+     "Salad & sauce",
+     "Mix the salad ingredients in one bowl and the garlic sauce in another."
+    ],
+    [
+     "Serve",
+     "Slice the chicken over the rice and top with the salad and garlic sauce."
+    ]
+   ],
+   "notes": "Recipe from the caption. Servings and macros aren't given; the numbers are estimates for 4 bowls."
+  }
+ ]
+}

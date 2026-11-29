@@ -1,0 +1,119 @@
+{
+ "src": {
+  "key": "Df_4l-xthE3",
+  "platform": "Instagram",
+  "creator": "Protein Plate Kitchen",
+  "title": "160 Calorie Single Serving Cinnamon Roll",
+  "url": "https://www.instagram.com/p/Df_4l-xthE3/",
+  "recipes": 1,
+  "added": "2026-11-29T16:36:33+00:00"
+ },
+ "recipes": [
+  {
+   "id": "single-serve-protein-cinnamon-roll",
+   "title": "Single-Serve 160-Calorie Cinnamon Roll",
+   "img": "img/single-serve-protein-cinnamon-roll.jpg",
+   "t": 1,
+   "servings": 1,
+   "unit": "roll",
+   "time": 20,
+   "macros": {
+    "cal": 160,
+    "protein": 6,
+    "carbs": 26,
+    "fat": 2
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Dessert",
+    "Snack",
+    "Breakfast",
+    "Baked",
+    "Greek yogurt",
+    "Low calorie",
+    "Single serving",
+    "Vegetarian"
+   ],
+   "groups": [
+    {
+     "name": "Roll",
+     "items": [
+      {
+       "i": "0% Greek yogurt",
+       "a": "Dairy",
+       "q": 25,
+       "u": "g"
+      },
+      {
+       "i": "flour",
+       "a": "Baking",
+       "q": 30,
+       "u": "g"
+      },
+      {
+       "i": "baking powder",
+       "a": "Baking",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "light cream cheese, for spreading",
+       "a": "Dairy",
+       "q": 5,
+       "u": "g"
+      },
+      {
+       "i": "cinnamon + sweetener (1 part to 2 parts), for the filling",
+       "a": "Spices"
+      }
+     ]
+    },
+    {
+     "name": "Icing",
+     "items": [
+      {
+       "i": "light cream cheese",
+       "a": "Dairy",
+       "q": 15,
+       "u": "g"
+      },
+      {
+       "i": "sweetener",
+       "a": "Baking",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "water, a splash",
+       "a": "Pantry"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Dough",
+     "Mix the yogurt, flour and baking powder into a dough."
+    ],
+    [
+     "Fill",
+     "Roll it flat, spread with 5 g cream cheese and cover with the cinnamon–sweetener mix."
+    ],
+    [
+     "Roll & bake",
+     "Roll it up and bake at 180°C (350°F) until golden, about 12–15 minutes."
+    ],
+    [
+     "Ice",
+     "Mix the icing and pour it over the warm roll."
+    ]
+   ],
+   "notes": "Recipe and macros are from the caption. The bake time isn't given; 12–15 minutes is an estimate."
+  }
+ ]
+}

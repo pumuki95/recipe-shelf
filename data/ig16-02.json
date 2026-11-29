@@ -1,0 +1,138 @@
+{
+ "src": {
+  "key": "DeupCzMvNpR",
+  "platform": "Instagram",
+  "creator": "sheena barnes (sjbwellness)",
+  "title": "Greek Yogurt Cinnamon Rolls",
+  "url": "https://www.instagram.com/p/DeupCzMvNpR/",
+  "recipes": 1,
+  "added": "2026-11-29T16:36:33+00:00"
+ },
+ "recipes": [
+  {
+   "id": "greek-yogurt-cinnamon-rolls-sjb",
+   "title": "Low-Cal Greek Yogurt Cinnamon Rolls",
+   "img": "img/greek-yogurt-cinnamon-rolls-sjb.jpg",
+   "t": 68,
+   "servings": 9,
+   "unit": "roll",
+   "time": 55,
+   "macros": {
+    "cal": 160,
+    "protein": 8,
+    "carbs": 24,
+    "fat": 4
+   },
+   "stated": [
+    "cal",
+    "protein"
+   ],
+   "tags": [
+    "Dessert",
+    "Breakfast",
+    "Baked",
+    "Greek yogurt",
+    "Low calorie",
+    "Vegetarian"
+   ],
+   "groups": [
+    {
+     "name": "Dough",
+     "items": [
+      {
+       "i": "flour",
+       "a": "Baking",
+       "q": 1.75,
+       "u": "cup"
+      },
+      {
+       "i": "Greek yogurt",
+       "a": "Dairy",
+       "q": 1.25,
+       "u": "cup"
+      },
+      {
+       "i": "baking powder",
+       "a": "Baking",
+       "q": 1.75,
+       "u": "tsp"
+      }
+     ]
+    },
+    {
+     "name": "Filling",
+     "items": [
+      {
+       "i": "butter",
+       "a": "Dairy",
+       "q": 2.5,
+       "u": "tbsp"
+      },
+      {
+       "i": "brown sugar sweetener",
+       "a": "Baking",
+       "q": 0.25,
+       "u": "cup"
+      },
+      {
+       "i": "cinnamon",
+       "a": "Spices",
+       "q": 1,
+       "u": "tbsp"
+      }
+     ]
+    },
+    {
+     "name": "Icing",
+     "items": [
+      {
+       "i": "cream cheese",
+       "a": "Dairy",
+       "q": 2,
+       "u": "tbsp"
+      },
+      {
+       "i": "Greek yogurt",
+       "a": "Dairy",
+       "q": 2,
+       "u": "tbsp"
+      },
+      {
+       "i": "powdered sweetener (Swerve)",
+       "a": "Baking",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "vanilla bean paste",
+       "a": "Baking"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Dough",
+     "Mix the flour, Greek yogurt and baking powder until a dough forms, then knead on a well-floured surface until smooth."
+    ],
+    [
+     "Fill",
+     "Roll into a rectangle. Mix the butter, brown sugar sweetener and cinnamon and spread it evenly over the dough."
+    ],
+    [
+     "Roll & cut",
+     "Roll into a log, cut into 9 rolls and set them in a greased baking dish."
+    ],
+    [
+     "Bake",
+     "Bake at 350°F (175°C) for 35–40 minutes."
+    ],
+    [
+     "Ice",
+     "Mix the cream cheese, Greek yogurt, powdered sweetener and vanilla, and spread over the slightly cooled rolls."
+    ]
+   ],
+   "notes": "Recipe from the caption; calories and protein (per roll, at 9 rolls) are the creator's, carbs and fat are estimates. The caption's icing step repeats the filling ingredients by mistake; the icing is the cream cheese mix listed."
+  }
+ ]
+}

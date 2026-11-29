@@ -1,0 +1,125 @@
+{
+ "src": {
+  "key": "DctRcgHAjCj",
+  "platform": "Instagram",
+  "creator": "kaija (wellwithkaija)",
+  "title": "Sweet Potato Brownies",
+  "url": "https://www.instagram.com/p/DctRcgHAjCj/",
+  "recipes": 1,
+  "added": "2026-11-29T16:36:33+00:00"
+ },
+ "recipes": [
+  {
+   "id": "sweet-potato-brownies-kaija",
+   "title": "Sweet Potato Brownies (No Nut Butter)",
+   "img": "img/sweet-potato-brownies-kaija.jpg",
+   "t": 25,
+   "servings": 9,
+   "unit": "brownie",
+   "time": 45,
+   "macros": {
+    "cal": 200,
+    "protein": 4,
+    "carbs": 37,
+    "fat": 5
+   },
+   "stated": [],
+   "tags": [
+    "Dessert",
+    "Snack",
+    "Baked",
+    "Chocolate",
+    "Sweet potato",
+    "Gluten-free",
+    "Dairy-free",
+    "No refined sugar",
+    "Vegetarian"
+   ],
+   "groups": [
+    {
+     "name": "Brownies",
+     "items": [
+      {
+       "i": "mashed sweet potato (roasted)",
+       "a": "Produce",
+       "q": 1,
+       "u": "cup"
+      },
+      {
+       "i": "eggs",
+       "a": "Dairy",
+       "q": 3
+      },
+      {
+       "i": "maple syrup",
+       "a": "Pantry",
+       "q": 0.5,
+       "u": "cup"
+      },
+      {
+       "i": "honey",
+       "a": "Pantry",
+       "q": 0.25,
+       "u": "cup"
+      },
+      {
+       "i": "vanilla",
+       "a": "Baking",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "cacao powder",
+       "a": "Baking",
+       "q": 3,
+       "u": "tbsp"
+      },
+      {
+       "i": "oat flour (¼ cup + 2 tbsp)",
+       "a": "Baking",
+       "q": 0.375,
+       "u": "cup"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry",
+       "q": 0.25,
+       "u": "tsp"
+      },
+      {
+       "i": "baking soda",
+       "a": "Baking",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "dark chocolate chips, plus more for the top",
+       "a": "Baking",
+       "q": 0.5,
+       "u": "cup"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Sweet potato",
+     "Roast the sweet potatoes at 400°F (200°C) for about 50 minutes (sweeter than boiled), then mash."
+    ],
+    [
+     "Batter",
+     "Heat the oven to 350°F (175°C). Whisk the eggs, maple syrup, honey and vanilla into the sweet potato, stir in the dry ingredients and fold in the chocolate chips."
+    ],
+    [
+     "Bake",
+     "Pour into an 8×8 dish lined with parchment, scatter more chips on top and bake 30–35 minutes; they should look slightly underdone."
+    ],
+    [
+     "Serve",
+     "Cool, slice and enjoy."
+    ]
+   ],
+   "notes": "Recipe from the caption. The creator doesn't give macros or a yield; the numbers are estimates for 9 brownies. Time excludes roasting the sweet potato."
+  }
+ ]
+}
