@@ -1,0 +1,104 @@
+{
+ "src": {
+  "key": "St9NddUNA2c",
+  "platform": "YouTube",
+  "creator": "Eli | FPF",
+  "title": "Low Calorie Pistachio Protein Ice Cream",
+  "url": "https://www.youtube.com/shorts/St9NddUNA2c",
+  "recipes": 1,
+  "added": "2026-11-30T02:23:24+00:00"
+ },
+ "recipes": [
+  {
+   "id": "eli-pistachio-protein-creami",
+   "title": "Pistachio Protein Creami (233-Calorie Pint)",
+   "img": "img/eli-pistachio-protein-creami.jpg",
+   "t": 0,
+   "servings": 1,
+   "unit": "pint",
+   "time": "10 min + 16 h freeze",
+   "macros": {
+    "cal": 233,
+    "protein": 25,
+    "carbs": 15,
+    "fat": 8,
+    "sugar": 11
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat",
+    "sugar"
+   ],
+   "tags": [
+    "Dessert",
+    "Snack",
+    "High protein",
+    "Ninja Creami",
+    "Vegetarian",
+    "Frozen"
+   ],
+   "groups": [
+    {
+     "name": "Base",
+     "items": [
+      {
+       "i": "fat-free high-protein milk (e.g. Fairlife)",
+       "a": "Dairy",
+       "q": 400,
+       "u": "g"
+      },
+      {
+       "i": "pistachio butter or pistachio cream",
+       "a": "Pantry",
+       "q": 20,
+       "u": "g"
+      },
+      {
+       "i": "monk fruit–erythritol sweetener",
+       "a": "Baking",
+       "q": 32,
+       "u": "g"
+      },
+      {
+       "i": "vanilla bean paste or extract",
+       "a": "Baking",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "pinch of salt",
+       "a": "Pantry"
+      },
+      {
+       "i": "xanthan gum (1 g)",
+       "a": "Baking",
+       "q": 0.25,
+       "u": "tsp"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Blend",
+     "Blend all the base ingredients (30–35 g sweetener to taste) with an immersion blender and freeze at least 16 hours."
+    ],
+    [
+     "Thaw edge",
+     "Run the pint under hot water for 30–60 seconds."
+    ],
+    [
+     "Spin",
+     "Spin on Lite Ice Cream, scraping down the sides with a butter knife between spins."
+    ],
+    [
+     "Finish",
+     "If it looks nearly done, spin on Mix-in; if it's very powdery, use Respin first."
+    ]
+   ],
+   "notes": "Recipe and macros are the creator's, for the whole pint."
+  }
+ ]
+}
