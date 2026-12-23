@@ -1,0 +1,211 @@
+{
+ "src": {
+  "platform": "Substack",
+  "creator": "Alisa · That Tastes Delish",
+  "key": "banksalisa-bb-buttermilk-bars",
+  "title": "Healthy Banana Bread Buttermilk Cinnamon Roll Bars",
+  "url": "https://banksalisa.substack.com/p/healthy-banana-bread-buttermilk-cinnamon",
+  "recipes": 1,
+  "linkLabel": "Read the recipe on Substack",
+  "added": "2026-12-23T19:12:44+00:00"
+ },
+ "recipes": [
+  {
+   "id": "banana-bread-buttermilk-cinnamon-roll-bars",
+   "title": "Banana Bread Buttermilk Cinnamon Roll Protein Bars",
+   "img": "img/banana-bread-buttermilk-cinnamon-roll-bars.jpg",
+   "gallery": [
+    "img/p/banana-bread-buttermilk-cinnamon-roll-bars-1.jpg",
+    "img/p/banana-bread-buttermilk-cinnamon-roll-bars-2.jpg"
+   ],
+   "galleryRatio": "3/4",
+   "servings": 9,
+   "unit": "bar",
+   "time": 45,
+   "macros": {
+    "cal": 249,
+    "protein": 11,
+    "carbs": 39,
+    "fat": 8,
+    "fiber": 3
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat",
+    "fiber"
+   ],
+   "tags": [
+    "Dessert",
+    "Breakfast",
+    "Snack",
+    "Baked",
+    "High protein",
+    "Protein powder",
+    "Banana",
+    "Gluten-free",
+    "No refined sugar",
+    "Blender"
+   ],
+   "groups": [
+    {
+     "name": "Bars",
+     "items": [
+      {
+       "i": "old-fashioned oats (1½ cups)",
+       "a": "Pantry",
+       "q": 190,
+       "u": "g"
+      },
+      {
+       "i": "protein powder (2 scoops; plant-based for dairy-free)",
+       "a": "Pantry",
+       "q": 60,
+       "u": "g"
+      },
+      {
+       "i": "very ripe bananas (2)",
+       "a": "Produce",
+       "q": 200,
+       "u": "g"
+      },
+      {
+       "i": "buttermilk",
+       "a": "Dairy",
+       "q": 100,
+       "u": "g"
+      },
+      {
+       "i": "eggs",
+       "a": "Dairy",
+       "q": 3
+      },
+      {
+       "i": "maple syrup (⅓ cup)",
+       "a": "Pantry",
+       "q": 90,
+       "u": "g"
+      },
+      {
+       "i": "vanilla extract",
+       "a": "Baking",
+       "q": 1.5,
+       "u": "tsp"
+      },
+      {
+       "i": "cinnamon",
+       "a": "Spices",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "kosher salt",
+       "a": "Pantry",
+       "q": 0.75,
+       "u": "tsp"
+      },
+      {
+       "i": "baking soda",
+       "a": "Baking",
+       "q": 0.75,
+       "u": "tsp"
+      }
+     ]
+    },
+    {
+     "name": "Date cinnamon swirl",
+     "items": [
+      {
+       "i": "pitted dates, soaked (keep some soaking water)",
+       "a": "Produce",
+       "q": 8
+      },
+      {
+       "i": "cinnamon",
+       "a": "Spices",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "vanilla",
+       "a": "Baking",
+       "q": 0.25,
+       "u": "tsp"
+      },
+      {
+       "i": "pinch of salt",
+       "a": "Pantry"
+      }
+     ]
+    },
+    {
+     "name": "Cream cheese frosting",
+     "items": [
+      {
+       "i": "cream cheese (or dairy-free)",
+       "a": "Dairy",
+       "q": 2,
+       "u": "oz"
+      },
+      {
+       "i": "butter",
+       "a": "Dairy",
+       "q": 1.5,
+       "u": "oz"
+      },
+      {
+       "i": "vanilla extract",
+       "a": "Baking",
+       "q": 0.25,
+       "u": "tsp"
+      },
+      {
+       "i": "powdered monk fruit sweetener (or powdered sugar)",
+       "a": "Baking",
+       "q": 0.5,
+       "u": "cup"
+      },
+      {
+       "i": "pinch of salt",
+       "a": "Pantry"
+      }
+     ]
+    },
+    {
+     "name": "To top",
+     "items": [
+      {
+       "i": "banana, halved and seared (optional)",
+       "a": "Produce",
+       "q": 1
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Batter",
+     "Heat the oven to 350°F (177°C) and line an 8×8 pan with parchment. Blend all the bar ingredients until smooth and pour into the pan."
+    ],
+    [
+     "Swirl",
+     "Blend the soaked dates with the cinnamon, vanilla and salt, adding soaking water a little at a time until smooth, then swirl it through the batter."
+    ],
+    [
+     "Bake",
+     "Bake 25–30 minutes, until just set in the middle. Let cool."
+    ],
+    [
+     "Frost",
+     "Mix the frosting ingredients until smooth and pipe over the top (a snipped plastic bag works)."
+    ],
+    [
+     "Serve",
+     "Top with seared banana halves, slice into 9 bars and serve."
+    ]
+   ],
+   "notes": "Recipe and macros (per bar, makes 9) are from Alisa's Substack. The post also lists an optional caramel sauce (maple syrup, monk fruit, molasses, pumpkin purée, half and half, butter, vanilla) but gives no method for it."
+  }
+ ]
+}
