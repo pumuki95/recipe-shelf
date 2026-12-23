@@ -1,0 +1,148 @@
+{
+ "src": {
+  "key": "DgkojZjB1Hx",
+  "platform": "Instagram",
+  "creator": "Lindsay Pleskot (Dietitian)",
+  "title": "Cottage Cheese Cinnamon Rolls",
+  "url": "https://www.instagram.com/p/DgkojZjB1Hx/",
+  "recipes": 1,
+  "added": "2026-12-23T18:40:57+00:00"
+ },
+ "recipes": [
+  {
+   "id": "cottage-cheese-cinnamon-rolls-pleskot",
+   "title": "No-Rise Cottage Cheese Cinnamon Rolls",
+   "img": "img/cottage-cheese-cinnamon-rolls-pleskot.jpg",
+   "t": 4.9,
+   "servings": 8,
+   "unit": "roll",
+   "time": 45,
+   "macros": {
+    "cal": 330,
+    "protein": 10,
+    "carbs": 37,
+    "fat": 13
+   },
+   "stated": [
+    "protein"
+   ],
+   "tags": [
+    "Dessert",
+    "Breakfast",
+    "Baked",
+    "Cottage cheese",
+    "Vegetarian"
+   ],
+   "groups": [
+    {
+     "name": "Dough",
+     "items": [
+      {
+       "i": "cottage cheese, strained then blended",
+       "a": "Dairy",
+       "q": 2,
+       "u": "cup"
+      },
+      {
+       "i": "all-purpose flour (2 cups), plus 1 tbsp for dusting",
+       "a": "Baking",
+       "q": 250,
+       "u": "g"
+      },
+      {
+       "i": "baking powder",
+       "a": "Baking",
+       "q": 1.33,
+       "u": "tbsp"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "unsalted butter, melted",
+       "a": "Dairy",
+       "q": 2,
+       "u": "tbsp"
+      },
+      {
+       "i": "vanilla extract",
+       "a": "Baking",
+       "q": 1,
+       "u": "tsp"
+      }
+     ]
+    },
+    {
+     "name": "Filling",
+     "items": [
+      {
+       "i": "unsalted butter, softened",
+       "a": "Dairy",
+       "q": 4,
+       "u": "tbsp"
+      },
+      {
+       "i": "brown sugar, lightly packed",
+       "a": "Baking",
+       "q": 0.33,
+       "u": "cup"
+      },
+      {
+       "i": "cinnamon",
+       "a": "Spices",
+       "q": 1,
+       "u": "tbsp"
+      }
+     ]
+    },
+    {
+     "name": "Whipped cream cheese icing",
+     "items": [
+      {
+       "i": "whipped cream cheese (4 oz)",
+       "a": "Dairy",
+       "q": 0.67,
+       "u": "cup"
+      },
+      {
+       "i": "powdered sugar (⅓ cup + 1 tbsp)",
+       "a": "Baking",
+       "q": 0.4,
+       "u": "cup"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Prep",
+     "Strain the cottage cheese 5 minutes, then blend smooth. Heat the oven to 350°F (175°C) and grease an 8- or 9-inch round pan."
+    ],
+    [
+     "Dough",
+     "Whisk the flour, baking powder and salt, then stir in the cottage cheese, melted butter and vanilla to a sticky, shaggy dough. Knead a few times in the bowl."
+    ],
+    [
+     "Fill",
+     "Roll to a 10×14-inch rectangle, ¼ inch thick, and spread the butter–sugar–cinnamon paste to the edges."
+    ],
+    [
+     "Roll & cut",
+     "Roll up from the long side, cut into 8 and arrange just touching (7 around, 1 in the centre)."
+    ],
+    [
+     "Bake",
+     "Bake 20–23 minutes, until the tops just turn golden; they will look almost underbaked."
+    ],
+    [
+     "Ice",
+     "Cool 5–10 minutes, then spread with the cream cheese and powdered sugar stirred smooth."
+    ]
+   ],
+   "notes": "Recipe from the caption (full post: lindsaypleskot.com/cottage-cheese-cinnamon-rolls). The creator gives 10 g protein per roll; calories, carbs and fat are estimates."
+  }
+ ]
+}

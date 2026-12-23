@@ -1,0 +1,91 @@
+{
+ "src": {
+  "key": "Dd0ru_boCdK",
+  "platform": "Instagram",
+  "creator": "Fit Happy Sisters",
+  "title": "Salchichas de pollo caseras",
+  "url": "https://www.instagram.com/p/Dd0ru_boCdK/",
+  "recipes": 1,
+  "added": "2026-12-23T18:40:57+00:00"
+ },
+ "recipes": [
+  {
+   "id": "hidden-veg-chicken-sausages",
+   "title": "Homemade Hidden-Veggie Chicken Sausages",
+   "img": "img/hidden-veg-chicken-sausages.jpg",
+   "t": 26,
+   "servings": 2,
+   "unit": "serving",
+   "time": 25,
+   "macros": {
+    "cal": 253,
+    "protein": 35,
+    "carbs": 3,
+    "fat": 10
+   },
+   "stated": [],
+   "tags": [
+    "Kids",
+    "High protein",
+    "Chicken",
+    "Air fryer",
+    "Hidden veggies",
+    "Gluten-free"
+   ],
+   "groups": [
+    {
+     "name": "Sausages",
+     "items": [
+      {
+       "i": "chicken breast",
+       "a": "Meat",
+       "q": 250,
+       "u": "g"
+      },
+      {
+       "i": "cooked carrot and squash",
+       "a": "Produce",
+       "q": 50,
+       "u": "g"
+      },
+      {
+       "i": "cooked beetroot",
+       "a": "Produce",
+       "q": 30,
+       "u": "g"
+      },
+      {
+       "i": "grated cheese",
+       "a": "Dairy",
+       "q": 50,
+       "u": "g"
+      },
+      {
+       "i": "black pepper, garlic powder, cumin and salt, to taste",
+       "a": "Spices"
+      },
+      {
+       "i": "olive oil, for the bag",
+       "a": "Pantry"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Blend",
+     "Blitz everything in a food processor to a fine, smooth paste like pâté; add a spoon or two of water if it is too thick."
+    ],
+    [
+     "Shape",
+     "Rub a little olive oil inside a plastic bag. Put a spoonful of mixture on it, fold the plastic over and roll it into a sausage shape."
+    ],
+    [
+     "Air fry",
+     "Air fry at 180°C (350°F) for 10–15 minutes until firm and lightly golden."
+    ]
+   ],
+   "notes": "Translated from the Spanish caption. The creator gives no macros; the numbers are estimates for 2 servings."
+  }
+ ]
+}

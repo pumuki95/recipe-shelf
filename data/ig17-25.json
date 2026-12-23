@@ -1,0 +1,129 @@
+{
+ "src": {
+  "key": "DhD86SVh3qM",
+  "platform": "Instagram",
+  "creator": "Noah Perlo",
+  "title": "Cuban Chicken Sandwiches",
+  "url": "https://www.instagram.com/p/DhD86SVh3qM/",
+  "recipes": 1,
+  "added": "2026-12-23T18:40:57+00:00"
+ },
+ "recipes": [
+  {
+   "id": "cuban-chicken-sandwiches-noah",
+   "title": "High-Protein Cuban Chicken Sandwiches",
+   "img": "img/cuban-chicken-sandwiches-noah.jpg",
+   "t": 35,
+   "servings": 14,
+   "unit": "sandwich",
+   "time": 50,
+   "macros": {
+    "cal": 558,
+    "protein": 58,
+    "carbs": 43,
+    "fat": 17
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Meal prep",
+    "High protein",
+    "Chicken",
+    "Sandwiches",
+    "Main meal",
+    "Freezer friendly"
+   ],
+   "groups": [
+    {
+     "name": "Chicken",
+     "items": [
+      {
+       "i": "large chicken breasts (~80 g cooked per sandwich)",
+       "a": "Meat",
+       "q": 1100,
+       "u": "g"
+      },
+      {
+       "i": "kosher salt",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "black pepper",
+       "a": "Pantry",
+       "q": 2,
+       "u": "tsp"
+      },
+      {
+       "i": "garlic powder",
+       "a": "Spices",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "oregano",
+       "a": "Spices",
+       "q": 1,
+       "u": "tbsp"
+      }
+     ]
+    },
+    {
+     "name": "Sandwiches",
+     "items": [
+      {
+       "i": "panini or sourdough bread slices",
+       "a": "Bakery",
+       "q": 28
+      },
+      {
+       "i": "yellow mustard (2 tbsp per sandwich)",
+       "a": "Pantry",
+       "q": 28,
+       "u": "tbsp"
+      },
+      {
+       "i": "Swiss cheese slices (2 per sandwich)",
+       "a": "Dairy",
+       "q": 28
+      },
+      {
+       "i": "ham slices (70 g per sandwich)",
+       "a": "Meat",
+       "q": 980,
+       "u": "g"
+      },
+      {
+       "i": "pickles (as in the video)",
+       "a": "Pantry"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Chicken",
+     "Slice the chicken into thin cutlets, season with salt, pepper, garlic powder and oregano and cook until done, then slice."
+    ],
+    [
+     "Build",
+     "Spread bread with mustard and layer Swiss, ham, chicken and pickles."
+    ],
+    [
+     "Press",
+     "Toast in a skillet, pressing with a spatula, until golden and the cheese melts."
+    ],
+    [
+     "Store",
+     "Cool, wrap and freeze the rest to reheat."
+    ]
+   ],
+   "notes": "Ingredients and macros (per sandwich) are from the caption; the method is from the video. Choose the leanest, least-processed ham you can find."
+  }
+ ]
+}

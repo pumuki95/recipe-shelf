@@ -1,0 +1,188 @@
+{
+ "src": {
+  "key": "DgyiW7hOh17",
+  "platform": "Instagram",
+  "creator": "Noah Perlo",
+  "title": "Hot Honey Steak & Caramelized Onion Sandwiches",
+  "url": "https://www.instagram.com/p/DgyiW7hOh17/",
+  "recipes": 1,
+  "added": "2026-12-23T18:40:57+00:00"
+ },
+ "recipes": [
+  {
+   "id": "hot-honey-steak-melt-sandwiches-noah",
+   "title": "Hot Honey Steak & Caramelized Onion Melts",
+   "img": "img/hot-honey-steak-melt-sandwiches-noah.jpg",
+   "t": 39,
+   "servings": 14,
+   "unit": "sandwich",
+   "time": 60,
+   "macros": {
+    "cal": 612,
+    "protein": 49,
+    "carbs": 59,
+    "fat": 20
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Meal prep",
+    "High protein",
+    "Beef",
+    "Steak",
+    "Sandwiches",
+    "Freezer friendly",
+    "Main meal"
+   ],
+   "groups": [
+    {
+     "name": "Steak",
+     "items": [
+      {
+       "i": "lean, trimmed steak",
+       "a": "Meat",
+       "q": 2000,
+       "u": "g"
+      },
+      {
+       "i": "Worcestershire sauce",
+       "a": "Pantry",
+       "q": 0.5,
+       "u": "cup"
+      },
+      {
+       "i": "soy sauce",
+       "a": "International",
+       "q": 0.5,
+       "u": "cup"
+      },
+      {
+       "i": "hot honey",
+       "a": "Pantry",
+       "q": 0.33,
+       "u": "cup"
+      },
+      {
+       "i": "garlic",
+       "a": "Produce",
+       "q": 40,
+       "u": "g"
+      },
+      {
+       "i": "shallot",
+       "a": "Produce",
+       "q": 100,
+       "u": "g"
+      },
+      {
+       "i": "cumin",
+       "a": "Spices",
+       "q": 5,
+       "u": "g"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry",
+       "q": 8,
+       "u": "g"
+      },
+      {
+       "i": "black pepper",
+       "a": "Pantry",
+       "q": 5,
+       "u": "g"
+      }
+     ]
+    },
+    {
+     "name": "Caramelized onions",
+     "items": [
+      {
+       "i": "large white or yellow onions",
+       "a": "Produce",
+       "q": 3.5
+      },
+      {
+       "i": "olive oil",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "brown stevia",
+       "a": "Baking",
+       "q": 0.25,
+       "u": "cup"
+      },
+      {
+       "i": "honey",
+       "a": "Pantry",
+       "q": 0.25,
+       "u": "cup"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry",
+       "q": 5,
+       "u": "g"
+      }
+     ]
+    },
+    {
+     "name": "Sandwiches",
+     "items": [
+      {
+       "i": "panini or sourdough bread slices",
+       "a": "Bakery",
+       "q": 28
+      },
+      {
+       "i": "thin-cut provolone slices (2 per sandwich)",
+       "a": "Dairy",
+       "q": 28
+      },
+      {
+       "i": "crispy onions (20 g per sandwich)",
+       "a": "Pantry",
+       "q": 280,
+       "u": "g"
+      },
+      {
+       "i": "light mayo (1 tbsp each)",
+       "a": "Pantry",
+       "q": 14,
+       "u": "tbsp"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Marinate",
+     "Marinate the steak with the Worcestershire, soy, hot honey, garlic, shallot and spices."
+    ],
+    [
+     "Steak",
+     "Sear the steak in a hot pan until browned, rest and slice thinly."
+    ],
+    [
+     "Onions",
+     "Cook the onions slowly in the oil with the stevia, honey and salt until deep golden and jammy."
+    ],
+    [
+     "Build",
+     "Spread bread with mayo and layer provolone, steak, onions and crispy onions."
+    ],
+    [
+     "Toast",
+     "Toast in a pan or press until golden and melty. Cool, wrap and freeze the rest to reheat."
+    ]
+   ],
+   "notes": "Ingredients and macros (per sandwich) are from the caption; the method is from the video."
+  }
+ ]
+}

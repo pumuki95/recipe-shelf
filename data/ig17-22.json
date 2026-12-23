@@ -1,0 +1,126 @@
+{
+ "src": {
+  "key": "Dgzq66FoKVI",
+  "platform": "Instagram",
+  "creator": "Anna (ajfoodie)",
+  "title": "Giant Biscoff Pancake Cake",
+  "url": "https://www.instagram.com/p/Dgzq66FoKVI/",
+  "recipes": 1,
+  "added": "2026-12-23T18:40:57+00:00"
+ },
+ "recipes": [
+  {
+   "id": "giant-biscoff-protein-pancake-cake",
+   "title": "Giant Biscoff Protein Pancake Cake",
+   "img": "img/giant-biscoff-protein-pancake-cake.jpg",
+   "t": 13.6,
+   "servings": 1,
+   "unit": "cake",
+   "time": 20,
+   "macros": {
+    "cal": 530,
+    "protein": 40,
+    "carbs": 51,
+    "fat": 19
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Breakfast",
+    "Dessert",
+    "High protein",
+    "Greek yogurt",
+    "Pancakes",
+    "Single serving",
+    "Vegetarian"
+   ],
+   "groups": [
+    {
+     "name": "Pancake cake",
+     "items": [
+      {
+       "i": "eggs",
+       "a": "Dairy",
+       "q": 2
+      },
+      {
+       "i": "0% Greek yogurt",
+       "a": "Dairy",
+       "q": 140,
+       "u": "g"
+      },
+      {
+       "i": "plain flour",
+       "a": "Baking",
+       "q": 40,
+       "u": "g"
+      },
+      {
+       "i": "vanilla protein powder (or more flour)",
+       "a": "Pantry",
+       "q": 10,
+       "u": "g"
+      },
+      {
+       "i": "baking powder",
+       "a": "Baking",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "bicarbonate of soda",
+       "a": "Baking",
+       "q": 0.25,
+       "u": "tsp"
+      },
+      {
+       "i": "granulated sweetener or honey",
+       "a": "Baking",
+       "q": 15,
+       "u": "g"
+      }
+     ]
+    },
+    {
+     "name": "Topping",
+     "items": [
+      {
+       "i": "Biscoff spread",
+       "a": "Pantry",
+       "q": 20,
+       "u": "g"
+      },
+      {
+       "i": "Biscoff biscuit, crushed",
+       "a": "Pantry",
+       "q": 0.5
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Batter",
+     "Whisk the eggs and yogurt until smooth, then mix in the flour, protein powder, baking powder, bicarb and sweetener until just combined."
+    ],
+    [
+     "Cook",
+     "Spread into a lightly greased 16 cm (6.5 in) non-stick pan, cover with a lid and cook on very low heat 7–10 minutes until the top starts to set."
+    ],
+    [
+     "Flip",
+     "Carefully flip and cook 2 more minutes."
+    ],
+    [
+     "Top",
+     "Melt the Biscoff 10–15 seconds, pour over and finish with the crushed biscuit."
+    ]
+   ],
+   "notes": "Recipe and macros are from the caption. One big serving; it could feed 2."
+  }
+ ]
+}

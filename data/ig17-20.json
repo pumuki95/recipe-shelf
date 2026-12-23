@@ -1,0 +1,174 @@
+{
+ "src": {
+  "key": "Dg5mIxMxuvz",
+  "platform": "Instagram",
+  "creator": "Zach Rocheleau",
+  "title": "Shrimp Spring Roll Salad",
+  "url": "https://www.instagram.com/p/Dg5mIxMxuvz/",
+  "recipes": 1,
+  "added": "2026-12-23T18:40:57+00:00"
+ },
+ "recipes": [
+  {
+   "id": "shrimp-spring-roll-salad-peanut-dressing",
+   "title": "Shrimp Spring Roll Salad with Thai Peanut Dressing",
+   "img": "img/shrimp-spring-roll-salad-peanut-dressing.jpg",
+   "t": 13.5,
+   "servings": 3,
+   "unit": "salad",
+   "time": 25,
+   "macros": {
+    "cal": 374,
+    "protein": 58,
+    "carbs": 30,
+    "fat": 5
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Salad",
+    "High protein",
+    "Seafood",
+    "Shrimp",
+    "Low calorie",
+    "Meal prep",
+    "Asian-inspired"
+   ],
+   "groups": [
+    {
+     "name": "Salad",
+     "items": [
+      {
+       "i": "medium shrimp, deveined, tails off",
+       "a": "Seafood",
+       "q": 1.5,
+       "u": "lb"
+      },
+      {
+       "i": "blackened seasoning",
+       "a": "Spices"
+      },
+      {
+       "i": "romaine",
+       "a": "Produce",
+       "q": 250,
+       "u": "g"
+      },
+      {
+       "i": "red/purple cabbage",
+       "a": "Produce",
+       "q": 150,
+       "u": "g"
+      },
+      {
+       "i": "carrots",
+       "a": "Produce",
+       "q": 150,
+       "u": "g"
+      },
+      {
+       "i": "cucumber",
+       "a": "Produce",
+       "q": 150,
+       "u": "g"
+      },
+      {
+       "i": "red peppers",
+       "a": "Produce",
+       "q": 150,
+       "u": "g"
+      },
+      {
+       "i": "jalapeños",
+       "a": "Produce",
+       "q": 40,
+       "u": "g"
+      },
+      {
+       "i": "green onion",
+       "a": "Produce",
+       "q": 25,
+       "u": "g"
+      },
+      {
+       "i": "cilantro",
+       "a": "Produce",
+       "q": 15,
+       "u": "g"
+      },
+      {
+       "i": "minced garlic",
+       "a": "Produce",
+       "q": 20,
+       "u": "g"
+      },
+      {
+       "i": "minced ginger",
+       "a": "Produce",
+       "q": 5,
+       "u": "g"
+      }
+     ]
+    },
+    {
+     "name": "Low-cal Thai peanut dressing (7 servings)",
+     "items": [
+      {
+       "i": "powdered peanut butter",
+       "a": "Pantry",
+       "q": 96,
+       "u": "g"
+      },
+      {
+       "i": "zero-calorie sweetener",
+       "a": "Baking",
+       "q": 6,
+       "u": "g"
+      },
+      {
+       "i": "soy sauce",
+       "a": "International",
+       "q": 50,
+       "u": "g"
+      },
+      {
+       "i": "rice vinegar",
+       "a": "International",
+       "q": 12,
+       "u": "g"
+      },
+      {
+       "i": "water",
+       "a": "Pantry",
+       "q": 80,
+       "u": "g"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Shrimp",
+     "Season the shrimp with blackened seasoning and cook with the garlic and ginger until pink."
+    ],
+    [
+     "Veg",
+     "Chop or shred the romaine, cabbage, carrots, cucumber, peppers, jalapeños, green onion and cilantro."
+    ],
+    [
+     "Dressing",
+     "Whisk the dressing ingredients until smooth (47 cal per 2 tbsp)."
+    ],
+    [
+     "Build",
+     "Divide the veg between 3 bowls, top with shrimp and drizzle with dressing."
+    ]
+   ],
+   "notes": "Ingredients and macros (per salad, makes 3) are from the caption; it isn't clear whether the 374 cal includes the dressing."
+  }
+ ]
+}

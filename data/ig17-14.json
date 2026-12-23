@@ -1,0 +1,128 @@
+{
+ "src": {
+  "key": "Dd1ugGqINMK",
+  "platform": "Instagram",
+  "creator": "Felipe Bejarano (bejaranofit)",
+  "title": "PancakeSandwiches meal prep",
+  "url": "https://www.instagram.com/p/Dd1ugGqINMK/",
+  "recipes": 1,
+  "added": "2026-12-23T18:40:57+00:00"
+ },
+ "recipes": [
+  {
+   "id": "ham-cheese-protein-pancake-sandwiches",
+   "title": "Ham & Cheese Protein Pancake Sandwiches",
+   "img": "img/ham-cheese-protein-pancake-sandwiches.jpg",
+   "t": 58,
+   "servings": 6,
+   "unit": "serving",
+   "time": 40,
+   "macros": {
+    "cal": 413,
+    "protein": 39,
+    "carbs": 32,
+    "fat": 15
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Breakfast",
+    "Meal prep",
+    "High protein",
+    "Protein powder",
+    "Greek yogurt",
+    "Pancakes"
+   ],
+   "groups": [
+    {
+     "name": "Pancake batter",
+     "items": [
+      {
+       "i": "Greek yogurt",
+       "a": "Dairy",
+       "q": 240,
+       "u": "g"
+      },
+      {
+       "i": "skim milk",
+       "a": "Dairy",
+       "q": 1,
+       "u": "cup"
+      },
+      {
+       "i": "oil",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "eggs",
+       "a": "Dairy",
+       "q": 4
+      },
+      {
+       "i": "vanilla protein powder",
+       "a": "Pantry",
+       "q": 2,
+       "u": "scoop"
+      },
+      {
+       "i": "oat flour",
+       "a": "Baking",
+       "q": 180,
+       "u": "g"
+      },
+      {
+       "i": "baking powder",
+       "a": "Baking",
+       "q": 2,
+       "u": "tsp"
+      }
+     ]
+    },
+    {
+     "name": "Filling",
+     "items": [
+      {
+       "i": "ham slices (no preservatives)",
+       "a": "Meat",
+       "q": 18
+      },
+      {
+       "i": "reduced-fat cheese slices",
+       "a": "Dairy",
+       "q": 18
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Batter",
+     "Whisk the wet ingredients, then mix in the protein powder, oat flour and baking powder."
+    ],
+    [
+     "Stack",
+     "Stack ham and cheese slices into little squares."
+    ],
+    [
+     "Dip",
+     "Dip each ham-and-cheese stack into the pancake batter so it is fully coated."
+    ],
+    [
+     "Cook",
+     "Cook in a non-stick pan until golden on both sides and the cheese melts."
+    ],
+    [
+     "Prep",
+     "Divide into 6 containers for the week; add a sauce or syrup to serve."
+    ]
+   ],
+   "notes": "Translated from the Spanish caption; macros (per serving, makes 6) are the creator's. The method is from the video."
+  }
+ ]
+}

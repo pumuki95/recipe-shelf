@@ -1,0 +1,167 @@
+{
+ "src": {
+  "key": "DgnN_w3N5T6",
+  "platform": "Instagram",
+  "creator": "Anna (ajfoodie)",
+  "title": "Roasted Squash Linguine with Beef Meatballs",
+  "url": "https://www.instagram.com/p/DgnN_w3N5T6/",
+  "recipes": 1,
+  "added": "2026-12-23T18:40:57+00:00"
+ },
+ "recipes": [
+  {
+   "id": "roasted-squash-linguine-beef-meatballs",
+   "title": "Roasted Squash Linguine with Beef Meatballs",
+   "img": "img/roasted-squash-linguine-beef-meatballs.jpg",
+   "t": 1.8,
+   "servings": 4,
+   "unit": "serving",
+   "time": 40,
+   "macros": {
+    "cal": 513,
+    "protein": 31,
+    "carbs": 65,
+    "fat": 12
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Main meal",
+    "Beef",
+    "Pasta",
+    "Hidden veggies",
+    "One tray"
+   ],
+   "groups": [
+    {
+     "name": "Tray",
+     "items": [
+      {
+       "i": "butternut squash, cubed (2 cm)",
+       "a": "Produce",
+       "q": 400,
+       "u": "g"
+      },
+      {
+       "i": "yellow pepper, chopped",
+       "a": "Produce",
+       "q": 1
+      },
+      {
+       "i": "large tomatoes, in wedges",
+       "a": "Produce",
+       "q": 250,
+       "u": "g"
+      },
+      {
+       "i": "onion, in wedges",
+       "a": "Produce",
+       "q": 1
+      },
+      {
+       "i": "garlic cloves",
+       "a": "Produce",
+       "q": 4
+      },
+      {
+       "i": "chilli (optional)",
+       "a": "Produce",
+       "q": 0.5
+      },
+      {
+       "i": "olive oil",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "smoked paprika",
+       "a": "Spices",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "dried oregano or mixed herbs",
+       "a": "Spices",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "salt and pepper",
+       "a": "Pantry"
+      },
+      {
+       "i": "beef meatballs",
+       "a": "Meat",
+       "q": 12
+      }
+     ]
+    },
+    {
+     "name": "Pasta",
+     "items": [
+      {
+       "i": "dry linguine",
+       "a": "Pantry",
+       "q": 250,
+       "u": "g"
+      },
+      {
+       "i": "Lightest Philadelphia",
+       "a": "Dairy",
+       "q": 50,
+       "u": "g"
+      },
+      {
+       "i": "Parmesan, grated, plus extra",
+       "a": "Dairy",
+       "q": 30,
+       "u": "g"
+      },
+      {
+       "i": "pasta water",
+       "a": "Pantry",
+       "q": 200,
+       "u": "ml"
+      },
+      {
+       "i": "fresh basil or parsley",
+       "a": "Produce"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Roast",
+     "Heat the oven to 200°C fan. Toss the squash, pepper, tomatoes, onion, garlic and chilli with the oil, paprika, oregano, salt and pepper in a large tray."
+    ],
+    [
+     "Meatballs",
+     "Sit the meatballs on top and roast 25 minutes until the squash is soft and the meatballs cooked."
+    ],
+    [
+     "Pasta",
+     "Meanwhile cook the linguine, saving a mug of pasta water."
+    ],
+    [
+     "Sauce",
+     "Lift out the meatballs and blend the veg and juices with the Philadelphia and 100 ml pasta water until smooth."
+    ],
+    [
+     "Combine",
+     "Pour the sauce back into the tray, stir in the linguine and Parmesan, loosening with pasta water until glossy."
+    ],
+    [
+     "Serve",
+     "Top with the meatballs, basil and extra Parmesan."
+    ]
+   ],
+   "notes": "Recipe and macros are from the caption. Per serving, serves 4."
+  }
+ ]
+}

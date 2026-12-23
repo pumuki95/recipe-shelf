@@ -1,0 +1,117 @@
+{
+ "src": {
+  "key": "DhN8bP0q4tQ",
+  "platform": "Instagram",
+  "creator": "Ed Cudlipp",
+  "title": "Thousand-Layer Duck Fat Potatoes",
+  "url": "https://www.instagram.com/p/DhN8bP0q4tQ/",
+  "recipes": 1,
+  "added": "2026-12-23T18:40:57+00:00"
+ },
+ "recipes": [
+  {
+   "id": "thousand-layer-duck-fat-potatoes",
+   "title": "Thousand-Layer Duck Fat Potatoes",
+   "img": "img/thousand-layer-duck-fat-potatoes.jpg",
+   "t": 12.3,
+   "servings": 14,
+   "unit": "serving",
+   "time": "4 h + overnight",
+   "macros": {
+    "cal": 330,
+    "protein": 4,
+    "carbs": 30,
+    "fat": 22
+   },
+   "stated": [],
+   "tags": [
+    "Side dish",
+    "Potatoes",
+    "Party food",
+    "Make ahead",
+    "Gluten-free"
+   ],
+   "groups": [
+    {
+     "name": "Potatoes",
+     "items": [
+      {
+       "i": "Maris Piper potatoes, peeled",
+       "a": "Produce",
+       "q": 3,
+       "u": "kg"
+      },
+      {
+       "i": "duck fat, melted",
+       "a": "Meat",
+       "q": 400,
+       "u": "g"
+      },
+      {
+       "i": "fine sea salt",
+       "a": "Pantry",
+       "q": 4,
+       "u": "tsp"
+      },
+      {
+       "i": "vegetable oil, for deep-frying",
+       "a": "Pantry"
+      }
+     ]
+    },
+    {
+     "name": "To finish",
+     "items": [
+      {
+       "i": "truffle oil",
+       "a": "Pantry",
+       "q": 60,
+       "u": "ml"
+      },
+      {
+       "i": "Parmesan, freshly shaved",
+       "a": "Dairy",
+       "q": 100,
+       "u": "g"
+      },
+      {
+       "i": "fine salt and chives",
+       "a": "Produce"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Slice",
+     "Slice the potatoes lengthways about 1 mm thick on a mandoline; don't rinse them, the starch binds the layers."
+    ],
+    [
+     "Coat",
+     "Toss with the melted duck fat and salt until every slice is coated."
+    ],
+    [
+     "Layer",
+     "Layer tightly in one large or two smaller parchment-lined deep tins, pressing as you go. Fold the paper over and set a small oven-safe tray on top."
+    ],
+    [
+     "Bake",
+     "Bake at 150°C fan for 3 hours, until a knife slides through easily."
+    ],
+    [
+     "Press",
+     "Weigh down the tray with tins or pans, cool briefly and refrigerate overnight."
+    ],
+    [
+     "Cut & fry",
+     "Trim and cut into neat rectangles, then deep-fry in batches at 175–180°C for 4–6 minutes until deep golden and crisp. Drain on a rack."
+    ],
+    [
+     "Finish",
+     "Brush with truffle oil and top with shaved Parmesan, salt and chives."
+    ]
+   ],
+   "notes": "Recipe from the caption (serves 12–16 as a side; scale down as needed). Macros aren't given; the numbers are rough estimates per serving at 14."
+  }
+ ]
+}

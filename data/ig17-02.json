@@ -1,0 +1,287 @@
+{
+ "src": {
+  "key": "DgxxBhaxTlB",
+  "platform": "Instagram",
+  "creator": "Zach Rocheleau",
+  "title": "Spicy Elote Beef Rice Bowls",
+  "url": "https://www.instagram.com/p/DgxxBhaxTlB/",
+  "recipes": 1,
+  "added": "2026-12-23T18:40:57+00:00"
+ },
+ "recipes": [
+  {
+   "id": "spicy-elote-beef-rice-bowls",
+   "title": "Spicy Elote Beef Rice Bowls",
+   "img": "img/spicy-elote-beef-rice-bowls.jpg",
+   "t": 13,
+   "servings": 4,
+   "unit": "bowl",
+   "time": 35,
+   "macros": {
+    "cal": 591,
+    "protein": 51,
+    "carbs": 70,
+    "fat": 11
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Meal prep",
+    "High protein",
+    "Beef",
+    "Ground beef",
+    "Rice bowl",
+    "Mexican-inspired",
+    "Cottage cheese"
+   ],
+   "groups": [
+    {
+     "name": "Taco beef",
+     "items": [
+      {
+       "i": "96/4 ground beef",
+       "a": "Meat",
+       "q": 1.5,
+       "u": "lb"
+      },
+      {
+       "i": "taco seasoning",
+       "a": "Spices",
+       "q": 3,
+       "u": "tbsp"
+      },
+      {
+       "i": "tomato paste",
+       "a": "Pantry",
+       "q": 40,
+       "u": "g"
+      },
+      {
+       "i": "beef bone broth (⅓ cup)",
+       "a": "Pantry",
+       "q": 80,
+       "u": "g"
+      },
+      {
+       "i": "light Laughing Cow cheese wedges",
+       "a": "Dairy",
+       "q": 2
+      }
+     ]
+    },
+    {
+     "name": "Elote pico",
+     "items": [
+      {
+       "i": "frozen corn (½ bag)",
+       "a": "Produce",
+       "q": 8,
+       "u": "oz"
+      },
+      {
+       "i": "red onion",
+       "a": "Produce",
+       "q": 50,
+       "u": "g"
+      },
+      {
+       "i": "jalapeño",
+       "a": "Produce",
+       "q": 20,
+       "u": "g"
+      },
+      {
+       "i": "cotija cheese",
+       "a": "Dairy",
+       "q": 10,
+       "u": "g"
+      },
+      {
+       "i": "minced garlic",
+       "a": "Produce",
+       "q": 7,
+       "u": "g"
+      },
+      {
+       "i": "fresh cilantro",
+       "a": "Produce",
+       "q": 5,
+       "u": "g"
+      },
+      {
+       "i": "sea salt",
+       "a": "Pantry",
+       "q": 0.25,
+       "u": "tsp"
+      },
+      {
+       "i": "smoked paprika",
+       "a": "Spices",
+       "q": 0.25,
+       "u": "tsp"
+      },
+      {
+       "i": "garlic powder",
+       "a": "Spices",
+       "q": 0.125,
+       "u": "tsp"
+      }
+     ]
+    },
+    {
+     "name": "Cilantro lime rice",
+     "items": [
+      {
+       "i": "cooked jasmine rice",
+       "a": "Pantry",
+       "q": 600,
+       "u": "g"
+      },
+      {
+       "i": "cooked cauliflower rice",
+       "a": "Produce",
+       "q": 600,
+       "u": "g"
+      },
+      {
+       "i": "lime juice",
+       "a": "Produce",
+       "q": 30,
+       "u": "g"
+      },
+      {
+       "i": "fresh cilantro, finely chopped",
+       "a": "Produce",
+       "q": 20,
+       "u": "g"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "garlic powder",
+       "a": "Spices",
+       "q": 0.5,
+       "u": "tsp"
+      }
+     ]
+    },
+    {
+     "name": "Toppings (per bowl)",
+     "items": [
+      {
+       "i": "elote pico",
+       "a": "Produce",
+       "q": 50,
+       "u": "g"
+      },
+      {
+       "i": "avocado, sliced",
+       "a": "Produce",
+       "q": 20,
+       "u": "g"
+      },
+      {
+       "i": "cilantro and cotija, to garnish",
+       "a": "Produce"
+      }
+     ]
+    },
+    {
+     "name": "Creamy honey sriracha sauce (11 servings)",
+     "items": [
+      {
+       "i": "plain nonfat Greek yogurt",
+       "a": "Dairy",
+       "q": 170,
+       "u": "g"
+      },
+      {
+       "i": "2% cottage cheese",
+       "a": "Dairy",
+       "q": 113,
+       "u": "g"
+      },
+      {
+       "i": "sriracha",
+       "a": "International",
+       "q": 40,
+       "u": "g"
+      },
+      {
+       "i": "honey",
+       "a": "Pantry",
+       "q": 30,
+       "u": "g"
+      },
+      {
+       "i": "low-sodium soy sauce",
+       "a": "International",
+       "q": 5,
+       "u": "g"
+      },
+      {
+       "i": "lime, juiced and zested",
+       "a": "Produce",
+       "q": 0.5
+      },
+      {
+       "i": "sea salt",
+       "a": "Pantry",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "black pepper",
+       "a": "Pantry",
+       "q": 0.25,
+       "u": "tsp"
+      },
+      {
+       "i": "garlic powder",
+       "a": "Spices",
+       "q": 0.25,
+       "u": "tsp"
+      },
+      {
+       "i": "smoked paprika",
+       "a": "Spices",
+       "q": 0.25,
+       "u": "tsp"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Beef",
+     "Brown the beef, then stir in the taco seasoning, tomato paste, broth and cheese wedges until saucy."
+    ],
+    [
+     "Pico",
+     "Char the corn in a hot pan, then mix with the onion, jalapeño, cotija, garlic, cilantro and seasonings."
+    ],
+    [
+     "Rice",
+     "Mix the jasmine and cauliflower rice with lime juice, cilantro, salt and garlic powder."
+    ],
+    [
+     "Sauce",
+     "Blend the sauce ingredients until smooth."
+    ],
+    [
+     "Build",
+     "Divide the rice and beef between 4 bowls, top with 50 g pico, avocado, cilantro, cotija and a drizzle of sauce."
+    ]
+   ],
+   "notes": "Ingredients and macros (per bowl) are from the caption; the sauce is 28 cal per 2 tbsp."
+  }
+ ]
+}

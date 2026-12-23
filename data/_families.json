@@ -21,7 +21,8 @@
   "cottage-cheese-cinnamon-rolls-joy",
   "greek-yogurt-cinnamon-rolls-sjb",
   "mini-protein-cinnamon-rolls-icook4gains",
-  "single-serve-protein-cinnamon-roll"
+  "single-serve-protein-cinnamon-roll",
+  "cottage-cheese-cinnamon-rolls-pleskot"
  ],
  "Protein ice cream (all)": [
   "almond-joy-creami",
@@ -112,7 +113,8 @@
   "eli-oreo-mcflurry-protein-creami-v2",
   "strawberry-cream-creami-plant-slant",
   "eli-mint-chip-protein-creami",
-  "eli-pistachio-protein-creami"
+  "eli-pistachio-protein-creami",
+  "nick-oreo-mcflurry-protein-creami"
  ],
  "Oreo & cookies-and-cream ice cream": [
   "oreo-protein-ninja-creami",
@@ -125,7 +127,8 @@
   "fdl-coffee-oreo-chip-creami",
   "e4cm-oreo-protein-creami",
   "cck-oreo-blizzard-creami",
-  "eli-oreo-mcflurry-protein-creami-v2"
+  "eli-oreo-mcflurry-protein-creami-v2",
+  "nick-oreo-mcflurry-protein-creami"
  ],
  "Peanut butter ice cream": [
   "thick-pb-chocolate-creami",
@@ -229,7 +232,8 @@
   "honey-chipotle-chicken-burritos-meal-prep",
   "grilled-cheese-beef-rice-burritos-legends",
   "tajin-steak-chicken-freezer-burritos",
-  "chipotle-queso-beef-rice-burritos"
+  "chipotle-queso-beef-rice-burritos",
+  "one-tray-cheesy-chicken-burrito-rice"
  ],
  "Breakfast burritos & sandwiches": [
   "grilled-cheese-breakfast-burritos",
@@ -252,7 +256,10 @@
   "maple-turkey-beef-breakfast-sandwiches",
   "breakfast-hot-pockets-meal-prep",
   "protein-mcgriddles-hunter",
-  "bacon-egg-crescent-breakfast-squares"
+  "bacon-egg-crescent-breakfast-squares",
+  "hot-honey-steak-melt-sandwiches-noah",
+  "ham-cheese-protein-pancake-sandwiches",
+  "cuban-chicken-sandwiches-noah"
  ],
  "Crunchwraps & wraps": [
   "breakfast-crunchwraps",
@@ -271,7 +278,8 @@
   "beef-burger-sauce-protein-quesadillas",
   "lentil-quinoa-wraps-jamie",
   "peri-peri-chicken-wraps",
-  "cheesy-garlic-chicken-rolls-protein-prepper"
+  "cheesy-garlic-chicken-rolls-protein-prepper",
+  "sheet-pan-doner-kebab"
  ],
  "Burgers": [
   "smash-double-cheeseburger",
@@ -331,7 +339,8 @@
   "carnivore-cottage-cheese-crust-pizza",
   "cc-cottage-cheese-pizza-buns",
   "cottage-cheese-air-fryer-chicken-bun",
-  "chicken-bacon-alfredo-pizza-sticks"
+  "chicken-bacon-alfredo-pizza-sticks",
+  "frozen-baguette-pepperoni-pizzas-noah"
  ],
  "Pancakes & waffles": [
   "chocolate-chip-protein-pancakes",
@@ -357,7 +366,9 @@
   "protein-mcgriddles-hunter",
   "mf-cinnamon-roll-cottage-cheese-pancakes",
   "protein-cottage-cheese-pancakes-lbs",
-  "banana-bread-protein-pancakes-alisa"
+  "banana-bread-protein-pancakes-alisa",
+  "ham-cheese-protein-pancake-sandwiches",
+  "giant-biscoff-protein-pancake-cake"
  ],
  "Oats (baked & overnight)": [
   "choc-banana-baked-oats",
@@ -426,7 +437,11 @@
   "smp-creamy-spicy-chipotle-chicken-pasta",
   "mf-butternut-squash-cottage-cheese-pasta",
   "honey-bbq-chicken-mac-and-cheese",
-  "one-pan-butter-chicken-protein-pasta"
+  "one-pan-butter-chicken-protein-pasta",
+  "one-pot-creamy-harissa-chicken-orzo",
+  "baked-boursin-garlic-chicken-pasta",
+  "roasted-squash-linguine-beef-meatballs",
+  "honey-garlic-butter-chicken-mac-cheese"
  ],
  "Alfredo": [
   "cauliflower-protein-alfredo",
@@ -519,7 +534,11 @@
   "loaded-mash-bbq-chicken-bowl",
   "creamy-korean-beef-bulgogi-rice-bowl",
   "honey-sesame-chicken-bowl",
-  "one-pan-chicken-shawarma-rice-bowls"
+  "one-pan-chicken-shawarma-rice-bowls",
+  "spicy-elote-beef-rice-bowls",
+  "slow-cooker-miso-garlic-beef",
+  "cheesy-korean-bbq-chicken-potatoes",
+  "one-tray-cheesy-chicken-burrito-rice"
  ],
  "Chicken tenders & bites": [
   "garlic-parmesan-chicken-bites",
@@ -608,7 +627,8 @@
   "mf-pumpkin-cottage-cheese-donut-holes",
   "mf-lemon-blueberry-cottage-cheese-donut-holes",
   "mf-cinnamon-sugar-cottage-cheese-donut-bites",
-  "carnivore-glazed-donuts"
+  "carnivore-glazed-donuts",
+  "sweet-potato-chocolate-donuts"
  ],
  "Breads & flatbreads": [
   "greek-yogurt-bagels",
@@ -624,7 +644,9 @@
   "mf-cottage-cheese-everything-bagels",
   "carnivore-protein-bread-loaf",
   "oat-cottage-cheese-protein-flatbreads",
-  "greek-yogurt-garlic-butter-flatbread"
+  "greek-yogurt-garlic-butter-flatbread",
+  "beef-arayes-meal-prep-noah",
+  "cheesy-garlic-protein-naans"
  ],
  "Puddings, mousse & tiramisu": [
   "tiramisu-chia-pudding",
@@ -665,7 +687,8 @@
   "spicy-tuna-cucumber-jar-salad",
   "tuna-egg-smash-salad",
   "spicy-korean-egg-salad",
-  "japanese-protein-potato-salad"
+  "japanese-protein-potato-salad",
+  "shrimp-spring-roll-salad-peanut-dressing"
  ],
  "Hot chocolate": [
   "classic-cocoa-hot-chocolate",
@@ -705,6 +728,8 @@
   "savory-french-toast-chicken-sandwich",
   "fdl-thick-mcchicken",
   "spicy-chicken-burgers-meal-prep",
-  "buffalo-cornflake-chicken-sandwich"
+  "buffalo-cornflake-chicken-sandwich",
+  "nashville-hot-chicken-sandwich-noah",
+  "cuban-chicken-sandwiches-noah"
  ]
 }

@@ -1,0 +1,89 @@
+{
+ "src": {
+  "key": "Dgq1NEYt5Os",
+  "platform": "Instagram",
+  "creator": "Noah Perlo",
+  "title": "Frozen Baguette Pizzas",
+  "url": "https://www.instagram.com/p/Dgq1NEYt5Os/",
+  "recipes": 1,
+  "added": "2026-12-23T18:40:57+00:00"
+ },
+ "recipes": [
+  {
+   "id": "frozen-baguette-pepperoni-pizzas-noah",
+   "title": "Freezer Baguette Pepperoni Pizzas",
+   "img": "img/frozen-baguette-pepperoni-pizzas-noah.jpg",
+   "t": 26,
+   "servings": 12,
+   "unit": "pizza",
+   "time": 35,
+   "macros": {
+    "cal": 338,
+    "protein": 28,
+    "carbs": 30,
+    "fat": 11.8
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Meal prep",
+    "High protein",
+    "Pizza",
+    "Freezer friendly",
+    "Main meal",
+    "Snack"
+   ],
+   "groups": [
+    {
+     "name": "Pizzas",
+     "items": [
+      {
+       "i": "baguettes",
+       "a": "Bakery",
+       "q": 3
+      },
+      {
+       "i": "marinara, medium jar (lowest-calorie)",
+       "a": "Pantry",
+       "q": 1
+      },
+      {
+       "i": "low-fat mozzarella (61 g per piece)",
+       "a": "Dairy",
+       "q": 740,
+       "u": "g"
+      },
+      {
+       "i": "turkey pepperoni slices (9 per piece)",
+       "a": "Meat",
+       "q": 108
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Prep bread",
+     "Cut each baguette in half crosswise and lengthwise to make 12 pieces, then hollow out the soft middle."
+    ],
+    [
+     "Top",
+     "Spread with marinara, add 61 g mozzarella and 9 pepperoni slices to each."
+    ],
+    [
+     "Bake",
+     "Bake at about 400°F (200°C) until the cheese is melted and bubbly."
+    ],
+    [
+     "Freeze",
+     "Cool, wrap individually and freeze; reheat in the oven or air fryer until hot and crisp."
+    ]
+   ],
+   "notes": "Ingredients and macros (per pizza) are from the caption; the method is from the video."
+  }
+ ]
+}

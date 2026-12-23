@@ -1,0 +1,154 @@
+{
+ "src": {
+  "key": "Tw3LeVBL4Jw",
+  "platform": "YouTube",
+  "creator": "LifebyMikeG",
+  "title": "These Chocolate Donuts Have a Secret...",
+  "url": "https://www.youtube.com/shorts/Tw3LeVBL4Jw",
+  "recipes": 1,
+  "added": "2026-12-23T18:40:57+00:00"
+ },
+ "recipes": [
+  {
+   "id": "sweet-potato-chocolate-donuts",
+   "title": "Sweet Potato Chocolate Donuts",
+   "img": "img/sweet-potato-chocolate-donuts.jpg",
+   "t": 88,
+   "servings": 10,
+   "unit": "donut",
+   "time": 35,
+   "macros": {
+    "cal": 240,
+    "protein": 5.5,
+    "carbs": 33,
+    "fat": 11
+   },
+   "stated": [],
+   "tags": [
+    "Dessert",
+    "Snack",
+    "Baked",
+    "Chocolate",
+    "Sweet potato",
+    "Gluten-free",
+    "Kids",
+    "No refined sugar",
+    "Vegetarian"
+   ],
+   "groups": [
+    {
+     "name": "Donuts",
+     "items": [
+      {
+       "i": "roasted sweet potato, mashed",
+       "a": "Produce",
+       "q": 1,
+       "u": "cup"
+      },
+      {
+       "i": "honey",
+       "a": "Pantry",
+       "q": 0.5,
+       "u": "cup"
+      },
+      {
+       "i": "eggs",
+       "a": "Dairy",
+       "q": 2
+      },
+      {
+       "i": "unsweetened yogurt",
+       "a": "Dairy",
+       "q": 1,
+       "u": "cup"
+      },
+      {
+       "i": "coconut oil, melted",
+       "a": "Pantry",
+       "q": 0.25,
+       "u": "cup"
+      },
+      {
+       "i": "cocoa powder",
+       "a": "Baking",
+       "q": 0.33,
+       "u": "cup"
+      },
+      {
+       "i": "oat flour",
+       "a": "Baking",
+       "q": 0.5,
+       "u": "cup"
+      },
+      {
+       "i": "almond flour",
+       "a": "Baking",
+       "q": 0.5,
+       "u": "cup"
+      },
+      {
+       "i": "glutinous rice flour",
+       "a": "Baking",
+       "q": 0.5,
+       "u": "cup"
+      },
+      {
+       "i": "baking soda",
+       "a": "Baking",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "vanilla",
+       "a": "Baking",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tsp"
+      }
+     ]
+    },
+    {
+     "name": "To finish",
+     "items": [
+      {
+       "i": "coconut milk and toasted coconut, or melted chocolate",
+       "a": "Pantry"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Sweet potato",
+     "Roast the sweet potatoes whole until very soft (he uses the air fryer), then scoop out the flesh."
+    ],
+    [
+     "Wet",
+     "Whisk the sweet potato, honey, yogurt, eggs, coconut oil and vanilla until smooth."
+    ],
+    [
+     "Dry",
+     "Fold in the cocoa, flours, salt and baking soda until just combined."
+    ],
+    [
+     "Fill",
+     "Spoon about ½ cup batter into each silicone donut mold and tap the tray to settle it."
+    ],
+    [
+     "Bake",
+     "Bake at 350°F (175°C) for about 20 minutes, until risen and springy."
+    ],
+    [
+     "Finish",
+     "Drizzle with coconut milk and toasted coconut, or dip in melted chocolate."
+    ]
+   ],
+   "notes": "Recipe from the video description. Yield and macros aren't given; the numbers are estimates for 10 donuts, before toppings."
+  }
+ ]
+}

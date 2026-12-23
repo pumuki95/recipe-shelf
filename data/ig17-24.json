@@ -1,0 +1,148 @@
+{
+ "src": {
+  "key": "DgU3e0Uola_",
+  "platform": "Instagram",
+  "creator": "Anna (ajfoodie)",
+  "title": "One-Tray Cheesy Chicken Burrito Rice",
+  "url": "https://www.instagram.com/p/DgU3e0Uola_/",
+  "recipes": 1,
+  "added": "2026-12-23T18:40:57+00:00"
+ },
+ "recipes": [
+  {
+   "id": "one-tray-cheesy-chicken-burrito-rice",
+   "title": "One-Tray Cheesy Chicken Burrito Rice",
+   "img": "img/one-tray-cheesy-chicken-burrito-rice.jpg",
+   "t": 9.2,
+   "servings": 6,
+   "unit": "serving",
+   "time": 55,
+   "macros": {
+    "cal": 460,
+    "protein": 35,
+    "carbs": 60,
+    "fat": 9
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Main meal",
+    "Meal prep",
+    "High protein",
+    "Chicken",
+    "Rice",
+    "One tray",
+    "Mexican-inspired",
+    "Baked"
+   ],
+   "groups": [
+    {
+     "name": "Burrito rice",
+     "items": [
+      {
+       "i": "chicken breast, cut into small cubes",
+       "a": "Meat",
+       "q": 600,
+       "u": "g"
+      },
+      {
+       "i": "red onion, diced",
+       "a": "Produce",
+       "q": 1
+      },
+      {
+       "i": "peppers, diced",
+       "a": "Produce",
+       "q": 2
+      },
+      {
+       "i": "black beans, drained and rinsed (400 g tin)",
+       "a": "Pantry",
+       "q": 1
+      },
+      {
+       "i": "sweetcorn, drained",
+       "a": "Pantry",
+       "q": 160,
+       "u": "g"
+      },
+      {
+       "i": "passata",
+       "a": "Pantry",
+       "q": 400,
+       "u": "g"
+      },
+      {
+       "i": "fajita seasoning",
+       "a": "Spices",
+       "q": 30,
+       "u": "g"
+      },
+      {
+       "i": "dry basmati rice, rinsed",
+       "a": "Pantry",
+       "q": 300,
+       "u": "g"
+      },
+      {
+       "i": "hot chicken stock",
+       "a": "Pantry",
+       "q": 500,
+       "u": "ml"
+      },
+      {
+       "i": "grated cheddar",
+       "a": "Dairy",
+       "q": 80,
+       "u": "g"
+      },
+      {
+       "i": "salt and black pepper",
+       "a": "Pantry"
+      }
+     ]
+    },
+    {
+     "name": "To serve",
+     "items": [
+      {
+       "i": "fresh coriander, jalapeños and spring onions",
+       "a": "Produce"
+      },
+      {
+       "i": "sriracha mayo",
+       "a": "Pantry"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Combine",
+     "Heat the oven to 200°C fan. Add the rice, onion, peppers, beans, corn and chicken to a large deep baking dish."
+    ],
+    [
+     "Liquid",
+     "Pour in the passata and hot stock, sprinkle with fajita seasoning and mix well, pushing any rice under the liquid."
+    ],
+    [
+     "Bake",
+     "Cover tightly with foil and bake 35–40 minutes until the rice is tender and the chicken cooked (add a splash of water and return if needed)."
+    ],
+    [
+     "Cheese",
+     "Uncover, scatter with cheddar and bake 5 minutes more."
+    ],
+    [
+     "Serve",
+     "Top with coriander, jalapeños, spring onions and a drizzle of sriracha mayo."
+    ]
+   ],
+   "notes": "Recipe and macros are from the caption. Per serving, serves 6."
+  }
+ ]
+}

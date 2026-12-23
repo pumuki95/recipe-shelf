@@ -1,0 +1,208 @@
+{
+ "src": {
+  "key": "Dgtz3CwOSKg",
+  "platform": "Instagram",
+  "creator": "Ben Chelin (recipeincaption)",
+  "title": "Sheet-Pan Doner Kebab",
+  "url": "https://www.instagram.com/p/Dgtz3CwOSKg/",
+  "recipes": 1,
+  "added": "2026-12-23T18:40:57+00:00"
+ },
+ "recipes": [
+  {
+   "id": "sheet-pan-doner-kebab",
+   "title": "Sheet-Pan Doner Kebab",
+   "img": "img/sheet-pan-doner-kebab.jpg",
+   "t": 4.6,
+   "servings": 5,
+   "unit": "wrap",
+   "time": 60,
+   "macros": {
+    "cal": 780,
+    "protein": 42,
+    "carbs": 38,
+    "fat": 50
+   },
+   "stated": [],
+   "tags": [
+    "Main meal",
+    "Beef",
+    "Ground beef",
+    "Wraps",
+    "Middle Eastern-inspired"
+   ],
+   "groups": [
+    {
+     "name": "Doner",
+     "items": [
+      {
+       "i": "ground beef",
+       "a": "Meat",
+       "q": 900,
+       "u": "g"
+      },
+      {
+       "i": "large yellow onion, grated",
+       "a": "Produce",
+       "q": 1
+      },
+      {
+       "i": "garlic cloves, minced",
+       "a": "Produce",
+       "q": 8
+      },
+      {
+       "i": "Greek yogurt",
+       "a": "Dairy",
+       "q": 0.25,
+       "u": "cup"
+      },
+      {
+       "i": "olive oil",
+       "a": "Pantry",
+       "q": 3,
+       "u": "tbsp"
+      },
+      {
+       "i": "paprika, garlic powder, cumin, oregano, black pepper and salt (2 tsp each)",
+       "a": "Spices",
+       "q": 12,
+       "u": "tsp"
+      },
+      {
+       "i": "pitas or lavash",
+       "a": "Bakery",
+       "q": 5
+      }
+     ]
+    },
+    {
+     "name": "Roasted garlic",
+     "items": [
+      {
+       "i": "garlic head",
+       "a": "Produce",
+       "q": 1
+      },
+      {
+       "i": "olive oil",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tsp"
+      }
+     ]
+    },
+    {
+     "name": "Zesty salad",
+     "items": [
+      {
+       "i": "large red onion, thinly sliced",
+       "a": "Produce",
+       "q": 0.5
+      },
+      {
+       "i": "cherry tomatoes, quartered",
+       "a": "Produce",
+       "q": 1,
+       "u": "cup"
+      },
+      {
+       "i": "fresh parsley, chopped",
+       "a": "Produce",
+       "q": 0.25,
+       "u": "cup"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "pepper",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "sumac",
+       "a": "Spices",
+       "q": 2,
+       "u": "tsp"
+      },
+      {
+       "i": "lemon, juiced",
+       "a": "Produce",
+       "q": 0.5
+      }
+     ]
+    },
+    {
+     "name": "Garlic paprika sauce",
+     "items": [
+      {
+       "i": "roasted garlic cloves",
+       "a": "Produce"
+      },
+      {
+       "i": "mayo",
+       "a": "Pantry",
+       "q": 0.25,
+       "u": "cup"
+      },
+      {
+       "i": "Greek yogurt",
+       "a": "Dairy",
+       "q": 0.25,
+       "u": "cup"
+      },
+      {
+       "i": "lemon, juiced",
+       "a": "Produce",
+       "q": 0.5
+      },
+      {
+       "i": "paprika, salt, black pepper and cumin (1 tsp each)",
+       "a": "Spices",
+       "q": 4,
+       "u": "tsp"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Garlic",
+     "Heat the oven to 400°F (200°C). Slice the top off the garlic, drizzle with oil and salt, wrap in foil and roast 35–40 minutes."
+    ],
+    [
+     "Mix",
+     "Squeeze the grated onion very dry, then mix with the beef, garlic, yogurt, oil and seasonings for 2–3 minutes until sticky."
+    ],
+    [
+     "Roll",
+     "Divide into 4, roll each portion thin (¼ in) between parchment, then roll up tightly like sushi using the bottom sheet, paper and all."
+    ],
+    [
+     "Bake",
+     "Bake 20 minutes, pour off the juices, then bake 5–10 minutes more. Optionally unroll, tear into pieces and broil 2–3 minutes for char."
+    ],
+    [
+     "Salad & sauce",
+     "Toss the salad. Squeeze the roasted garlic into the sauce ingredients and mash until smooth."
+    ],
+    [
+     "Serve",
+     "Warm the pitas and load with doner, salad and sauce."
+    ]
+   ],
+   "notes": "Recipe from the caption. Servings and macros aren't given; the numbers are estimates for 5 wraps."
+  }
+ ]
+}

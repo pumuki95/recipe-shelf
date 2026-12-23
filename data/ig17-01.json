@@ -1,0 +1,126 @@
+{
+ "src": {
+  "key": "DggogSmzeEF",
+  "platform": "Instagram",
+  "creator": "Noah Perlo",
+  "title": "Beef Arayes Meal Prep",
+  "url": "https://www.instagram.com/p/DggogSmzeEF/",
+  "recipes": 1,
+  "added": "2026-12-23T18:40:57+00:00"
+ },
+ "recipes": [
+  {
+   "id": "beef-arayes-meal-prep-noah",
+   "title": "High-Protein Beef Arayes",
+   "img": "img/beef-arayes-meal-prep-noah.jpg",
+   "t": 42,
+   "servings": 10,
+   "unit": "araye",
+   "time": 45,
+   "macros": {
+    "cal": 480,
+    "protein": 45,
+    "carbs": 26,
+    "fat": 22
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Meal prep",
+    "High protein",
+    "Beef",
+    "Ground beef",
+    "Main meal",
+    "Middle Eastern-inspired",
+    "Freezer friendly"
+   ],
+   "groups": [
+    {
+     "name": "Beef filling",
+     "items": [
+      {
+       "i": "93/7 ground beef",
+       "a": "Meat",
+       "q": 4,
+       "u": "lb"
+      },
+      {
+       "i": "white onion, finely diced",
+       "a": "Produce",
+       "q": 1
+      },
+      {
+       "i": "chopped parsley",
+       "a": "Produce",
+       "q": 1.5,
+       "u": "cup"
+      },
+      {
+       "i": "kosher salt",
+       "a": "Pantry",
+       "q": 1.5,
+       "u": "tbsp"
+      },
+      {
+       "i": "black pepper",
+       "a": "Pantry",
+       "q": 2,
+       "u": "tsp"
+      },
+      {
+       "i": "garlic powder",
+       "a": "Spices",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "paprika",
+       "a": "Spices",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "cumin",
+       "a": "Spices",
+       "q": 2,
+       "u": "tsp"
+      }
+     ]
+    },
+    {
+     "name": "Wraps",
+     "items": [
+      {
+       "i": "Joseph's pitas, halved",
+       "a": "Bakery",
+       "q": 5
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Filling",
+     "Mix the beef with the onion, parsley and all the spices until evenly combined."
+    ],
+    [
+     "Stuff",
+     "Open each pita half and press a thin, even layer of the beef filling inside, right to the edges."
+    ],
+    [
+     "Grill",
+     "Cook on a hot grill pan or skillet, pressing down, until the pita is crisp and the beef is cooked through on both sides."
+    ],
+    [
+     "Serve",
+     "Slice and serve with a yogurt or herb sauce; cool and wrap the rest to reheat during the week."
+    ]
+   ],
+   "notes": "Ingredients and macros (per araye) are from the caption; the method is from the video."
+  }
+ ]
+}

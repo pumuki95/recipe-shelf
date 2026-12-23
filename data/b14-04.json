@@ -1,0 +1,98 @@
+{
+ "src": {
+  "key": "Q61URFgg4zI",
+  "platform": "YouTube",
+  "creator": "Matt West (recipe by @eatsbyrachel)",
+  "title": "Earl Grey Labneh - F*ck or Suck Series",
+  "url": "https://www.youtube.com/shorts/Q61URFgg4zI",
+  "recipes": 1,
+  "added": "2026-12-23T18:40:57+00:00"
+ },
+ "recipes": [
+  {
+   "id": "earl-grey-labneh-matt-west",
+   "title": "Earl Grey Yogurt Labneh",
+   "img": "img/earl-grey-labneh-matt-west.jpg",
+   "t": 6,
+   "servings": 1,
+   "unit": "batch",
+   "time": "5 min + overnight",
+   "macros": {
+    "cal": 89,
+    "protein": 15,
+    "carbs": 6,
+    "fat": 0
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Breakfast",
+    "Snack",
+    "Greek yogurt",
+    "High protein",
+    "Low calorie",
+    "Vegetarian"
+   ],
+   "groups": [
+    {
+     "name": "Labneh",
+     "items": [
+      {
+       "i": "Earl Grey tea bag",
+       "a": "Pantry",
+       "q": 1
+      },
+      {
+       "i": "natural Greek yogurt (Chobani)",
+       "a": "Dairy",
+       "q": 160,
+       "u": "g"
+      }
+     ]
+    },
+    {
+     "name": "To serve",
+     "items": [
+      {
+       "i": "honey",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "toasted bagel or toast",
+       "a": "Bakery"
+      },
+      {
+       "i": "pinch of salt",
+       "a": "Pantry"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Mix",
+     "Cut open the tea bag and stir the leaves into the yogurt until evenly combined."
+    ],
+    [
+     "Strain",
+     "Cover the tub with a paper towel secured with rubber bands and turn it upside down over a bowl."
+    ],
+    [
+     "Chill",
+     "Refrigerate overnight until thick and spreadable like cream cheese."
+    ],
+    [
+     "Serve",
+     "Spread on a toasted bagel and finish with honey (and a little salt)."
+    ]
+   ],
+   "notes": "Recipe and macros (whole batch, before straining, without bagel or honey) are from the video description; protein lost in the drained liquid is negligible."
+  }
+ ]
+}

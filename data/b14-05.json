@@ -1,0 +1,200 @@
+{
+ "src": {
+  "key": "7x1yM6DV1r4",
+  "platform": "YouTube",
+  "creator": "Jalalsamfit",
+  "title": "TASTIEST Honey Garlic Butter Chicken Mac & Cheese Meal Prep",
+  "url": "https://www.youtube.com/shorts/7x1yM6DV1r4",
+  "recipes": 1,
+  "added": "2026-12-23T18:40:57+00:00"
+ },
+ "recipes": [
+  {
+   "id": "honey-garlic-butter-chicken-mac-cheese",
+   "title": "Honey Garlic Butter Chicken Mac & Cheese",
+   "img": "img/honey-garlic-butter-chicken-mac-cheese.jpg",
+   "t": 1,
+   "servings": 4,
+   "unit": "serving",
+   "time": 30,
+   "macros": {
+    "cal": 597,
+    "protein": 59,
+    "carbs": 52,
+    "fat": 16
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Meal prep",
+    "High protein",
+    "Chicken",
+    "Pasta",
+    "Mac and cheese"
+   ],
+   "groups": [
+    {
+     "name": "Honey garlic chicken",
+     "items": [
+      {
+       "i": "raw chicken breast, cubed",
+       "a": "Meat",
+       "q": 800,
+       "u": "g"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry",
+       "q": 1.5,
+       "u": "tsp"
+      },
+      {
+       "i": "black pepper",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "chilli flakes (optional)",
+       "a": "Spices",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "garlic powder",
+       "a": "Spices",
+       "q": 1.5,
+       "u": "tsp"
+      },
+      {
+       "i": "onion powder",
+       "a": "Spices",
+       "q": 1.5,
+       "u": "tsp"
+      },
+      {
+       "i": "paprika or smoked paprika",
+       "a": "Spices",
+       "q": 1.5,
+       "u": "tsp"
+      },
+      {
+       "i": "olive oil",
+       "a": "Pantry",
+       "q": 2,
+       "u": "tsp"
+      },
+      {
+       "i": "light butter, plus extra once cooked",
+       "a": "Dairy",
+       "q": 30,
+       "u": "g"
+      },
+      {
+       "i": "minced garlic",
+       "a": "Produce",
+       "q": 2,
+       "u": "tsp"
+      },
+      {
+       "i": "honey (15 g per batch)",
+       "a": "Pantry",
+       "q": 30,
+       "u": "g"
+      },
+      {
+       "i": "fresh parsley",
+       "a": "Produce"
+      }
+     ]
+    },
+    {
+     "name": "Garlic mac & cheese",
+     "items": [
+      {
+       "i": "minced garlic, a big spoonful",
+       "a": "Produce",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "skimmed milk",
+       "a": "Dairy",
+       "q": 300,
+       "u": "ml"
+      },
+      {
+       "i": "light cream cheese (Philadelphia)",
+       "a": "Dairy",
+       "q": 160,
+       "u": "g"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "black pepper",
+       "a": "Pantry",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "smoked paprika",
+       "a": "Spices",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "nutmeg",
+       "a": "Spices",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "low-fat cheddar",
+       "a": "Dairy",
+       "q": 100,
+       "u": "g"
+      },
+      {
+       "i": "macaroni (uncooked weight)",
+       "a": "Pantry",
+       "q": 220,
+       "u": "g"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Chicken",
+     "Season the chicken and oil. Melt butter in a pan over medium heat and cook in batches without crowding, 4–5 minutes on the first side and 3–4 on the second."
+    ],
+    [
+     "Glaze",
+     "Turn the heat right down, add extra butter, garlic and honey and toss until sticky; add parsley and set aside."
+    ],
+    [
+     "Sauce",
+     "In the same pan cook the garlic in the leftover butter 2 minutes, then add the milk, cream cheese and spices and stir until smooth."
+    ],
+    [
+     "Cheese",
+     "Lower the heat, stir in the cheddar until melted, then mix in the cooked macaroni."
+    ],
+    [
+     "Serve",
+     "Portion the mac & cheese and chicken into 4 containers."
+    ]
+   ],
+   "notes": "Recipe and macros (per serving, makes 4) are from the video description."
+  }
+ ]
+}

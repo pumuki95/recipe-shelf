@@ -1,0 +1,214 @@
+{
+ "src": {
+  "key": "DgsUr9DIPA9",
+  "platform": "Instagram",
+  "creator": "Jalal",
+  "title": "Cheesy Korean BBQ Chicken & Potatoes",
+  "url": "https://www.instagram.com/p/DgsUr9DIPA9/",
+  "recipes": 1,
+  "added": "2026-12-23T18:40:57+00:00"
+ },
+ "recipes": [
+  {
+   "id": "cheesy-korean-bbq-chicken-potatoes",
+   "title": "Cheesy Korean BBQ Chicken & Potatoes",
+   "img": "img/cheesy-korean-bbq-chicken-potatoes.jpg",
+   "t": 0,
+   "servings": 12,
+   "unit": "serving",
+   "time": 75,
+   "macros": {
+    "cal": 659,
+    "protein": 58,
+    "carbs": 62,
+    "fat": 19
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Meal prep",
+    "High protein",
+    "Chicken",
+    "Chicken thighs",
+    "Potatoes",
+    "Korean-inspired",
+    "Sheet pan"
+   ],
+   "groups": [
+    {
+     "name": "Korean BBQ chicken",
+     "items": [
+      {
+       "i": "boneless skinless chicken thighs, trimmed",
+       "a": "Meat",
+       "q": 2400,
+       "u": "g"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry",
+       "q": 3,
+       "u": "tsp"
+      },
+      {
+       "i": "black pepper",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "garlic powder",
+       "a": "Spices",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "onion powder",
+       "a": "Spices",
+       "q": 2,
+       "u": "tbsp"
+      },
+      {
+       "i": "gochujang paste",
+       "a": "International",
+       "q": 150,
+       "u": "g"
+      },
+      {
+       "i": "minced garlic",
+       "a": "Produce",
+       "q": 100,
+       "u": "g"
+      },
+      {
+       "i": "sesame seeds",
+       "a": "International",
+       "q": 60,
+       "u": "g"
+      },
+      {
+       "i": "honey",
+       "a": "Pantry",
+       "q": 100,
+       "u": "g"
+      },
+      {
+       "i": "light soy sauce",
+       "a": "International",
+       "q": 60,
+       "u": "g"
+      },
+      {
+       "i": "dark soy sauce",
+       "a": "International",
+       "q": 50,
+       "u": "g"
+      },
+      {
+       "i": "olive oil",
+       "a": "Pantry"
+      }
+     ]
+    },
+    {
+     "name": "Creamy gochujang potatoes",
+     "items": [
+      {
+       "i": "raw potatoes, cubed",
+       "a": "Produce",
+       "q": 2200,
+       "u": "g"
+      },
+      {
+       "i": "canned sweetcorn",
+       "a": "Pantry",
+       "q": 500,
+       "u": "g"
+      },
+      {
+       "i": "paprika",
+       "a": "Spices",
+       "q": 1.5,
+       "u": "tbsp"
+      },
+      {
+       "i": "garlic powder",
+       "a": "Spices",
+       "q": 1.5,
+       "u": "tbsp"
+      },
+      {
+       "i": "onion powder",
+       "a": "Spices",
+       "q": 1.5,
+       "u": "tbsp"
+      },
+      {
+       "i": "chilli flakes",
+       "a": "Spices",
+       "q": 3,
+       "u": "tsp"
+      },
+      {
+       "i": "skimmed or light evaporated milk",
+       "a": "Dairy",
+       "q": 700,
+       "u": "ml"
+      },
+      {
+       "i": "light cream cheese",
+       "a": "Dairy",
+       "q": 380,
+       "u": "g"
+      },
+      {
+       "i": "gochujang paste",
+       "a": "International",
+       "q": 80,
+       "u": "g"
+      },
+      {
+       "i": "shredded mozzarella, plus extra to top",
+       "a": "Dairy",
+       "q": 200,
+       "u": "g"
+      },
+      {
+       "i": "green onion, chopped",
+       "a": "Produce",
+       "q": 150,
+       "u": "g"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Marinate",
+     "Cube the chicken and mix with the seasonings, garlic, gochujang, sesame seeds, honey, soy sauces and a little oil."
+    ],
+    [
+     "Potatoes",
+     "Toss the potatoes and corn with the spices and oil in a lined deep sheet pan (two if needed) and roast at 210°C (410°F) for 25 minutes."
+    ],
+    [
+     "Chicken",
+     "Spread the chicken over the potatoes, spray lightly and bake 20 minutes at 200°C (400°F), then broil 5–7 minutes."
+    ],
+    [
+     "Creamy",
+     "While hot, fold in the milk, cream cheese, gochujang, mozzarella and green onion until melted and creamy."
+    ],
+    [
+     "Crust",
+     "Top with more mozzarella, sesame and green onion and broil 5 minutes until golden. Divide into 12."
+    ]
+   ],
+   "notes": "Recipe and macros are from the caption. Per serving, makes 12."
+  }
+ ]
+}

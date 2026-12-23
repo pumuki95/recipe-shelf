@@ -1,0 +1,97 @@
+{
+ "src": {
+  "key": "DhBDDjptXR4",
+  "platform": "Instagram",
+  "creator": "Tyler Butterworth (recipe by @officiallyemil)",
+  "title": "Mojito Mint & Grape Jelly",
+  "url": "https://www.instagram.com/p/DhBDDjptXR4/",
+  "recipes": 1,
+  "added": "2026-12-23T18:40:57+00:00"
+ },
+ "recipes": [
+  {
+   "id": "mojito-mint-grape-jelly",
+   "title": "Mojito Mint & Grape Gelatin Squares",
+   "img": "img/mojito-mint-grape-jelly.jpg",
+   "t": 54,
+   "servings": 9,
+   "unit": "square",
+   "time": "15 min + 4–6 h set",
+   "macros": {
+    "cal": 35,
+    "protein": 3,
+    "carbs": 6,
+    "fat": 0
+   },
+   "stated": [],
+   "tags": [
+    "Snack",
+    "Kids",
+    "Dessert",
+    "No bake",
+    "Gluten-free",
+    "Dairy-free",
+    "Low calorie",
+    "No refined sugar"
+   ],
+   "groups": [
+    {
+     "name": "Jelly",
+     "items": [
+      {
+       "i": "grapes (1–2 cups)",
+       "a": "Produce",
+       "q": 1.5,
+       "u": "cup"
+      },
+      {
+       "i": "fresh mint leaves",
+       "a": "Produce"
+      },
+      {
+       "i": "hot water",
+       "a": "Pantry",
+       "q": 1,
+       "u": "cup"
+      },
+      {
+       "i": "lime juice",
+       "a": "Produce"
+      },
+      {
+       "i": "maple syrup",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "unflavoured (beef) gelatin",
+       "a": "Baking",
+       "q": 4,
+       "u": "tbsp"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Grapes",
+     "Arrange the grapes in a mold or 9×9 pan."
+    ],
+    [
+     "Steep",
+     "Steep the mint in 1 cup hot water for 10–15 minutes, then remove the leaves."
+    ],
+    [
+     "Gelatin",
+     "Stir in lime juice and maple syrup, then whisk in the gelatin until completely dissolved."
+    ],
+    [
+     "Set",
+     "Pour over the grapes and refrigerate 4–6 hours until set, then cut into squares."
+    ]
+   ],
+   "notes": "Recipe from the caption. Macros aren't given; the numbers are estimates for 9 squares."
+  }
+ ]
+}

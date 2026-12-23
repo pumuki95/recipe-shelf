@@ -1,0 +1,119 @@
+{
+ "src": {
+  "key": "DhJFdTMPoR1",
+  "platform": "Instagram",
+  "creator": "Nick (@exercise4cheatmeals), via Eli Mack | FPF",
+  "title": "The Protein Oreo McFlurry Showdown",
+  "url": "https://www.instagram.com/p/DhJFdTMPoR1/",
+  "recipes": 1,
+  "added": "2026-12-23T18:40:57+00:00"
+ },
+ "recipes": [
+  {
+   "id": "nick-oreo-mcflurry-protein-creami",
+   "title": "Nick's Oreo McFlurry Protein Creami (496-Calorie Pint)",
+   "img": "img/nick-oreo-mcflurry-protein-creami.jpg",
+   "t": 32,
+   "servings": 1,
+   "unit": "pint",
+   "time": "10 min + 24 h freeze",
+   "macros": {
+    "cal": 496,
+    "protein": 49,
+    "carbs": 41,
+    "fat": 14
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Dessert",
+    "High protein",
+    "Ninja Creami",
+    "Protein powder",
+    "Frozen",
+    "Vegetarian"
+   ],
+   "groups": [
+    {
+     "name": "Base",
+     "items": [
+      {
+       "i": "1% milk",
+       "a": "Dairy",
+       "q": 430,
+       "u": "g"
+      },
+      {
+       "i": "vanilla extract",
+       "a": "Baking",
+       "q": 4.2,
+       "u": "g"
+      },
+      {
+       "i": "vanilla ice cream protein powder (Gorilla Mind)",
+       "a": "Pantry",
+       "q": 32.4,
+       "u": "g"
+      },
+      {
+       "i": "granulated erythritol",
+       "a": "Baking",
+       "q": 20,
+       "u": "g"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry",
+       "q": 0.5,
+       "u": "g"
+      },
+      {
+       "i": "xanthan gum",
+       "a": "Baking",
+       "q": 0.5,
+       "u": "g"
+      }
+     ]
+    },
+    {
+     "name": "Mix-ins",
+     "items": [
+      {
+       "i": "mini Oreos",
+       "a": "Pantry",
+       "q": 39,
+       "u": "g"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Blend",
+     "Add the wet ingredients to a tall container. Whisk the dry ingredients separately, then blend them in gradually with an immersion blender and keep blending 90 seconds after they dissolve."
+    ],
+    [
+     "Freeze",
+     "Pour into the pint and freeze 24 hours."
+    ],
+    [
+     "Spin",
+     "Run the sides and bottom under hot water for 60 seconds, then spin on Lite Ice Cream."
+    ],
+    [
+     "Mix in",
+     "Hollow a 1-inch hole, fill with 28 g mini Oreos, put the removed ice cream back and run Mix-in."
+    ],
+    [
+     "Top",
+     "Crush the remaining 11 g Oreos over the top."
+    ]
+   ],
+   "notes": "Recipe and macros (whole pint, mix-ins included) are from the caption. Eli's lighter version in the same post is already on the site."
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "src": {
+  "key": "Dg6Il6Ns0ZY",
+  "platform": "Instagram",
+  "creator": "Noah Perlo",
+  "title": "Muscle-Building Nashville Chicken Sandwich",
+  "url": "https://www.instagram.com/p/Dg6Il6Ns0ZY/",
+  "recipes": 1,
+  "added": "2026-12-23T18:40:57+00:00"
+ },
+ "recipes": [
+  {
+   "id": "nashville-hot-chicken-sandwich-noah",
+   "title": "Nashville Hot Chicken Sandwiches with Bacon Onion Jam",
+   "img": "img/nashville-hot-chicken-sandwich-noah.jpg",
+   "t": 48,
+   "servings": 14,
+   "unit": "sandwich",
+   "time": 75,
+   "macros": {
+    "cal": 565,
+    "protein": 56,
+    "carbs": 56,
+    "fat": 13
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Meal prep",
+    "High protein",
+    "Chicken",
+    "Sandwiches",
+    "Main meal",
+    "Freezer friendly"
+   ],
+   "groups": [
+    {
+     "name": "Chicken",
+     "items": [
+      {
+       "i": "trimmed chicken breast or thigh",
+       "a": "Meat",
+       "q": 2.5,
+       "u": "kg"
+      }
+     ]
+    },
+    {
+     "name": "Bowl 1: seasoned flour",
+     "items": [
+      {
+       "i": "flour (only part sticks)",
+       "a": "Baking",
+       "q": 1.5,
+       "u": "cup"
+      },
+      {
+       "i": "garlic powder",
+       "a": "Spices",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "kosher salt",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "black pepper",
+       "a": "Pantry",
+       "q": 2,
+       "u": "tsp"
+      },
+      {
+       "i": "paprika",
+       "a": "Spices",
+       "q": 1,
+       "u": "tbsp"
+      }
+     ]
+    },
+    {
+     "name": "Bowl 2",
+     "items": [
+      {
+       "i": "eggs",
+       "a": "Dairy",
+       "q": 6
+      }
+     ]
+    },
+    {
+     "name": "Bowl 3",
+     "items": [
+      {
+       "i": "crushed cornflakes, large box",
+       "a": "Pantry",
+       "q": 1
+      }
+     ]
+    },
+    {
+     "name": "Nashville sauce",
+     "items": [
+      {
+       "i": "Frank's RedHot",
+       "a": "Pantry",
+       "q": 1.5,
+       "u": "cup"
+      },
+      {
+       "i": "yogurt butter or light butter",
+       "a": "Dairy",
+       "q": 0.25,
+       "u": "cup"
+      },
+      {
+       "i": "brown stevia",
+       "a": "Baking",
+       "q": 0.33,
+       "u": "cup"
+      },
+      {
+       "i": "honey",
+       "a": "Pantry",
+       "q": 4,
+       "u": "tbsp"
+      }
+     ]
+    },
+    {
+     "name": "Bacon onion jam",
+     "items": [
+      {
+       "i": "large white onions, diced",
+       "a": "Produce",
+       "q": 3.5
+      },
+      {
+       "i": "turkey bacon (20 slices)",
+       "a": "Meat",
+       "q": 1,
+       "u": "pack"
+      },
+      {
+       "i": "brown stevia",
+       "a": "Baking",
+       "q": 0.25,
+       "u": "cup"
+      }
+     ]
+    },
+    {
+     "name": "To serve",
+     "items": [
+      {
+       "i": "brioche buns",
+       "a": "Bakery",
+       "q": 14
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Cutlets",
+     "Cut the chicken into 14 sandwich-size cutlets."
+    ],
+    [
+     "Bread",
+     "Dredge each in seasoned flour, then egg, then crushed cornflakes (only about 30 g of coating sticks per piece)."
+    ],
+    [
+     "Cook",
+     "Bake or air fry until crisp and cooked through."
+    ],
+    [
+     "Sauce",
+     "Warm the hot sauce, butter, stevia and honey together and toss the crispy chicken in it."
+    ],
+    [
+     "Jam",
+     "Cook the onions and chopped turkey bacon with the brown stevia until soft and jammy."
+    ],
+    [
+     "Build",
+     "Fill the brioche buns with chicken and bacon onion jam; wrap and refrigerate or freeze the rest."
+    ]
+   ],
+   "notes": "Ingredients and macros (per sandwich) are from the caption; the method is from the video."
+  }
+ ]
+}

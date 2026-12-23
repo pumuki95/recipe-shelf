@@ -1,0 +1,119 @@
+{
+ "src": {
+  "key": "DgUZdDKRBFD",
+  "platform": "Instagram",
+  "creator": "PROTEIN PREPPER",
+  "title": "High Protein Cheesy Garlic Naans",
+  "url": "https://www.instagram.com/p/DgUZdDKRBFD/",
+  "recipes": 1,
+  "added": "2026-12-23T18:40:57+00:00"
+ },
+ "recipes": [
+  {
+   "id": "cheesy-garlic-protein-naans",
+   "title": "Cheesy Garlic Protein Naans",
+   "img": "img/cheesy-garlic-protein-naans.jpg",
+   "t": 3.8,
+   "servings": 4,
+   "unit": "naan",
+   "time": 30,
+   "macros": {
+    "cal": 285,
+    "protein": 21.2,
+    "carbs": 38,
+    "fat": 5
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Breads",
+    "High protein",
+    "Greek yogurt",
+    "Snack",
+    "Vegetarian",
+    "Freezer friendly"
+   ],
+   "groups": [
+    {
+     "name": "Naan",
+     "items": [
+      {
+       "i": "self-raising flour",
+       "a": "Baking",
+       "q": 190,
+       "u": "g"
+      },
+      {
+       "i": "0% Greek yogurt",
+       "a": "Dairy",
+       "q": 250,
+       "u": "g"
+      },
+      {
+       "i": "pinch of salt",
+       "a": "Pantry"
+      },
+      {
+       "i": "low-fat cheese",
+       "a": "Dairy",
+       "q": 120,
+       "u": "g"
+      },
+      {
+       "i": "cooking spray",
+       "a": "Pantry"
+      }
+     ]
+    },
+    {
+     "name": "Garlic butter (optional)",
+     "items": [
+      {
+       "i": "light butter",
+       "a": "Dairy",
+       "q": 2,
+       "u": "tbsp"
+      },
+      {
+       "i": "garlic paste",
+       "a": "Produce",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "chopped parsley",
+       "a": "Produce"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Dough",
+     "Mix the flour, yogurt and salt into clumps, then rest 5–10 minutes so the flour hydrates and it is less sticky."
+    ],
+    [
+     "Fill",
+     "Divide into 4, flatten each, add cheese, fold and seal, then roll out into naans."
+    ],
+    [
+     "Cook",
+     "Cook in a pan with cooking spray over medium-low heat, covered, 1–2 minutes, then flip and cook until puffed."
+    ],
+    [
+     "Garlic butter",
+     "Brush with the melted butter mixed with garlic and parsley, if using."
+    ],
+    [
+     "Store",
+     "Wrap cooled naans in foil and refrigerate or freeze; air fry at 200°C for 4–5 minutes from the fridge or 10–12 from frozen."
+    ]
+   ],
+   "notes": "Recipe and macros are from the caption: 285 cal per naan without butter, 326 cal (21.5 g P, 39 g C, 10 g F) with it. The creator corrected the yield to 4 naans (×1.5 for 6)."
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "src": {
+  "key": "DhNZ9OlIxXY",
+  "platform": "Instagram",
+  "creator": "Anna (ajfoodie)",
+  "title": "One Pot Creamy Harissa Chicken Orzo",
+  "url": "https://www.instagram.com/p/DhNZ9OlIxXY/",
+  "recipes": 1,
+  "added": "2026-12-23T18:40:57+00:00"
+ },
+ "recipes": [
+  {
+   "id": "one-pot-creamy-harissa-chicken-orzo",
+   "title": "One-Pot Creamy Harissa Chicken Orzo",
+   "img": "img/one-pot-creamy-harissa-chicken-orzo.jpg",
+   "t": 12,
+   "servings": 4,
+   "unit": "serving",
+   "time": 20,
+   "macros": {
+    "cal": 440,
+    "protein": 38,
+    "carbs": 50,
+    "fat": 9
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Main meal",
+    "High protein",
+    "Chicken",
+    "One pot",
+    "Pasta",
+    "Meal prep"
+   ],
+   "groups": [
+    {
+     "name": "Orzo",
+     "items": [
+      {
+       "i": "chicken breast or thighs, diced",
+       "a": "Meat",
+       "q": 400,
+       "u": "g"
+      },
+      {
+       "i": "smoked paprika",
+       "a": "Spices",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "onion, diced",
+       "a": "Produce",
+       "q": 1
+      },
+      {
+       "i": "pepper, diced",
+       "a": "Produce",
+       "q": 1
+      },
+      {
+       "i": "garlic cloves, finely chopped",
+       "a": "Produce",
+       "q": 3
+      },
+      {
+       "i": "uncooked orzo",
+       "a": "Pantry",
+       "q": 300,
+       "u": "g"
+      },
+      {
+       "i": "chicken stock",
+       "a": "Pantry",
+       "q": 1,
+       "u": "l"
+      },
+      {
+       "i": "harissa paste (1–2 tbsp, to taste)",
+       "a": "International",
+       "q": 1.5,
+       "u": "tbsp"
+      },
+      {
+       "i": "single cream (e.g. Elmlea Light)",
+       "a": "Dairy",
+       "q": 120,
+       "u": "ml"
+      },
+      {
+       "i": "mixed herbs (oregano, thyme, basil)",
+       "a": "Spices",
+       "q": 2,
+       "u": "tsp"
+      },
+      {
+       "i": "Parmesan",
+       "a": "Dairy",
+       "q": 30,
+       "u": "g"
+      },
+      {
+       "i": "salt and pepper",
+       "a": "Pantry"
+      },
+      {
+       "i": "fresh parsley and chilli oil, to finish",
+       "a": "Produce"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Chicken",
+     "Season the chicken with paprika, salt, pepper and 1 tsp herbs; fry until golden and set aside."
+    ],
+    [
+     "Base",
+     "In the same pan soften the onion and pepper, then stir in the garlic, harissa and remaining herbs."
+    ],
+    [
+     "Orzo",
+     "Add the orzo and stock and simmer, stirring now and then, until tender and creamy."
+    ],
+    [
+     "Finish",
+     "Return the chicken with the cream and simmer 2–3 minutes until cooked through. Stir in the Parmesan and top with parsley and chilli oil."
+    ]
+   ],
+   "notes": "Recipe and macros are from the caption. Per serving, serves 4."
+  }
+ ]
+}
