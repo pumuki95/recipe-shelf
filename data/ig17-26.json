@@ -1,0 +1,131 @@
+{
+ "src": {
+  "key": "DgcvyDoPZCG",
+  "platform": "Instagram",
+  "creator": "lilsipper",
+  "title": "15 minute grain-free ramen",
+  "url": "https://www.instagram.com/reels/DgcvyDoPZCG/",
+  "recipes": 1,
+  "added": "2026-12-23T18:51:26+00:00"
+ },
+ "recipes": [
+  {
+   "id": "15-minute-grain-free-chilli-garlic-ramen",
+   "title": "15-Minute Grain-Free Chilli Garlic Ramen",
+   "img": "img/15-minute-grain-free-chilli-garlic-ramen.jpg",
+   "t": 21.2,
+   "servings": 2,
+   "unit": "serving",
+   "time": 15,
+   "macros": {
+    "cal": 430,
+    "protein": 8,
+    "carbs": 62,
+    "fat": 16
+   },
+   "stated": [],
+   "tags": [
+    "Main meal",
+    "Quick",
+    "Noodles",
+    "Asian-inspired",
+    "Gluten-free",
+    "Dairy-free",
+    "Vegan",
+    "Soy-free"
+   ],
+   "groups": [
+    {
+     "name": "Ramen",
+     "items": [
+      {
+       "i": "gluten-free ramen noodles (1–2 packs)",
+       "a": "International",
+       "q": 2,
+       "u": "pack"
+      },
+      {
+       "i": "olive oil",
+       "a": "Pantry",
+       "q": 2,
+       "u": "tbsp"
+      },
+      {
+       "i": "green onions, chopped (2–3)",
+       "a": "Produce",
+       "q": 3
+      },
+      {
+       "i": "garlic cloves, minced",
+       "a": "Produce",
+       "q": 2
+      },
+      {
+       "i": "chilli flakes",
+       "a": "Spices",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "coconut aminos (1–2 tbsp)",
+       "a": "International",
+       "q": 1.5,
+       "u": "tbsp"
+      },
+      {
+       "i": "water",
+       "a": "Pantry",
+       "q": 0.25,
+       "u": "cup"
+      },
+      {
+       "i": "bok choy, halved",
+       "a": "Produce",
+       "q": 1
+      }
+     ]
+    },
+    {
+     "name": "Optional toppings",
+     "items": [
+      {
+       "i": "sesame seeds",
+       "a": "International"
+      },
+      {
+       "i": "extra chopped green onions",
+       "a": "Produce"
+      },
+      {
+       "i": "poached, fried or soft-boiled egg",
+       "a": "Dairy"
+      },
+      {
+       "i": "cooked chicken, beef or shrimp",
+       "a": "Meat"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Noodles",
+     "Boil the noodles for 1 minute (no more!), drain and set aside."
+    ],
+    [
+     "Aromatics",
+     "Heat the olive oil in a pan, add the green onions, garlic and chilli flakes and cook on low for 4–5 minutes, until the garlic is slightly browned."
+    ],
+    [
+     "Sauce",
+     "Add the water, coconut aminos and the halved bok choy, face down, and cook on high heat until the sauce thickens."
+    ],
+    [
+     "Toss",
+     "Add the noodles and mix until well combined. Top with sesame seeds, green onions, an egg or your protein of choice."
+    ]
+   ],
+   "notes": "Recipe from the creator (sent by you). Macros aren't given; the numbers are estimates per serving with 2 packs of noodles and no toppings."
+  }
+ ]
+}
