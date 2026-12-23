@@ -176,9 +176,9 @@
      "name": "To top",
      "items": [
       {
-       "i": "banana, halved and seared (optional)",
+       "i": "half a banana, seared on a griddle (optional)",
        "a": "Produce",
-       "q": 1
+       "q": 0.5
       }
      ]
     }
@@ -190,7 +190,7 @@
     ],
     [
      "Swirl",
-     "Blend the soaked dates with the cinnamon, vanilla and salt, adding soaking water a little at a time until smooth, then swirl it through the batter."
+     "Food-process the soaked dates with the cinnamon, vanilla and salt until smooth, adding the soaking liquid ¼ tsp at a time for a smooth consistency, then swirl it through the batter."
     ],
     [
      "Bake",
