@@ -1,0 +1,111 @@
+{
+ "src": {
+  "key": "DevDQCQtAKO",
+  "platform": "Instagram",
+  "creator": "lilsipper",
+  "title": "Maple Bacon Pancake Muffins",
+  "url": "https://www.instagram.com/reels/DevDQCQtAKO/",
+  "recipes": 1,
+  "added": "2026-12-23T18:56:05+00:00"
+ },
+ "recipes": [
+  {
+   "id": "maple-bacon-pancake-muffins-lilsipper",
+   "title": "Maple Bacon Collagen Pancake Muffins",
+   "img": "img/maple-bacon-pancake-muffins-lilsipper.jpg",
+   "servings": 12,
+   "unit": "muffin",
+   "time": 30,
+   "macros": {
+    "cal": 127,
+    "protein": 5.5,
+    "carbs": 20,
+    "fat": 2.5
+   },
+   "stated": [],
+   "tags": [
+    "Breakfast",
+    "Meal prep",
+    "Baked",
+    "Pancakes",
+    "Muffins",
+    "Dairy-free",
+    "Gluten-free",
+    "No refined sugar",
+    "Kids"
+   ],
+   "groups": [
+    {
+     "name": "Muffins",
+     "items": [
+      {
+       "i": "\"just add water\" pancake mix (e.g. Seven Sundays oatcakes)",
+       "a": "Baking",
+       "q": 1,
+       "u": "box"
+      },
+      {
+       "i": "unflavored grass-fed collagen (14 g protein per scoop)",
+       "a": "Pantry",
+       "q": 2,
+       "u": "scoop"
+      },
+      {
+       "i": "water, per the mix directions",
+       "a": "Pantry"
+      }
+     ]
+    },
+    {
+     "name": "Toppings (optional)",
+     "items": [
+      {
+       "i": "mini pancakes from leftover batter",
+       "a": "Baking"
+      },
+      {
+       "i": "sugar-free whipped cream",
+       "a": "Dairy"
+      },
+      {
+       "i": "grass-fed butter",
+       "a": "Dairy"
+      },
+      {
+       "i": "raw honey or maple syrup",
+       "a": "Pantry"
+      },
+      {
+       "i": "crispy beef bacon",
+       "a": "Meat"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Batter",
+     "Stir the collagen into the dry pancake mix until evenly combined, then add water and make the batter as the package directs."
+    ],
+    [
+     "Bake",
+     "Fill a lined muffin tin with batter (keep some back for mini pancakes if you like) and bake at 350°F (175°C) for about 20 minutes, until a toothpick comes out clean. Timing depends on how full the cups are."
+    ],
+    [
+     "Bacon",
+     "Cook the beef bacon on a rimmed sheet pan in the oven or in a skillet. Cook any mini pancakes now too."
+    ],
+    [
+     "Serve",
+     "Top each muffin with whipped cream, mini pancakes, butter, a drizzle of honey or maple and a piece of bacon."
+    ]
+   ],
+   "notes": "Recipe from lilsipper.com/maple-bacon-pancakes; great made ahead for busy mornings. Yield and macros aren't given; the numbers are estimates per plain muffin, assuming a 12 oz mix makes 12, without toppings.",
+   "gallery": [
+    "img/p/maple-bacon-pancake-muffins-lilsipper-1.jpg",
+    "img/p/maple-bacon-pancake-muffins-lilsipper-2.jpg"
+   ],
+   "galleryRatio": "5/7"
+  }
+ ]
+}

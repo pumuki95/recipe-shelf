@@ -1,0 +1,114 @@
+{
+ "src": {
+  "key": "Ddcqh8BRGcA",
+  "platform": "Instagram",
+  "creator": "lilsipper",
+  "title": "Cookie Dough Bread",
+  "url": "https://www.instagram.com/reels/Ddcqh8BRGcA/",
+  "recipes": 1,
+  "added": "2026-12-23T18:56:05+00:00"
+ },
+ "recipes": [
+  {
+   "id": "cookie-dough-bread-lilsipper",
+   "title": "Flourless Cookie Dough Bread",
+   "img": "img/cookie-dough-bread-lilsipper.jpg",
+   "servings": 10,
+   "unit": "slice",
+   "time": 40,
+   "macros": {
+    "cal": 208,
+    "protein": 7.5,
+    "carbs": 10.5,
+    "fat": 17.5
+   },
+   "stated": [],
+   "tags": [
+    "Breakfast",
+    "Snack",
+    "Dessert",
+    "Baked",
+    "Breads",
+    "Gluten-free",
+    "Grain-free",
+    "Dairy-free",
+    "No refined sugar",
+    "Chocolate"
+   ],
+   "groups": [
+    {
+     "name": "Bread",
+     "items": [
+      {
+       "i": "baking soda",
+       "a": "Baking",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "apple cider vinegar",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "eggs",
+       "a": "Dairy",
+       "q": 4
+      },
+      {
+       "i": "pure cashew butter (e.g. Artisana)",
+       "a": "Pantry",
+       "q": 1,
+       "u": "cup"
+      },
+      {
+       "i": "collagen (optional, for extra protein)",
+       "a": "Pantry",
+       "q": 2,
+       "u": "scoop"
+      },
+      {
+       "i": "sugar-free / 100% cacao chocolate chips, to taste",
+       "a": "Baking",
+       "q": 0.33,
+       "u": "cup"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Heat",
+     "Heat the oven to 350°F (175°C) and line a standard loaf pan with parchment."
+    ],
+    [
+     "Fizz",
+     "Mix the baking soda and vinegar in a bowl and let it fizz."
+    ],
+    [
+     "Whip",
+     "Add the eggs and whip with a hand or stand mixer until peaks form, then mix in the cashew butter (and collagen) until fully combined."
+    ],
+    [
+     "Fill",
+     "Fold in as many chocolate chips as you like and pour into the pan; the batter may be runny, which is normal. Add extra chips on top."
+    ],
+    [
+     "Bake",
+     "Bake 25–30 minutes."
+    ],
+    [
+     "Store",
+     "Slice and freeze; the slices thaw quickly."
+    ]
+   ],
+   "notes": "Recipe from lilsipper.com/cookie-dough-bread. Yield and macros aren't given; the numbers are estimates for 10 slices with ⅓ cup unsweetened chips and no collagen.",
+   "gallery": [
+    "img/p/cookie-dough-bread-lilsipper-1.jpg",
+    "img/p/cookie-dough-bread-lilsipper-2.jpg"
+   ],
+   "galleryRatio": "5/7"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "src": {
+  "key": "Dfiuv7sh7xD",
+  "platform": "Instagram",
+  "creator": "lilsipper",
+  "title": "Whipped Greek Yogurt",
+  "url": "https://www.instagram.com/reels/Dfiuv7sh7xD/",
+  "recipes": 1,
+  "added": "2026-12-23T18:56:05+00:00"
+ },
+ "recipes": [
+  {
+   "id": "whipped-greek-yogurt-lilsipper",
+   "title": "Whipped Greek Yogurt",
+   "img": "img/whipped-greek-yogurt-lilsipper.jpg",
+   "servings": 4,
+   "unit": "serving",
+   "time": 10,
+   "macros": {
+    "cal": 143,
+    "protein": 6.5,
+    "carbs": 3,
+    "fat": 12
+   },
+   "stated": [],
+   "tags": [
+    "Dessert",
+    "Snack",
+    "Breakfast",
+    "Greek yogurt",
+    "No bake",
+    "Gluten-free",
+    "Vegetarian",
+    "No refined sugar",
+    "Quick"
+   ],
+   "groups": [
+    {
+     "name": "Whipped yogurt",
+     "items": [
+      {
+       "i": "plain Greek yogurt (full fat, 2% or fat free)",
+       "a": "Dairy",
+       "q": 1,
+       "u": "cup"
+      },
+      {
+       "i": "heavy whipping cream",
+       "a": "Dairy",
+       "q": 0.5,
+       "u": "cup"
+      }
+     ]
+    },
+    {
+     "name": "Optional add-ins",
+     "items": [
+      {
+       "i": "vanilla extract",
+       "a": "Baking",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "powdered sweetener, e.g. coconut sugar (1–2 tbsp; not honey or maple)",
+       "a": "Baking",
+       "q": 1.5,
+       "u": "tbsp"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Whip",
+     "Add everything to a stand mixer or large bowl and whip with a stand or hand mixer for about 5 minutes."
+    ],
+    [
+     "Finish",
+     "Scrape down the sides and whip for 30 seconds more, then spoon into a serving bowl."
+    ],
+    [
+     "Store",
+     "Keeps in an airtight container in the fridge for up to 4 days."
+    ]
+   ],
+   "notes": "Recipe from lilsipper.com/whipped-greek-yogurt (don't use liquid sweeteners like honey or maple; they keep it from whipping). Servings and macros aren't given; the numbers are estimates for 4 servings with 2% yogurt and no sweetener.",
+   "gallery": [
+    "img/p/whipped-greek-yogurt-lilsipper-1.jpg",
+    "img/p/whipped-greek-yogurt-lilsipper-2.jpg"
+   ],
+   "galleryRatio": "4/5"
+  }
+ ]
+}
