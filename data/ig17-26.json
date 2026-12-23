@@ -18,10 +18,12 @@
    "unit": "serving",
    "time": 15,
    "macros": {
-    "cal": 430,
-    "protein": 8,
-    "carbs": 62,
-    "fat": 16
+    "cal": 407,
+    "protein": 9.5,
+    "carbs": 54.5,
+    "fat": 16,
+    "fiber": 3.5,
+    "sugar": 3.5
    },
    "stated": [],
    "tags": [
@@ -39,10 +41,10 @@
      "name": "Ramen",
      "items": [
       {
-       "i": "gluten-free ramen noodles (1–2 packs)",
+       "i": "Big Green organic millet ramen cakes (60 g each; 1–2)",
        "a": "International",
        "q": 2,
-       "u": "pack"
+       "u": "cake"
       },
       {
        "i": "olive oil",
@@ -125,7 +127,7 @@
      "Add the noodles and mix until well combined. Top with sesame seeds, green onions, an egg or your protein of choice."
     ]
    ],
-   "notes": "Recipe from the creator (sent by you). Macros aren't given; the numbers are estimates per serving with 2 packs of noodles and no toppings."
+   "notes": "Recipe from the creator (sent by you). She uses Big Green organic millet ramen (per 60 g cake: 250 cal, 8 g protein, 48 g carbs, 2 g fat, 2 g fiber). Macros are estimates per serving with 2 cakes (1 each) and no toppings; that's 250 cal of noodles plus about 120 cal of olive oil per serving."
   }
  ]
 }
