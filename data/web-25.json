@@ -19,7 +19,7 @@
    "time": "20 min",
    "macros": {
     "cal": 248,
-    "protein": 18,
+    "protein": 18.4,
     "carbs": 34,
     "fat": 4,
     "fiber": 4
@@ -66,13 +66,13 @@
        "q": 2
       },
       {
-       "i": "monkfruit or regular maple syrup (¼ cup, optional)",
+       "i": "monkfruit or regular maple syrup (¼ cup)",
        "a": "Pantry",
        "q": 60,
        "u": "g"
       },
       {
-       "i": "protein powder (2 scoops)",
+       "i": "protein powder (2 scoops, optional; adds sweetness and protein; plant-based for dairy-free)",
        "a": "Pantry",
        "q": 64,
        "u": "g"
@@ -129,7 +129,7 @@
      "Top with sliced banana and syrup."
     ]
    ],
-   "notes": "Recipe and macros (per 3 pancakes) are the creator's; the title gives 18.4 g protein. The post doesn't say how much batter per pancake.",
+   "notes": "Recipe and macros (per 3 pancakes, makes 18 / 6 servings) are the creator's. The post doesn't say how much batter per pancake.",
    "gallery": [
     "img/p/banana-bread-protein-pancakes-alisa-1.jpg"
    ],
