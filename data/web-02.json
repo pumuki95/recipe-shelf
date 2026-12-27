@@ -13,8 +13,7 @@
   {
    "id": "cottage-cheese-chocolate-chip-buns",
    "title": "Cottage Cheese Chocolate Chip Buns (No Yeast)",
-   "img": "img/cottage-cheese-chocolate-chip-buns.jpg",
-   "t": 0,
+   "img": "img/cottage-cheese-chocolate-chip-buns-2.jpg",
    "servings": 6,
    "unit": "bun",
    "time": "35 min",
@@ -124,7 +123,12 @@
      "Bake 20–24 minutes until golden. Let cool slightly before serving."
     ]
    ],
-   "notes": "Recipe and nutrition are the creator's, per bun. Use a thick cottage cheese: if the dough is runny, the buns spread flat, so add flour until it holds a mound. Add 1–2 tbsp sugar to the dry ingredients for a sweeter bun. Keeps 3 days in the fridge or 2 months frozen; warm in the oven."
+   "notes": "Recipe and nutrition are the creator's, per bun. Use a thick cottage cheese: if the dough is runny, the buns spread flat, so add flour until it holds a mound. Add 1–2 tbsp sugar to the dry ingredients for a sweeter bun. Keeps 3 days in the fridge or 2 months frozen; warm in the oven.",
+   "gallery": [
+    "img/p/cottage-cheese-chocolate-chip-buns-1.jpg",
+    "img/p/cottage-cheese-chocolate-chip-buns-2.jpg"
+   ],
+   "galleryRatio": "2/3"
   }
  ]
 }

@@ -158,8 +158,12 @@
     ]
    ],
    "notes": "Recipe and nutrition are the creator's, per slice of 10.",
-   "t": 0,
-   "img": "img/cc-cottage-cheese-banana-bread.jpg"
+   "img": "img/cc-cottage-cheese-banana-bread-2.jpg",
+   "gallery": [
+    "img/p/cc-cottage-cheese-banana-bread-1.jpg",
+    "img/p/cc-cottage-cheese-banana-bread-2.jpg"
+   ],
+   "galleryRatio": "2/3"
   }
  ]
 }
