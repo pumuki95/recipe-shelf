@@ -1,0 +1,139 @@
+{
+ "src": {
+  "key": "DguSYw0ATTB",
+  "platform": "Instagram",
+  "creator": "Alexandra Terzi & Aeran · Built Together",
+  "title": "Slow Cooker Mongolian Beef",
+  "url": "https://www.instagram.com/reels/DguSYw0ATTB/",
+  "recipes": 1,
+  "added": "2026-12-27T19:18:06+00:00"
+ },
+ "recipes": [
+  {
+   "id": "slow-cooker-mongolian-beef-chuck-roast",
+   "title": "Slow Cooker Mongolian Beef (Chuck Roast)",
+   "img": "img/slow-cooker-mongolian-beef-chuck-roast.jpg",
+   "t": 5.8,
+   "servings": 8,
+   "unit": "serving",
+   "time": "8 h 5 min",
+   "macros": {
+    "cal": 560,
+    "protein": 47,
+    "carbs": 16,
+    "fat": 34
+   },
+   "stated": [],
+   "tags": [
+    "Main meal",
+    "Meal prep",
+    "Beef",
+    "Slow cooker",
+    "Asian-inspired",
+    "Dairy-free",
+    "Gluten-free"
+   ],
+   "groups": [
+    {
+     "name": "Beef",
+     "items": [
+      {
+       "i": "beef chuck roast",
+       "a": "Meat",
+       "q": 2,
+       "u": "kg"
+      },
+      {
+       "i": "onion, sliced (as in the video, optional)",
+       "a": "Produce",
+       "q": 1
+      }
+     ]
+    },
+    {
+     "name": "Sauce",
+     "items": [
+      {
+       "i": "brown sugar",
+       "a": "Baking",
+       "q": 0.5,
+       "u": "cup"
+      },
+      {
+       "i": "coconut aminos",
+       "a": "International",
+       "q": 0.5,
+       "u": "cup"
+      },
+      {
+       "i": "minced garlic",
+       "a": "Produce",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "ground ginger",
+       "a": "Spices",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "sesame oil",
+       "a": "International",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "rice vinegar",
+       "a": "International",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "onion powder",
+       "a": "Spices",
+       "q": 1,
+       "u": "tsp"
+      }
+     ]
+    },
+    {
+     "name": "To serve",
+     "items": [
+      {
+       "i": "white rice",
+       "a": "Pantry"
+      },
+      {
+       "i": "green onions, sliced",
+       "a": "Produce"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Beef",
+     "Put the chuck roast in the slow cooker (with sliced onion, if using)."
+    ],
+    [
+     "Sauce",
+     "Whisk the brown sugar, coconut aminos, garlic, ginger, sesame oil, rice vinegar and onion powder."
+    ],
+    [
+     "Coat",
+     "Pour the sauce over the beef and flip it a few times to coat."
+    ],
+    [
+     "Cook",
+     "Cook on HIGH for 8 hours, until it shreds easily (LOW for longer also works)."
+    ],
+    [
+     "Serve",
+     "Shred in the sauce and serve over rice with sliced green onions."
+    ]
+   ],
+   "notes": "Recipe from the caption; the sauce is the only real difference from the other slow-cooker chuck roasts on the site. Macros aren't given; the numbers are estimates for 8 servings of beef and sauce, without rice."
+  }
+ ]
+}
