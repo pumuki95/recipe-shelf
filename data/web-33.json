@@ -1,0 +1,180 @@
+{
+ "src": {
+  "key": "De91n83tt6E",
+  "platform": "Website",
+  "creator": "Mallory Austin · Bad Batch Baking",
+  "linkLabel": "Read the recipe on Bad Batch Baking",
+  "title": "One-Pot Creamy Tomato Pesto Pasta",
+  "url": "https://badbatchbaking.com/one-pot-creamy-tomato-pesto-pasta/",
+  "recipes": 1,
+  "added": "2026-12-27T19:13:39+00:00"
+ },
+ "recipes": [
+  {
+   "id": "one-pot-creamy-tomato-pesto-pasta",
+   "title": "One-Pot Creamy Tomato Pesto Pasta",
+   "img": "img/one-pot-creamy-tomato-pesto-pasta.jpg",
+   "gallery": [
+    "img/p/one-pot-creamy-tomato-pesto-pasta-1.jpg",
+    "img/p/one-pot-creamy-tomato-pesto-pasta-2.jpg"
+   ],
+   "galleryRatio": "5/8",
+   "servings": 4,
+   "unit": "serving",
+   "time": 35,
+   "macros": {
+    "cal": 630,
+    "protein": 18,
+    "carbs": 61,
+    "fat": 34
+   },
+   "stated": [],
+   "tags": [
+    "Main meal",
+    "Pasta",
+    "One pot",
+    "Quick",
+    "Vegetarian-friendly",
+    "Italian-inspired"
+   ],
+   "groups": [
+    {
+     "name": "Pasta",
+     "items": [
+      {
+       "i": "dry mafaldine (or linguine, fettuccine, spaghetti)",
+       "a": "Pantry",
+       "q": 10,
+       "u": "oz"
+      },
+      {
+       "i": "red onion, diced",
+       "a": "Produce",
+       "q": 0.33
+      },
+      {
+       "i": "baby spinach, long stems trimmed",
+       "a": "Produce",
+       "q": 2,
+       "u": "cup"
+      },
+      {
+       "i": "cherry tomatoes, halved",
+       "a": "Produce",
+       "q": 1,
+       "u": "pint"
+      },
+      {
+       "i": "tomato sauce",
+       "a": "Pantry",
+       "q": 0.33,
+       "u": "cup"
+      },
+      {
+       "i": "garlic cloves, sliced",
+       "a": "Produce",
+       "q": 5
+      },
+      {
+       "i": "basil pesto",
+       "a": "Pantry",
+       "q": 2,
+       "u": "tbsp"
+      },
+      {
+       "i": "Italian seasoning",
+       "a": "Spices",
+       "q": 2,
+       "u": "tsp"
+      },
+      {
+       "i": "smoked paprika",
+       "a": "Spices",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "cracked black pepper",
+       "a": "Pantry",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "butter",
+       "a": "Dairy",
+       "q": 2,
+       "u": "tbsp"
+      },
+      {
+       "i": "olive oil",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "chicken stock",
+       "a": "Pantry",
+       "q": 2,
+       "u": "cup"
+      },
+      {
+       "i": "heavy cream",
+       "a": "Dairy",
+       "q": 0.75,
+       "u": "cup"
+      }
+     ]
+    },
+    {
+     "name": "To finish",
+     "items": [
+      {
+       "i": "Parmesan, freshly shredded",
+       "a": "Dairy",
+       "q": 2,
+       "u": "oz"
+      },
+      {
+       "i": "lemon, juiced",
+       "a": "Produce",
+       "q": 0.5
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Layer",
+     "In a deep braising pan layer the dry pasta, onion, spinach, tomatoes, tomato sauce, garlic, pesto, seasonings, butter and olive oil in that order, spread evenly."
+    ],
+    [
+     "Liquids",
+     "Pour the stock and cream evenly over everything."
+    ],
+    [
+     "Boil",
+     "Bring to a gentle boil over medium heat."
+    ],
+    [
+     "Simmer",
+     "Cover and reduce to a gentle simmer."
+    ],
+    [
+     "Halfway",
+     "After 8–9 minutes press the softened noodles down into the liquid, cover and simmer until tender and most of the liquid is absorbed, 15–20 minutes total. Add a splash of stock if needed."
+    ],
+    [
+     "Finish",
+     "Add the lemon juice and Parmesan and toss until creamy. Serve right away with more Parmesan."
+    ]
+   ],
+   "notes": "Recipe from badbatchbaking.com. The sauce should look slightly loose when you lift the lid; it thickens as you toss and rest it. Good with air-fried chicken, steak, ground beef or Italian sausage. Macros aren't given; the numbers are estimates per serving."
+  }
+ ]
+}

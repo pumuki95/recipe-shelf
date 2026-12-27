@@ -1,0 +1,134 @@
+{
+ "src": {
+  "key": "Dgk9bKbhfVA",
+  "platform": "Website",
+  "creator": "Mallory Austin · Bad Batch Baking",
+  "linkLabel": "Read the recipe on Bad Batch Baking",
+  "title": "Overnight Pancake Casserole",
+  "url": "https://badbatchbaking.com/pancake-casserole/",
+  "recipes": 1,
+  "added": "2026-12-27T19:13:39+00:00"
+ },
+ "recipes": [
+  {
+   "id": "overnight-pancake-casserole",
+   "title": "Overnight Pancake Casserole",
+   "img": "img/overnight-pancake-casserole.jpg",
+   "gallery": [
+    "img/p/overnight-pancake-casserole-1.jpg",
+    "img/p/overnight-pancake-casserole-2.jpg"
+   ],
+   "galleryRatio": "4/5",
+   "servings": 8,
+   "unit": "serving",
+   "time": "1 h 10 min + overnight",
+   "macros": {
+    "cal": 506,
+    "protein": 15.5,
+    "carbs": 71,
+    "fat": 17.5
+   },
+   "stated": [],
+   "tags": [
+    "Breakfast",
+    "Baked",
+    "Pancakes",
+    "Make ahead",
+    "Party food",
+    "Vegetarian",
+    "Christmas"
+   ],
+   "groups": [
+    {
+     "name": "Casserole",
+     "items": [
+      {
+       "i": "prepared 5–6\" pancakes (about 5 cups mix, e.g. Krusteaz made with whole milk)",
+       "a": "Baking",
+       "q": 24
+      },
+      {
+       "i": "mix-ins: blueberries, chocolate chips, etc.",
+       "a": "Produce"
+      },
+      {
+       "i": "large eggs",
+       "a": "Dairy",
+       "q": 5
+      },
+      {
+       "i": "half-and-half",
+       "a": "Dairy",
+       "q": 2,
+       "u": "cup"
+      },
+      {
+       "i": "brown sugar",
+       "a": "Baking",
+       "q": 0.33,
+       "u": "cup"
+      },
+      {
+       "i": "vanilla extract",
+       "a": "Baking",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "ground cinnamon",
+       "a": "Spices",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry",
+       "q": 0.5,
+       "u": "tsp"
+      }
+     ]
+    },
+    {
+     "name": "Toppings",
+     "items": [
+      {
+       "i": "powdered sugar",
+       "a": "Baking"
+      },
+      {
+       "i": "pancake syrup, warmed",
+       "a": "Pantry"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Pancakes",
+     "Make or buy 24 pancakes (5–6 inches)."
+    ],
+    [
+     "Arrange",
+     "Slice each pancake in half and stand the halves upright, side by side, in a greased 9×13 dish."
+    ],
+    [
+     "Custard",
+     "Whisk the eggs, half-and-half, brown sugar, vanilla, cinnamon and salt, then pour evenly over the pancakes so everything is coated."
+    ],
+    [
+     "Soak",
+     "Cover tightly and refrigerate overnight, or at least 4 hours."
+    ],
+    [
+     "Bake",
+     "Heat the oven to 350°F. Tuck mix-ins between the pancake layers and bake 45–55 minutes, covering with foil for the last 15 minutes if it browns too fast."
+    ],
+    [
+     "Serve",
+     "Cool slightly, dust with powdered sugar and drizzle with warm syrup."
+    ]
+   ],
+   "notes": "Recipe from badbatchbaking.com. Macros aren't given; the numbers are estimates per serving before mix-ins, powdered sugar and syrup."
+  }
+ ]
+}
