@@ -1,0 +1,146 @@
+{
+ "src": {
+  "key": "DgvI_k6T6yJ",
+  "platform": "Instagram",
+  "creator": "tastyshreds",
+  "title": "High-Protein Pizza Pockets",
+  "url": "https://www.instagram.com/reels/DgvI_k6T6yJ/",
+  "recipes": 1,
+  "added": "2026-12-27T18:56:15+00:00"
+ },
+ "recipes": [
+  {
+   "id": "chicken-pepperoni-protein-pizza-pockets",
+   "title": "High-Protein Chicken Pepperoni Pizza Pockets",
+   "img": "img/chicken-pepperoni-protein-pizza-pockets.jpg",
+   "t": 10.7,
+   "servings": 10,
+   "unit": "pocket",
+   "time": 50,
+   "macros": {
+    "cal": 482,
+    "protein": 56,
+    "carbs": 37,
+    "fat": 13
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Meal prep",
+    "High protein",
+    "Chicken",
+    "Pizza",
+    "Greek yogurt",
+    "Baked",
+    "Freezer friendly",
+    "Snack"
+   ],
+   "groups": [
+    {
+     "name": "Dough",
+     "items": [
+      {
+       "i": "self-rising flour",
+       "a": "Baking",
+       "q": 280,
+       "u": "g"
+      },
+      {
+       "i": "Fit Flour protein flour",
+       "a": "Baking",
+       "q": 2,
+       "u": "cup"
+      },
+      {
+       "i": "nonfat Greek yogurt",
+       "a": "Dairy",
+       "q": 600,
+       "u": "g"
+      }
+     ]
+    },
+    {
+     "name": "Filling",
+     "items": [
+      {
+       "i": "lean ground chicken",
+       "a": "Meat",
+       "q": 1,
+       "u": "lb"
+      },
+      {
+       "i": "Italian seasoning, to taste",
+       "a": "Spices"
+      },
+      {
+       "i": "turkey pepperoni",
+       "a": "Meat",
+       "q": 200,
+       "u": "g"
+      },
+      {
+       "i": "pizza sauce",
+       "a": "Pantry",
+       "q": 1,
+       "u": "cup"
+      },
+      {
+       "i": "Monterey Jack",
+       "a": "Dairy",
+       "q": 100,
+       "u": "g"
+      },
+      {
+       "i": "fat-free mozzarella",
+       "a": "Dairy",
+       "q": 300,
+       "u": "g"
+      },
+      {
+       "i": "low-moisture mozzarella",
+       "a": "Dairy",
+       "q": 200,
+       "u": "g"
+      }
+     ]
+    },
+    {
+     "name": "To bake",
+     "items": [
+      {
+       "i": "cooking spray",
+       "a": "Pantry"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Dough",
+     "Mix both flours with the Greek yogurt, knead and divide into 10 portions."
+    ],
+    [
+     "Chicken",
+     "Brown the chicken with Italian seasoning until cooked to 165°F."
+    ],
+    [
+     "Filling",
+     "Mix the cooked chicken with the pepperoni, pizza sauce and all the cheeses."
+    ],
+    [
+     "Fill",
+     "Roll out each portion of dough, add the filling evenly, fold over and pinch the edges to seal."
+    ],
+    [
+     "Bake",
+     "Spray lightly with cooking spray and bake at 375°F for 20–25 minutes, until golden and cooked through."
+    ]
+   ],
+   "notes": "Recipe and macros (per pocket, makes 10) are from the caption, sent by you."
+  }
+ ]
+}

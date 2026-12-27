@@ -1,0 +1,147 @@
+{
+ "src": {
+  "key": "DhGNyKDTIgy",
+  "platform": "Instagram",
+  "creator": "tastyshreds",
+  "title": "Chipotle Queso Beef & Rice Burritos",
+  "url": "https://www.instagram.com/reels/DhGNyKDTIgy/",
+  "recipes": 1,
+  "added": "2026-12-27T18:56:15+00:00"
+ },
+ "recipes": [
+  {
+   "id": "chipotle-queso-beef-rice-burritos-v2",
+   "title": "Chipotle Queso Beef & Rice Burritos (Rico's Queso Version)",
+   "img": "img/chipotle-queso-beef-rice-burritos-v2.jpg",
+   "t": 9,
+   "servings": 18,
+   "unit": "burrito",
+   "time": "3 h 20 min",
+   "macros": {
+    "cal": 391,
+    "protein": 41,
+    "carbs": 36,
+    "fat": 10
+   },
+   "stated": [
+    "cal",
+    "protein"
+   ],
+   "tags": [
+    "Meal prep",
+    "High protein",
+    "Beef",
+    "Ground beef",
+    "Burritos",
+    "Slow cooker",
+    "Cottage cheese",
+    "Freezer friendly",
+    "Mexican-inspired"
+   ],
+   "groups": [
+    {
+     "name": "Burritos",
+     "items": [
+      {
+       "i": "96/4 ground beef",
+       "a": "Meat",
+       "q": 4,
+       "u": "lb"
+      },
+      {
+       "i": "uncooked instant white rice",
+       "a": "Pantry",
+       "q": 300,
+       "u": "g"
+      },
+      {
+       "i": "high-fiber tortillas",
+       "a": "Bakery",
+       "q": 18
+      },
+      {
+       "i": "reduced-fat cheddar",
+       "a": "Dairy",
+       "q": 250,
+       "u": "g"
+      },
+      {
+       "i": "Rotel",
+       "a": "Pantry",
+       "q": 1,
+       "u": "cup"
+      },
+      {
+       "i": "Kettle & Fire bone broth",
+       "a": "Pantry",
+       "q": 0.5,
+       "u": "cup"
+      }
+     ]
+    },
+    {
+     "name": "Protein queso",
+     "items": [
+      {
+       "i": "fat-free cottage cheese",
+       "a": "Dairy",
+       "q": 650,
+       "u": "g"
+      },
+      {
+       "i": "Rico's cheese sauce",
+       "a": "Dairy",
+       "q": 100,
+       "u": "g"
+      },
+      {
+       "i": "⅓-less-fat cream cheese",
+       "a": "Dairy",
+       "q": 120,
+       "u": "g"
+      },
+      {
+       "i": "mild taco seasoning",
+       "a": "Spices",
+       "q": 4,
+       "u": "tbsp"
+      },
+      {
+       "i": "ancho chile powder",
+       "a": "Spices",
+       "q": 3,
+       "u": "g"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Slow cook",
+     "Slow cook the beef, Rotel and broth on LOW for 3 hours, or until fully cooked."
+    ],
+    [
+     "Rice",
+     "Cook the rice according to the package."
+    ],
+    [
+     "Queso",
+     "Blend the queso ingredients until smooth."
+    ],
+    [
+     "Combine",
+     "Mix the cooked beef, rice, queso and cheddar, stirring until melted and creamy."
+    ],
+    [
+     "Roll",
+     "Divide between the 18 tortillas and roll tightly."
+    ],
+    [
+     "Store",
+     "Wrap and stack for the week."
+    ]
+   ],
+   "notes": "Recipe from the caption (sent by you); 391 cal and 41 g protein per burrito are shown in the video, and carbs and fat are estimates. The video also shows ½ cup chipotles in adobo and cooking on HIGH for 4 hours, which the caption leaves out. His earlier version with a mac & cheese powder queso is also on the site."
+  }
+ ]
+}
