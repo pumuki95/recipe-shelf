@@ -1,0 +1,226 @@
+{
+ "src": {
+  "key": "DgqUQF5zhaE",
+  "platform": "Website",
+  "creator": "Bailey Campbell · Basics With Bails",
+  "title": "Sugar Cookie Cinnamon Rolls (22g Protein, No Yeast)",
+  "url": "https://basicswithbails.com/course/dessert/sugar-cookie-cinnamon-rolls/",
+  "linkLabel": "Read the recipe on Basics With Bails",
+  "recipes": 1,
+  "added": "2026-12-27T19:11:47+00:00"
+ },
+ "recipes": [
+  {
+   "id": "sugar-cookie-protein-cinnamon-rolls",
+   "title": "Sugar Cookie Protein Cinnamon Rolls (No Yeast)",
+   "img": "img/sugar-cookie-protein-cinnamon-rolls.jpg",
+   "gallery": [
+    "img/p/sugar-cookie-protein-cinnamon-rolls-1.jpg",
+    "img/p/sugar-cookie-protein-cinnamon-rolls-2.jpg"
+   ],
+   "galleryRatio": "2/3",
+   "servings": 6,
+   "unit": "roll",
+   "time": 45,
+   "macros": {
+    "cal": 318,
+    "protein": 22,
+    "carbs": 42,
+    "fat": 7,
+    "fiber": 2,
+    "sugar": 4
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat",
+    "fiber",
+    "sugar"
+   ],
+   "tags": [
+    "Dessert",
+    "Breakfast",
+    "Baked",
+    "High protein",
+    "Greek yogurt",
+    "Protein powder",
+    "Cinnamon rolls",
+    "Low sugar",
+    "Vegetarian",
+    "Christmas"
+   ],
+   "groups": [
+    {
+     "name": "Cinnamon roll dough",
+     "items": [
+      {
+       "i": "light butter, to grease",
+       "a": "Dairy",
+       "q": 15,
+       "u": "g"
+      },
+      {
+       "i": "bread flour",
+       "a": "Baking",
+       "q": 300,
+       "u": "g"
+      },
+      {
+       "i": "baking soda",
+       "a": "Baking",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "baking powder",
+       "a": "Baking",
+       "q": 1.5,
+       "u": "tsp"
+      },
+      {
+       "i": "zero-calorie granulated monk fruit",
+       "a": "Baking",
+       "q": 50,
+       "u": "g"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry",
+       "q": 0.25,
+       "u": "tsp"
+      },
+      {
+       "i": "plain Greek yogurt",
+       "a": "Dairy",
+       "q": 400,
+       "u": "g"
+      },
+      {
+       "i": "egg yolk",
+       "a": "Dairy",
+       "q": 1
+      },
+      {
+       "i": "almond extract",
+       "a": "Baking",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "butter extract",
+       "a": "Baking",
+       "q": 1,
+       "u": "tsp"
+      }
+     ]
+    },
+    {
+     "name": "Filling",
+     "items": [
+      {
+       "i": "light butter, softened",
+       "a": "Dairy",
+       "q": 30,
+       "u": "g"
+      },
+      {
+       "i": "brown sugar monk fruit",
+       "a": "Baking",
+       "q": 50,
+       "u": "g"
+      },
+      {
+       "i": "ground cinnamon",
+       "a": "Spices",
+       "q": 2,
+       "u": "tsp"
+      }
+     ]
+    },
+    {
+     "name": "Sugar cookie protein frosting",
+     "items": [
+      {
+       "i": "light cream cheese",
+       "a": "Dairy",
+       "q": 60,
+       "u": "g"
+      },
+      {
+       "i": "vanilla or birthday cake protein powder (1UP Birthday Cake Whey)",
+       "a": "Pantry",
+       "q": 45,
+       "u": "g"
+      },
+      {
+       "i": "zero-calorie powdered sweetener (Truvia confectioners; 2–3 tbsp)",
+       "a": "Baking",
+       "q": 2.5,
+       "u": "tbsp"
+      },
+      {
+       "i": "vanilla extract",
+       "a": "Baking",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "almond extract",
+       "a": "Baking",
+       "q": 0.25,
+       "u": "tsp"
+      },
+      {
+       "i": "Christmas sprinkles",
+       "a": "Baking"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Prep",
+     "Heat the oven to 375°F and grease the baking dish with light butter."
+    ],
+    [
+     "Dry",
+     "Whisk the bread flour, baking powder, baking soda, sweetener and salt."
+    ],
+    [
+     "Dough",
+     "Add the Greek yogurt, egg yolk and extracts, mix to a shaggy dough, then knead 1–2 minutes on a floured surface until smooth, adding a little flour as it's sticky."
+    ],
+    [
+     "Roll thick",
+     "Roll into a square about 1 inch thick; that thickness gives tall, bakery-style rolls."
+    ],
+    [
+     "Fill",
+     "Spread with the softened light butter and sprinkle evenly with the brown sweetener and cinnamon."
+    ],
+    [
+     "Cut & coil",
+     "Cut into 6 equal strips and roll each into a spiral."
+    ],
+    [
+     "Arrange",
+     "Place spiral-side up in the dish with space between them; they expand a lot."
+    ],
+    [
+     "Bake",
+     "Bake 22–25 minutes until golden and set."
+    ],
+    [
+     "Icing",
+     "Beat the cream cheese, protein powder, sweetener and extracts, adding water a splash at a time until spreadable."
+    ],
+    [
+     "Frost",
+     "Spread over the warm rolls and top with sprinkles."
+    ]
+   ],
+   "notes": "Recipe and macros (per roll, makes 6) are from basicswithbails.com."
+  }
+ ]
+}

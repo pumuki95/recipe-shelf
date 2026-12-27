@@ -1,0 +1,153 @@
+{
+ "src": {
+  "key": "DgBdGgTMHN5",
+  "platform": "Website",
+  "creator": "Ahmad Noori · Dr. Vegan",
+  "title": "Garlic Confit Pasta",
+  "url": "https://drveganblog.com/garlic-confit-pasta/",
+  "linkLabel": "Read the recipe on Dr. Vegan",
+  "recipes": 1,
+  "added": "2026-12-27T19:11:47+00:00"
+ },
+ "recipes": [
+  {
+   "id": "vegan-garlic-confit-pasta",
+   "title": "Creamy Garlic Confit Pasta (Vegan)",
+   "img": "img/vegan-garlic-confit-pasta.jpg",
+   "gallery": [
+    "img/p/vegan-garlic-confit-pasta-1.jpg",
+    "img/p/vegan-garlic-confit-pasta-2.jpg"
+   ],
+   "galleryRatio": "9/16",
+   "servings": 3,
+   "unit": "serving",
+   "time": 70,
+   "macros": {
+    "cal": 640,
+    "protein": 15,
+    "carbs": 85,
+    "fat": 26
+   },
+   "stated": [],
+   "tags": [
+    "Main meal",
+    "Pasta",
+    "Vegan",
+    "Vegetarian",
+    "Dairy-free",
+    "Plant-based",
+    "Italian-inspired"
+   ],
+   "groups": [
+    {
+     "name": "Garlic confit",
+     "items": [
+      {
+       "i": "garlic cloves, peeled (about 2 large bulbs)",
+       "a": "Produce",
+       "q": 20
+      },
+      {
+       "i": "olive oil, enough to just cover the cloves",
+       "a": "Pantry",
+       "q": 0.5,
+       "u": "cup"
+      }
+     ]
+    },
+    {
+     "name": "Pasta",
+     "items": [
+      {
+       "i": "dried spaghetti",
+       "a": "Pantry",
+       "q": 11,
+       "u": "oz"
+      },
+      {
+       "i": "vegan butter, softened",
+       "a": "Dairy",
+       "q": 0.25,
+       "u": "cup"
+      },
+      {
+       "i": "oil from the cooked garlic",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "vegan Parmesan, finely grated, plus more to serve",
+       "a": "Dairy",
+       "q": 0.5,
+       "u": "cup"
+      },
+      {
+       "i": "flat-leaf parsley, chopped, plus more to serve",
+       "a": "Produce",
+       "q": 0.25,
+       "u": "cup"
+      },
+      {
+       "i": "fresh thyme leaves (or ¼ as much dried)",
+       "a": "Produce",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "dried oregano",
+       "a": "Spices",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "chili flakes, or less to taste",
+       "a": "Spices",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "black pepper",
+       "a": "Pantry",
+       "q": 0.25,
+       "u": "tsp"
+      },
+      {
+       "i": "reserved pasta water, as needed",
+       "a": "Pantry",
+       "q": 1,
+       "u": "cup"
+      },
+      {
+       "i": "salt, to taste, plus more for the pasta water",
+       "a": "Pantry"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Garlic",
+     "Cover the peeled cloves with olive oil in a small ovenproof dish, cover with foil and bake at 325°F (160°C) for 45–60 minutes, checking from 40 minutes. Or cook in a small saucepan over very low heat for 40–50 minutes. The oil should barely bubble and the cloves should crush easily. Lift out the cloves and measure 1 tbsp of the oil."
+    ],
+    [
+     "Pasta",
+     "When the garlic is nearly ready, cook the spaghetti in salted water until al dente, saving 1 cup of the cooking water before draining."
+    ],
+    [
+     "Garlic butter",
+     "In a large bowl mash the warm cloves with the softened vegan butter and the measured garlic oil, then stir in the vegan Parmesan, parsley, thyme, oregano, chili flakes and pepper."
+    ],
+    [
+     "Loosen",
+     "Mix in about a quarter of the hot pasta water until the butter melts and the sauce looks creamy."
+    ],
+    [
+     "Toss",
+     "Add the hot spaghetti right away and toss, adding more pasta water a tablespoon at a time until the sauce coats the strands. Season with salt and serve with extra Parmesan, parsley and chili flakes."
+    ]
+   ],
+   "notes": "Recipe from drveganblog.com. Only the measured 1 tbsp of garlic oil goes in the sauce. If the sauce cools, toss in the warm pot over very low heat with a splash of pasta water. Keep garlic in oil refrigerated (never at room temperature) and use within 4 days. Macros aren't given; the numbers are estimates per serving."
+  }
+ ]
+}
