@@ -1,0 +1,226 @@
+{
+ "src": {
+  "key": "DgV9hXPM9i6",
+  "platform": "Website",
+  "creator": "Lauren Bower · Cook Like Lauren",
+  "title": "World's Best Cinnamon Rolls",
+  "url": "https://cooklikelauren.com/breakfast/homemade-cinnamon-rolls/",
+  "recipes": 1,
+  "linkLabel": "Read the recipe on Cook Like Lauren",
+  "added": "2026-12-27T19:08:30+00:00"
+ },
+ "recipes": [
+  {
+   "id": "worlds-best-cinnamon-rolls-cook-like-lauren",
+   "title": "World's Best Cinnamon Rolls (Tangzhong)",
+   "img": "img/worlds-best-cinnamon-rolls-cook-like-lauren.jpg",
+   "servings": 12,
+   "unit": "roll",
+   "time": "2 h 15 min",
+   "macros": {
+    "cal": 560,
+    "protein": 7,
+    "carbs": 78,
+    "fat": 25,
+    "sugar": 47
+   },
+   "stated": [],
+   "tags": [
+    "Dessert",
+    "Breakfast",
+    "Baked",
+    "Cinnamon rolls",
+    "Vegetarian",
+    "Party food"
+   ],
+   "groups": [
+    {
+     "name": "Tangzhong paste",
+     "items": [
+      {
+       "i": "2% or whole milk",
+       "a": "Dairy",
+       "q": 0.33,
+       "u": "cup"
+      },
+      {
+       "i": "hot tap water",
+       "a": "Pantry",
+       "q": 0.5,
+       "u": "cup"
+      },
+      {
+       "i": "bread flour",
+       "a": "Baking",
+       "q": 0.33,
+       "u": "cup"
+      }
+     ]
+    },
+    {
+     "name": "Rolls",
+     "items": [
+      {
+       "i": "instant yeast (about 1½ packets)",
+       "a": "Baking",
+       "q": 3,
+       "u": "tsp"
+      },
+      {
+       "i": "2% or whole milk, warmed to 100°F",
+       "a": "Dairy",
+       "q": 0.67,
+       "u": "cup"
+      },
+      {
+       "i": "sugar",
+       "a": "Baking",
+       "q": 0.5,
+       "u": "cup"
+      },
+      {
+       "i": "Kerrygold salted butter, melted",
+       "a": "Dairy",
+       "q": 3,
+       "u": "tbsp"
+      },
+      {
+       "i": "large egg",
+       "a": "Dairy",
+       "q": 1
+      },
+      {
+       "i": "salt",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "bread flour",
+       "a": "Baking",
+       "q": 3.67,
+       "u": "cup"
+      },
+      {
+       "i": "heavy whipping cream, to pour over before baking",
+       "a": "Dairy",
+       "q": 0.5,
+       "u": "cup"
+      }
+     ]
+    },
+    {
+     "name": "Cinnamon filling",
+     "items": [
+      {
+       "i": "light brown sugar, packed",
+       "a": "Baking",
+       "q": 1,
+       "u": "cup"
+      },
+      {
+       "i": "cinnamon",
+       "a": "Spices",
+       "q": 2,
+       "u": "tbsp"
+      },
+      {
+       "i": "Kerrygold salted butter, softened (1 stick)",
+       "a": "Dairy",
+       "q": 8,
+       "u": "tbsp"
+      }
+     ]
+    },
+    {
+     "name": "Icing",
+     "items": [
+      {
+       "i": "Kerrygold salted butter, softened (1 stick)",
+       "a": "Dairy",
+       "q": 0.5,
+       "u": "cup"
+      },
+      {
+       "i": "cream cheese, softened",
+       "a": "Dairy",
+       "q": 4,
+       "u": "tbsp"
+      },
+      {
+       "i": "powdered sugar",
+       "a": "Baking",
+       "q": 2,
+       "u": "cup"
+      },
+      {
+       "i": "vanilla",
+       "a": "Baking",
+       "q": 0.5,
+       "u": "tbsp"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Tangzhong",
+     "Whisk the milk, hot water and bread flour in a pot over medium heat until a thick, lump-free paste forms. Move to a bowl to cool."
+    ],
+    [
+     "Butter",
+     "Melt 3 tbsp butter and let it cool."
+    ],
+    [
+     "Dry",
+     "Whisk the bread flour, salt and instant yeast in a large bowl."
+    ],
+    [
+     "Warm milk",
+     "Warm the milk to 100–110°F, checking with a thermometer."
+    ],
+    [
+     "Mix",
+     "In a stand mixer with the paddle, mix the warm milk, sugar, egg and cooled butter. Slowly add the dry ingredients, then the tangzhong, and mix until just combined."
+    ],
+    [
+     "Knead",
+     "Switch to the dough hook and knead 15 minutes on medium speed."
+    ],
+    [
+     "Rise",
+     "Put the dough in a greased bowl, cover and let rise in a warm spot for 60 minutes (e.g. an oven heated to 200°F then turned off). Give it another 30–60 minutes if it hasn't risen much."
+    ],
+    [
+     "Roll out",
+     "Roll the dough to 24×15 inches on a floured surface and spread the very soft (not melted) butter over it."
+    ],
+    [
+     "Fill",
+     "Mix the brown sugar and cinnamon and sprinkle evenly over the butter."
+    ],
+    [
+     "Cut",
+     "Roll up tightly and cut into 10–12 rolls. Place on a parchment-lined sheet pan with space between them."
+    ],
+    [
+     "Cream",
+     "Warm the heavy cream and pour it over the rolls."
+    ],
+    [
+     "Bake",
+     "Bake at 375°F for 18–20 minutes."
+    ],
+    [
+     "Icing",
+     "Beat the cream cheese and butter until fluffy, add the powdered sugar a cup at a time, then the vanilla."
+    ],
+    [
+     "Ice",
+     "Rest the rolls 5–10 minutes, then spread with the icing."
+    ]
+   ],
+   "notes": "Recipe from cooklikelauren.com (World's Best Cinnamon Rolls). The yeast must be instant, the kind that doesn't need proofing. Macros aren't given; the numbers are rough estimates per roll at 12."
+  }
+ ]
+}
