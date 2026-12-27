@@ -1,0 +1,185 @@
+{
+ "src": {
+  "key": "DhMY6A4hZMJ",
+  "platform": "Website",
+  "creator": "Sarah · BakeToBeFit",
+  "title": "Low-Carb, Keto Cinnamon Buns",
+  "url": "https://baketobefit.com/low-carb-keto-cinnamon-buns/",
+  "recipes": 1,
+  "linkLabel": "Read the recipe on BakeToBeFit",
+  "added": "2026-12-27T19:16:22+00:00"
+ },
+ "recipes": [
+  {
+   "id": "keto-almond-flour-cinnamon-buns",
+   "title": "Low-Carb Keto Cinnamon Buns (Fathead Dough)",
+   "img": "img/keto-almond-flour-cinnamon-buns.jpg",
+   "gallery": [
+    "img/p/keto-almond-flour-cinnamon-buns-1.jpg",
+    "img/p/keto-almond-flour-cinnamon-buns-2.jpg"
+   ],
+   "galleryRatio": "3/4",
+   "servings": 8,
+   "unit": "bun",
+   "time": 44,
+   "macros": {
+    "cal": 374,
+    "protein": 15,
+    "carbs": 9,
+    "fat": 33,
+    "fiber": 4,
+    "sugar": 2
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat",
+    "fiber",
+    "sugar"
+   ],
+   "tags": [
+    "Dessert",
+    "Breakfast",
+    "Baked",
+    "Low carb",
+    "Keto",
+    "Gluten-free",
+    "Low sugar",
+    "Cinnamon rolls",
+    "Vegetarian"
+   ],
+   "groups": [
+    {
+     "name": "Dough",
+     "items": [
+      {
+       "i": "shredded mozzarella",
+       "a": "Dairy",
+       "q": 2,
+       "u": "cup"
+      },
+      {
+       "i": "cream cheese",
+       "a": "Dairy",
+       "q": 0.5,
+       "u": "cup"
+      },
+      {
+       "i": "large egg",
+       "a": "Dairy",
+       "q": 1
+      },
+      {
+       "i": "vanilla extract",
+       "a": "Baking",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "blanched almond flour",
+       "a": "Baking",
+       "q": 2.25,
+       "u": "cup"
+      },
+      {
+       "i": "baking powder",
+       "a": "Baking",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "granulated sugar-free sweetener",
+       "a": "Baking",
+       "q": 2,
+       "u": "tbsp"
+      }
+     ]
+    },
+    {
+     "name": "Filling",
+     "items": [
+      {
+       "i": "salted butter, melted",
+       "a": "Dairy",
+       "q": 2,
+       "u": "tbsp"
+      },
+      {
+       "i": "granulated sugar-free sweetener",
+       "a": "Baking",
+       "q": 0.25,
+       "u": "cup"
+      },
+      {
+       "i": "ground cinnamon",
+       "a": "Spices",
+       "q": 1,
+       "u": "tbsp"
+      }
+     ]
+    },
+    {
+     "name": "Icing",
+     "items": [
+      {
+       "i": "salted butter, softened",
+       "a": "Dairy",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "cream cheese, softened",
+       "a": "Dairy",
+       "q": 2,
+       "u": "tbsp"
+      },
+      {
+       "i": "powdered sugar-free sweetener",
+       "a": "Baking",
+       "q": 0.33,
+       "u": "cup"
+      },
+      {
+       "i": "vanilla extract",
+       "a": "Baking",
+       "q": 0.125,
+       "u": "tsp"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Dough",
+     "Melt the mozzarella and cream cheese together in the microwave, then process with all the other dough ingredients until it comes together."
+    ],
+    [
+     "Roll",
+     "Roll between two sheets of parchment dusted with powdered sweetener into a 10×12-inch rectangle about ½ inch thick."
+    ],
+    [
+     "Cut",
+     "Starting from a 12-inch side, slice into 8 strips about 1½ inches wide."
+    ],
+    [
+     "Fill",
+     "Mix the sweetener and cinnamon. Brush each strip with melted butter and sprinkle with the cinnamon mixture."
+    ],
+    [
+     "Roll up",
+     "Starting at the ends of the strips, roll everything into one big roll using the parchment to guide you; the buns come out pre-sliced."
+    ],
+    [
+     "Bake",
+     "Put each bun in a greased muffin cup and bake at 350°F for 17–19 minutes."
+    ],
+    [
+     "Icing",
+     "Warm the butter and cream cheese, stir in the powdered sweetener until very smooth and spread over the warm buns."
+    ]
+   ],
+   "notes": "Recipe and macros (per bun, makes 8) are from baketobefit.com."
+  }
+ ]
+}
