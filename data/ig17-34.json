@@ -1,0 +1,194 @@
+{
+ "src": {
+  "key": "Dg0aqJ0hb4g",
+  "platform": "Instagram",
+  "creator": "Feta Topalu · Fetty's Food Blog",
+  "title": "Japanese BBQ Beef Broth Bowls",
+  "url": "https://www.instagram.com/reels/Dg0aqJ0hb4g/",
+  "recipes": 1,
+  "added": "2026-12-27T19:01:56+00:00"
+ },
+ "recipes": [
+  {
+   "id": "japanese-bbq-beef-broth-bowls",
+   "title": "Japanese BBQ Beef Broth Bowls",
+   "img": "img/japanese-bbq-beef-broth-bowls.jpg",
+   "gallery": [
+    "img/p/japanese-bbq-beef-broth-bowls-1.jpg",
+    "img/p/japanese-bbq-beef-broth-bowls-2.jpg"
+   ],
+   "galleryRatio": "2/3",
+   "servings": 5,
+   "unit": "bowl",
+   "time": "4 h 20 min",
+   "macros": {
+    "cal": 1020,
+    "protein": 46,
+    "carbs": 72,
+    "fat": 60
+   },
+   "stated": [],
+   "tags": [
+    "Main meal",
+    "Beef",
+    "Rice bowl",
+    "Asian-inspired",
+    "Japanese-inspired",
+    "Slow braised",
+    "Dairy-free"
+   ],
+   "groups": [
+    {
+     "name": "Japanese BBQ beef",
+     "items": [
+      {
+       "i": "beef chuck roast",
+       "a": "Meat",
+       "q": 2.5,
+       "u": "lb"
+      },
+      {
+       "i": "yellow onion, sliced",
+       "a": "Produce",
+       "q": 1
+      },
+      {
+       "i": "garlic cloves, minced",
+       "a": "Produce",
+       "q": 8
+      },
+      {
+       "i": "beef or chicken broth",
+       "a": "Pantry",
+       "q": 1.5,
+       "u": "cup"
+      },
+      {
+       "i": "Bachan's Original Japanese Barbecue Sauce, plus 2–3 tbsp to finish",
+       "a": "International",
+       "q": 0.5,
+       "u": "cup"
+      }
+     ]
+    },
+    {
+     "name": "Coconut miso broth",
+     "items": [
+      {
+       "i": "avocado oil",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "garlic cloves, minced",
+       "a": "Produce",
+       "q": 3
+      },
+      {
+       "i": "fresh ginger, grated",
+       "a": "Produce",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "white miso paste",
+       "a": "International",
+       "q": 2,
+       "u": "tbsp"
+      },
+      {
+       "i": "beef or chicken broth",
+       "a": "Pantry",
+       "q": 2.5,
+       "u": "cup"
+      },
+      {
+       "i": "coconut milk or cream (14 oz can)",
+       "a": "International",
+       "q": 1
+      },
+      {
+       "i": "soy sauce",
+       "a": "International",
+       "q": 3,
+       "u": "tbsp"
+      },
+      {
+       "i": "rice vinegar",
+       "a": "International",
+       "q": 2,
+       "u": "tbsp"
+      },
+      {
+       "i": "toasted sesame oil",
+       "a": "International",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "kosher salt, to taste",
+       "a": "Pantry"
+      }
+     ]
+    },
+    {
+     "name": "For the bowls",
+     "items": [
+      {
+       "i": "cooked jasmine rice",
+       "a": "Pantry"
+      },
+      {
+       "i": "cucumber, sliced",
+       "a": "Produce"
+      },
+      {
+       "i": "green onions, thinly sliced",
+       "a": "Produce"
+      },
+      {
+       "i": "lime wedges",
+       "a": "Produce"
+      },
+      {
+       "i": "chili crunch",
+       "a": "International"
+      },
+      {
+       "i": "pickled red onions",
+       "a": "Produce"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Braise",
+     "Heat the oven to 325°F. Put the onion and garlic in a Dutch oven, set the chuck roast on top and pour over the broth and Japanese BBQ sauce."
+    ],
+    [
+     "Cook",
+     "Cover and cook about 4 hours, until the beef falls apart. Skim off excess fat, shred the beef in the pot and mix it with the braising liquid, then stir in about 2 tbsp more BBQ sauce."
+    ],
+    [
+     "Broth base",
+     "Heat the avocado oil in a saucepan over medium heat, sauté the garlic and ginger 1 minute, then stir in the miso and cook 1 minute more. Slowly whisk in the broth until the miso dissolves."
+    ],
+    [
+     "Simmer",
+     "Add the coconut milk, soy sauce, rice vinegar and sesame oil and simmer gently 3–5 minutes. Season with salt."
+    ],
+    [
+     "Assemble",
+     "Add a generous scoop of warm rice to each bowl, pile the beef and cucumbers beside it and ladle the hot broth over."
+    ],
+    [
+     "Finish",
+     "Top with green onions, lime wedges, a spoonful of chili crunch and pickled onions. Serve right away."
+    ]
+   ],
+   "notes": "Recipe from fettysfoodblog.com/japanese-bbq-beef-broth-bowl. Rice tip: lightly oil a small bowl, pack it with rice, press down with a wet finger and turn it out onto the plate. The beef keeps about 4 days in the fridge and up to 3 months frozen. Macros aren't given; the numbers are rough estimates per bowl with about 1 cup cooked rice and full-fat coconut milk."
+  }
+ ]
+}
