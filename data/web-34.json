@@ -1,0 +1,182 @@
+{
+ "src": {
+  "key": "DgH7iD4hvPt",
+  "platform": "Website",
+  "creator": "Mika Kinney · Joy to the Food",
+  "title": "High Protein Crepes Without Protein Powder",
+  "url": "https://joytothefood.com/protein-crepes/",
+  "recipes": 1,
+  "linkLabel": "Read the recipe on Joy to the Food",
+  "added": "2026-12-27T19:15:10+00:00"
+ },
+ "recipes": [
+  {
+   "id": "high-protein-cottage-cheese-crepes",
+   "title": "High-Protein Cottage Cheese Crepes (Sweet or Savory)",
+   "img": "img/high-protein-cottage-cheese-crepes.jpg",
+   "gallery": [
+    "img/p/high-protein-cottage-cheese-crepes-1.jpg",
+    "img/p/high-protein-cottage-cheese-crepes-2.jpg"
+   ],
+   "galleryRatio": "4/5",
+   "servings": 6,
+   "unit": "crepe",
+   "time": 25,
+   "macros": {
+    "cal": 140,
+    "protein": 14,
+    "carbs": 14,
+    "fat": 4,
+    "fiber": 1,
+    "sugar": 4
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat",
+    "fiber",
+    "sugar"
+   ],
+   "tags": [
+    "Breakfast",
+    "High protein",
+    "Cottage cheese",
+    "Egg whites",
+    "No protein powder",
+    "Vegetarian",
+    "Quick",
+    "Freezer friendly"
+   ],
+   "groups": [
+    {
+     "name": "Crepe batter",
+     "items": [
+      {
+       "i": "low-fat (2%) cottage cheese",
+       "a": "Dairy",
+       "q": 1.5,
+       "u": "cup"
+      },
+      {
+       "i": "large eggs",
+       "a": "Dairy",
+       "q": 2
+      },
+      {
+       "i": "egg whites",
+       "a": "Dairy",
+       "q": 0.5,
+       "u": "cup"
+      },
+      {
+       "i": "oat flour",
+       "a": "Baking",
+       "q": 0.75,
+       "u": "cup"
+      },
+      {
+       "i": "vanilla bean paste (omit for savory; use maple or honey, not extract, if you have none)",
+       "a": "Baking",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "butter, to grease the pan as needed",
+       "a": "Dairy",
+       "q": 1,
+       "u": "tbsp"
+      }
+     ]
+    },
+    {
+     "name": "Nutella & strawberries (sweet)",
+     "items": [
+      {
+       "i": "Nutella (or ⅓ cup for less sweet)",
+       "a": "Pantry",
+       "q": 0.5,
+       "u": "cup"
+      },
+      {
+       "i": "cottage cheese",
+       "a": "Dairy",
+       "q": 0.5,
+       "u": "cup"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry",
+       "q": 0.5,
+       "u": "tsp"
+      },
+      {
+       "i": "milk",
+       "a": "Dairy",
+       "q": 1,
+       "u": "tbsp"
+      },
+      {
+       "i": "vanilla extract",
+       "a": "Baking",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "strawberries, diced",
+       "a": "Produce",
+       "q": 12
+      }
+     ]
+    },
+    {
+     "name": "Ham & cheddar (savory)",
+     "items": [
+      {
+       "i": "ham slices",
+       "a": "Meat",
+       "q": 12
+      },
+      {
+       "i": "eggs",
+       "a": "Dairy",
+       "q": 6
+      },
+      {
+       "i": "white cheddar slices",
+       "a": "Dairy",
+       "q": 6
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Pan",
+     "Heat a non-stick crepe pan or 10\" skillet over medium heat, with 1 tbsp butter if your pan isn't very non-stick. A good non-stick pan or enough butter is essential."
+    ],
+    [
+     "Blend",
+     "Blend the cottage cheese, eggs, oat flour, vanilla bean paste and egg whites until no curds remain, about 1 minute."
+    ],
+    [
+     "Rest",
+     "Let the batter rest about 10 minutes so the oats thicken it."
+    ],
+    [
+     "Cook",
+     "Pour about ½ cup batter into the center, lift and swirl to spread it thin. Cook until the edges curl and bubbles appear, flip and cook 1 minute more. Use less batter in a smaller pan; the pan should be hot enough that the batter sets right away."
+    ],
+    [
+     "Sweet filling",
+     "Blend the Nutella, cottage cheese, salt, milk and vanilla until smooth. Spread 2 tbsp on half a crepe, fold, spread 1 tbsp on half again and fold into a triangle. Top with diced strawberries."
+    ],
+    [
+     "Savory filling",
+     "Take the pan off the heat, lower the heat and return a crepe to the pan. Add 2 slices cheese and 2 slices ham, crack an egg in the middle, fold the sides in to hold the egg, then fold into an envelope. Cover with a lid and cook until the egg is done. Or fry the egg separately and add it after the cheese melts."
+    ]
+   ],
+   "notes": "Recipe and macros (per crepe, without filling) are from joytothefood.com. The sweet filling adds about 4 g protein per crepe and the savory about 20 g. Store with parchment between crepes for 3 days in the fridge or 3 months frozen; reheat briefly on the stovetop."
+  }
+ ]
+}
