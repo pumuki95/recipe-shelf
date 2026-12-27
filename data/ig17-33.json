@@ -1,0 +1,245 @@
+{
+ "src": {
+  "key": "DgdKJuizHbl",
+  "platform": "Instagram",
+  "creator": "Dez Cerimagic · Aussie Fitness",
+  "title": "Cheesy Butter Chicken Quesadillas",
+  "url": "https://www.instagram.com/reels/DgdKJuizHbl/",
+  "recipes": 1,
+  "added": "2026-12-27T18:59:21+00:00"
+ },
+ "recipes": [
+  {
+   "id": "cheesy-butter-chicken-quesadillas",
+   "title": "Cheesy Butter Chicken Quesadillas",
+   "img": "img/cheesy-butter-chicken-quesadillas.jpg",
+   "t": 46.8,
+   "servings": 10,
+   "unit": "quesadilla",
+   "time": 50,
+   "macros": {
+    "cal": 540,
+    "protein": 73,
+    "carbs": 26,
+    "fat": 19
+   },
+   "stated": [
+    "cal",
+    "protein",
+    "carbs",
+    "fat"
+   ],
+   "tags": [
+    "Meal prep",
+    "High protein",
+    "Chicken",
+    "Tortillas",
+    "Indian-inspired",
+    "Greek yogurt",
+    "Freezer friendly"
+   ],
+   "groups": [
+    {
+     "name": "Chicken marinade",
+     "items": [
+      {
+       "i": "diced boneless skinless chicken breast (raw)",
+       "a": "Meat",
+       "q": 1.8,
+       "u": "kg"
+      },
+      {
+       "i": "low-fat Greek yogurt",
+       "a": "Dairy",
+       "q": 250,
+       "u": "g"
+      },
+      {
+       "i": "turmeric",
+       "a": "Spices",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "garam masala",
+       "a": "Spices",
+       "q": 1.5,
+       "u": "tsp"
+      },
+      {
+       "i": "cumin",
+       "a": "Spices",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "coriander powder",
+       "a": "Spices",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "smoked paprika",
+       "a": "Spices",
+       "q": 2,
+       "u": "tsp"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "minced garlic",
+       "a": "Produce",
+       "q": 20,
+       "u": "g"
+      },
+      {
+       "i": "minced ginger",
+       "a": "Produce",
+       "q": 20,
+       "u": "g"
+      },
+      {
+       "i": "squeeze of lemon juice",
+       "a": "Produce"
+      }
+     ]
+    },
+    {
+     "name": "Butter chicken sauce",
+     "items": [
+      {
+       "i": "light butter (Nuttelex Light)",
+       "a": "Dairy",
+       "q": 35,
+       "u": "g"
+      },
+      {
+       "i": "brown onion, sliced",
+       "a": "Produce",
+       "q": 0.5
+      },
+      {
+       "i": "turmeric",
+       "a": "Spices",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "garam masala",
+       "a": "Spices",
+       "q": 1.5,
+       "u": "tsp"
+      },
+      {
+       "i": "cumin",
+       "a": "Spices",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "coriander powder",
+       "a": "Spices",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "smoked paprika",
+       "a": "Spices",
+       "q": 2,
+       "u": "tsp"
+      },
+      {
+       "i": "salt",
+       "a": "Pantry",
+       "q": 1,
+       "u": "tsp"
+      },
+      {
+       "i": "minced garlic",
+       "a": "Produce",
+       "q": 20,
+       "u": "g"
+      },
+      {
+       "i": "minced ginger",
+       "a": "Produce",
+       "q": 20,
+       "u": "g"
+      },
+      {
+       "i": "crushed canned tomatoes",
+       "a": "Pantry",
+       "q": 400,
+       "u": "g"
+      },
+      {
+       "i": "light cream cheese",
+       "a": "Dairy",
+       "q": 200,
+       "u": "g"
+      },
+      {
+       "i": "chopped coriander, to garnish (optional)",
+       "a": "Produce"
+      }
+     ]
+    },
+    {
+     "name": "Per quesadilla (×10)",
+     "items": [
+      {
+       "i": "large tortillas (Mission Carb Balance)",
+       "a": "Bakery",
+       "q": 10
+      },
+      {
+       "i": "low-fat grated cheese (60 g each)",
+       "a": "Dairy",
+       "q": 600,
+       "u": "g"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "Marinate",
+     "Season the chicken with the marinade spices, yogurt, garlic, ginger and lemon juice and mix well."
+    ],
+    [
+     "Chicken",
+     "Spray a pan with oil and cook over medium heat for 8–10 minutes until fully cooked. Set aside."
+    ],
+    [
+     "Sauce base",
+     "In the same pan add the light butter, onion, seasonings, garlic and ginger and cook until softened."
+    ],
+    [
+     "Creamy",
+     "Add the crushed tomatoes and cream cheese and stir until creamy, adding a splash of water if too thick."
+    ],
+    [
+     "Blend",
+     "Take off the heat, let cool, then blend for 2 minutes until smooth."
+    ],
+    [
+     "Combine",
+     "Mix the chicken with the sauce and chopped coriander."
+    ],
+    [
+     "Assemble",
+     "On half a warm tortilla add cheese, 1/10 of the filling and another layer of cheese, then fold over."
+    ],
+    [
+     "Toast",
+     "Toast both sides until golden and crispy. Repeat for the other 9."
+    ]
+   ],
+   "notes": "Macros (per quesadilla, makes 10) are from the caption; the full recipe is the one the creator messaged you."
+  }
+ ]
+}
